@@ -1,0 +1,3623 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#152c46"><title>English Builder – チャンク研究室</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f7;color:#182c40;font:16px/1.65 system-ui,sans-serif}header{background:#152c46;color:white;padding:16px}header b{font-size:22px}header small{display:block;color:#c1d5e8}main{max-width:800px;margin:auto;padding:12px 12px 70px}button,select,input,textarea{font:inherit;color:inherit;max-width:100%}button,a.nav{cursor:pointer;border:1px solid #a9b9ca;border-radius:9px;background:white;padding:10px 12px;min-height:44px;color:#18334d;overflow-wrap:anywhere}a.nav{display:inline-block;text-decoration:none}button.primary{background:#175c99;color:white;border-color:#175c99}button:disabled{opacity:.45}button.active{background:#dbeafe;border-color:#175c99}nav,.actions,.chunks{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}section{background:white;border:1px solid #d5e0eb;border-radius:14px;padding:16px;margin:10px 0;overflow-wrap:anywhere}h1,h2,h3,p{margin:0 0 12px}h2{font-size:21px}h3{font-size:18px}.muted{color:#53677a;font-size:14px}.chunk{display:inline-flex;flex-direction:column;border-radius:8px;padding:9px 12px;min-width:44px;max-width:100%;overflow-wrap:anywhere}.chunk b{font-size:18px}.chunk small{font-size:12px}.S,.front{background:#dbeafe;color:#164a91}.V{background:#fee2e2;color:#992b32}.O,.back{background:#dcfce7;color:#166534}.C,.A{background:#f3e8ff;color:#6b21a8}.M,.W{background:#fef3c7;color:#854d0e}.nested{border-left:3px solid #258353;padding-left:12px;margin:12px 0}.target{min-height:60px;border:2px dashed #a9b9ca;border-radius:10px;padding:10px}.good{color:#166534}.bad{color:#a32130}textarea,select,input[type=text]{width:100%;border:1px solid #a9b9ca;border-radius:9px;padding:10px;background:white;color:#182c40}label{display:block;margin-top:8px}progress{width:100%;accent-color:#175c99}.lesson{width:100%;text-align:left;margin:4px 0}.lesson strong,.lesson small{display:block}.lesson small{color:#53677a}footer{font-size:12px;color:#53677a}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}details{margin:10px 0}summary{cursor:pointer;min-height:44px} @media(min-width:600px){.lessonlist{display:grid;grid-template-columns:1fr 1fr;gap:8px}}:focus-visible{outline:3px solid #175c99;outline-offset:2px}
+</style></head><body><header><b>English Builder / チャンク研究室</b><small>英文を分解・変換・接続する追加コース</small></header><main><nav id="nav"><a class="nav" href="./index.html">既存教材へ</a><button onclick="home()">追加コース</button><button onclick="builder()">組み合わせ</button><button onclick="weak()">弱点復習</button></nav><div id="app"></div><footer>学習履歴はこの端末に別枠で保存します。音声の利用可否は端末に依存します。画面操作は停車中に。</footer></main><script id="course-data" type="application/json">{
+  "levels": [
+    {
+      "id": "c01",
+      "title": "英文のチャンク構造",
+      "desc": "まず誰が・どうする・何を、という外側の役割を見つけます。会話チャンクと文型の区切りは別です。",
+      "questions": [
+        {
+          "id": "c01-01",
+          "prompt": "I want sushi.\n「何を・内容」の部品を選んでください。",
+          "answer": "sushi",
+          "jp": "私は寿司が欲しい。",
+          "why": "長くても同じ役割の部品は一つにまとめます。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "options": [
+            "I",
+            "want",
+            "sushi"
+          ],
+          "parts": [
+            [
+              "I",
+              "S"
+            ],
+            [
+              "want",
+              "V"
+            ],
+            [
+              "sushi",
+              "O"
+            ]
+          ],
+          "inner": [],
+          "front": "I want",
+          "back": "sushi"
+        },
+        {
+          "id": "c01-02",
+          "prompt": "I know what you mean.\n「何を・内容」の部品を選んでください。",
+          "answer": "what you mean",
+          "jp": "あなたの言いたいことは分かります。",
+          "why": "長くても同じ役割の部品は一つにまとめます。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "options": [
+            "I",
+            "know",
+            "what you mean"
+          ],
+          "parts": [
+            [
+              "I",
+              "S"
+            ],
+            [
+              "know",
+              "V"
+            ],
+            [
+              "what you mean",
+              "O"
+            ]
+          ],
+          "inner": [
+            [
+              "what",
+              "O"
+            ],
+            [
+              "you",
+              "S"
+            ],
+            [
+              "mean",
+              "V"
+            ]
+          ],
+          "front": "I know",
+          "back": "what you mean"
+        },
+        {
+          "id": "c01-03",
+          "prompt": "I know what happened.\n「何を・内容」の部品を選んでください。",
+          "answer": "what happened",
+          "jp": "何が起きたか知っています。",
+          "why": "長くても同じ役割の部品は一つにまとめます。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "options": [
+            "I",
+            "know",
+            "what happened"
+          ],
+          "parts": [
+            [
+              "I",
+              "S"
+            ],
+            [
+              "know",
+              "V"
+            ],
+            [
+              "what happened",
+              "O"
+            ]
+          ],
+          "inner": [
+            [
+              "what",
+              "S"
+            ],
+            [
+              "happened",
+              "V"
+            ]
+          ],
+          "front": "I know",
+          "back": "what happened"
+        },
+        {
+          "id": "c01-04",
+          "prompt": "I want to know what you want.\n「何を・内容」の部品を選んでください。",
+          "answer": "to know what you want",
+          "jp": "あなたが何を欲しいか知りたい。",
+          "why": "長くても同じ役割の部品は一つにまとめます。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "options": [
+            "I",
+            "want",
+            "to know what you want"
+          ],
+          "parts": [
+            [
+              "I",
+              "S"
+            ],
+            [
+              "want",
+              "V"
+            ],
+            [
+              "to know what you want",
+              "O"
+            ]
+          ],
+          "inner": [
+            [
+              "what",
+              "O"
+            ],
+            [
+              "you",
+              "S"
+            ],
+            [
+              "want",
+              "V"
+            ]
+          ],
+          "front": "I want to know",
+          "back": "what you want"
+        },
+        {
+          "id": "c01-05",
+          "prompt": "I don't know what to do.\n「何を・内容」の部品を選んでください。",
+          "answer": "what to do",
+          "jp": "どうしたらいいか分かりません。",
+          "why": "長くても同じ役割の部品は一つにまとめます。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "options": [
+            "I",
+            "don't know",
+            "what to do"
+          ],
+          "parts": [
+            [
+              "I",
+              "S"
+            ],
+            [
+              "don't know",
+              "V"
+            ],
+            [
+              "what to do",
+              "O"
+            ]
+          ],
+          "inner": [
+            [
+              "what",
+              "O"
+            ],
+            [
+              "to",
+              "A"
+            ],
+            [
+              "do",
+              "V"
+            ]
+          ],
+          "front": "I don't know",
+          "back": "what to do"
+        },
+        {
+          "id": "c01-06",
+          "prompt": "Your smile makes me very happy.\n「誰が・何が」の部品を選んでください。",
+          "answer": "Your smile",
+          "jp": "あなたの笑顔は私をとても幸せにする。",
+          "why": "長くても同じ役割の部品は一つにまとめます。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "options": [
+            "Your smile",
+            "makes",
+            "me",
+            "very happy"
+          ],
+          "parts": [
+            [
+              "Your smile",
+              "S"
+            ],
+            [
+              "makes",
+              "V"
+            ],
+            [
+              "me",
+              "O"
+            ],
+            [
+              "very happy",
+              "C"
+            ]
+          ],
+          "inner": [],
+          "front": "Your smile makes",
+          "back": "me very happy"
+        },
+        {
+          "id": "c01-07",
+          "prompt": "What you said yesterday made me happy.\n「誰が・何が」の部品を選んでください。",
+          "answer": "What you said yesterday",
+          "jp": "昨日あなたが言ったことは私を幸せにした。",
+          "why": "長くても同じ役割の部品は一つにまとめます。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "options": [
+            "What you said yesterday",
+            "made",
+            "me",
+            "happy"
+          ],
+          "parts": [
+            [
+              "What you said yesterday",
+              "S"
+            ],
+            [
+              "made",
+              "V"
+            ],
+            [
+              "me",
+              "O"
+            ],
+            [
+              "happy",
+              "C"
+            ]
+          ],
+          "inner": [
+            [
+              "What",
+              "O"
+            ],
+            [
+              "you",
+              "S"
+            ],
+            [
+              "said",
+              "V"
+            ],
+            [
+              "yesterday",
+              "M"
+            ]
+          ],
+          "front": "What you said yesterday made",
+          "back": "me happy"
+        },
+        {
+          "id": "c01-08",
+          "prompt": "The driver wearing a black jacket works here.\n「誰が・何が」の部品を選んでください。",
+          "answer": "The driver wearing a black jacket",
+          "jp": "黒いジャケットを着た運転手はここで働いています。",
+          "why": "The driver が中心。wearing 以下がその運転手を説明します。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "parts": [
+            [
+              "The driver wearing a black jacket",
+              "S"
+            ],
+            [
+              "works",
+              "V"
+            ],
+            [
+              "here",
+              "M"
+            ]
+          ],
+          "inner": [],
+          "options": [
+            "The driver wearing a black jacket",
+            "works",
+            "here"
+          ]
+        },
+        {
+          "id": "c01-09",
+          "prompt": "I have been studying English.\n「どうする」の部品を選んでください。",
+          "answer": "have been studying",
+          "jp": "私はずっと英語を勉強しています。",
+          "why": "have been studying は動作の時間や継続をまとめて表す部品です。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "parts": [
+            [
+              "I",
+              "S"
+            ],
+            [
+              "have been studying",
+              "V"
+            ],
+            [
+              "English",
+              "O"
+            ]
+          ],
+          "inner": [],
+          "options": [
+            "I",
+            "have been studying",
+            "English"
+          ]
+        },
+        {
+          "id": "c01-10",
+          "prompt": "I need a new computer with more memory.\n「対象・内容」の部品を選んでください。",
+          "answer": "a new computer with more memory",
+          "jp": "もっとメモリの多い新しいPCが必要です。",
+          "why": "a new computer が中心で、with more memory が追加説明です。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "parts": [
+            [
+              "I",
+              "S"
+            ],
+            [
+              "need",
+              "V"
+            ],
+            [
+              "a new computer with more memory",
+              "O"
+            ]
+          ],
+          "inner": [],
+          "options": [
+            "I",
+            "need",
+            "a new computer with more memory"
+          ]
+        },
+        {
+          "id": "c01-11",
+          "prompt": "My favorite music makes me very happy.\n「状態・説明」の部品を選んでください。",
+          "answer": "very happy",
+          "jp": "好きな音楽は私をとても幸せにします。",
+          "why": "very happy は me の状態を説明します。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "parts": [
+            [
+              "My favorite music",
+              "S"
+            ],
+            [
+              "makes",
+              "V"
+            ],
+            [
+              "me",
+              "O"
+            ],
+            [
+              "very happy",
+              "C"
+            ]
+          ],
+          "inner": [],
+          "options": [
+            "My favorite music",
+            "makes",
+            "me",
+            "very happy"
+          ]
+        },
+        {
+          "id": "c01-12",
+          "prompt": "That is what made me want to study English more.\n「状態・説明」の部品を選んでください。",
+          "answer": "what made me want to study English more",
+          "jp": "それが私がもっと英語を勉強したいと思ったきっかけです。",
+          "why": "外側はSVC。説明の部品の内部はSVOC。",
+          "tags": [
+            "chunk"
+          ],
+          "kind": "boundary",
+          "parts": [
+            [
+              "That",
+              "S"
+            ],
+            [
+              "is",
+              "V"
+            ],
+            [
+              "what made me want to study English more",
+              "C"
+            ]
+          ],
+          "inner": [
+            [
+              "what",
+              "S"
+            ],
+            [
+              "made",
+              "V"
+            ],
+            [
+              "me",
+              "O"
+            ],
+            [
+              "want to study English more",
+              "C"
+            ]
+          ],
+          "options": [
+            "That",
+            "is",
+            "what made me want to study English more"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "具体的な文とぼかす文",
+      "desc": "場所や内容を明示する代わりに、what・where などで一つの部品に変えます。「ぼかす」は学習用の呼び方です。",
+      "questions": [
+        {
+          "id": "c02-01",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nYou want sushi.",
+          "answer": "what you want",
+          "jp": "あなたが何を欲しいか",
+          "why": "sushi → what。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "You want sushi."
+        },
+        {
+          "id": "c02-02",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nYou go to Osaka.",
+          "answer": "where you go",
+          "jp": "あなたがどこに行くか",
+          "why": "to Osaka → where。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "You go to Osaka."
+        },
+        {
+          "id": "c02-03",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nYou leave at nine.",
+          "answer": "when you leave",
+          "jp": "あなたがいつ出発するか",
+          "why": "at nine → when。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "You leave at nine."
+        },
+        {
+          "id": "c02-04",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nYou like Tom.",
+          "answer": "who you like",
+          "jp": "あなたが誰を好きか",
+          "why": "Tom → who。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "You like Tom."
+        },
+        {
+          "id": "c02-05",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nYou are tired because you worked all night.",
+          "answer": "why you are tired",
+          "jp": "なぜあなたが疲れているか",
+          "why": "because 以下 → why。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "You are tired because you worked all night."
+        },
+        {
+          "id": "c02-06",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nYou go there by train.",
+          "answer": "how you go there",
+          "jp": "どうやってそこへ行くか",
+          "why": "by train → how。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "You go there by train."
+        },
+        {
+          "id": "c02-07",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nHe did it.",
+          "answer": "who did it",
+          "jp": "誰がやったか",
+          "why": "He → who。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "He did it."
+        },
+        {
+          "id": "c02-08",
+          "prompt": "具体的な文から「ぼかす部品」を作る：\nThe accident happened.",
+          "answer": "what happened",
+          "jp": "何が起きたか",
+          "why": "The accident → what。疑問詞は先頭に置き、別の主語があればその後ろに置きます。",
+          "tags": [
+            "transform",
+            "wh"
+          ],
+          "kind": "arrange",
+          "base": "The accident happened."
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "疑問詞の使い分け",
+      "desc": "何・誰・どれ・場所・時間・理由・方法を区別します。",
+      "questions": [
+        {
+          "id": "c03-01",
+          "prompt": "sushi を疑問詞で置き換えると？",
+          "answer": "what",
+          "jp": "何を",
+          "why": "置き換える内容の種類を見ます。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where",
+            "when",
+            "why",
+            "how"
+          ]
+        },
+        {
+          "id": "c03-02",
+          "prompt": "Osaka（行き先） を疑問詞で置き換えると？",
+          "answer": "where",
+          "jp": "どこへ",
+          "why": "置き換える内容の種類を見ます。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where",
+            "when",
+            "why",
+            "how"
+          ]
+        },
+        {
+          "id": "c03-03",
+          "prompt": "tomorrow を疑問詞で置き換えると？",
+          "answer": "when",
+          "jp": "いつ",
+          "why": "置き換える内容の種類を見ます。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where",
+            "when",
+            "why",
+            "how"
+          ]
+        },
+        {
+          "id": "c03-04",
+          "prompt": "Tom を疑問詞で置き換えると？",
+          "answer": "who",
+          "jp": "誰が・誰を",
+          "why": "置き換える内容の種類を見ます。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where",
+            "when",
+            "why",
+            "how"
+          ]
+        },
+        {
+          "id": "c03-05",
+          "prompt": "because I was tired を疑問詞で置き換えると？",
+          "answer": "why",
+          "jp": "なぜ",
+          "why": "置き換える内容の種類を見ます。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where",
+            "when",
+            "why",
+            "how"
+          ]
+        },
+        {
+          "id": "c03-06",
+          "prompt": "by train を疑問詞で置き換えると？",
+          "answer": "how",
+          "jp": "どうやって",
+          "why": "置き換える内容の種類を見ます。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where",
+            "when",
+            "why",
+            "how"
+          ]
+        },
+        {
+          "id": "c03-07",
+          "prompt": "二つの選択肢のうち一つ を疑問詞で置き換えると？",
+          "answer": "which",
+          "jp": "どれ",
+          "why": "置き換える内容の種類を見ます。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where",
+            "when",
+            "why",
+            "how"
+          ]
+        },
+        {
+          "id": "c03-08",
+          "prompt": "行き先を知っている。\nI know ___ you go.",
+          "answer": "where",
+          "jp": "どこに行くか知っている。",
+          "why": "行き先は場所。whatではなくwhere。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "options": [
+            "what",
+            "where",
+            "when",
+            "who"
+          ],
+          "base": "I know what you go."
+        },
+        {
+          "id": "c03-09",
+          "prompt": "行き先を知っている。「I know what you go.」のどこを直す？",
+          "answer": "I know where you go.",
+          "jp": "普段どこに行くか知っている。",
+          "why": "I know と you go は使えています。行き先の部品は where にします。",
+          "tags": [
+            "wh"
+          ],
+          "kind": "choice",
+          "base": "I know what you go.",
+          "options": [
+            "I know what you go.",
+            "I know where you go.",
+            "I know when you go."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "疑問詞が主語になる場合",
+      "desc": "「誰が・何が」を疑問詞が担当している場合、別の主語は基本的に不要です。",
+      "questions": [
+        {
+          "id": "c04-01",
+          "prompt": "何が起きたか",
+          "answer": "what happened",
+          "jp": "何が起きたか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-02",
+          "prompt": "何が重要か",
+          "answer": "what matters",
+          "jp": "何が重要か",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-03",
+          "prompt": "何が効果的か",
+          "answer": "what works",
+          "jp": "何が効果的か",
+          "why": "what が「何が」。works は「うまく動く・効果がある」。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-04",
+          "prompt": "何が変わったか",
+          "answer": "what changed",
+          "jp": "何が変わったか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-05",
+          "prompt": "誰がやったか",
+          "answer": "who did it",
+          "jp": "誰がやったか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-06",
+          "prompt": "誰が来たか",
+          "answer": "who came",
+          "jp": "誰が来たか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-07",
+          "prompt": "誰が知っているか",
+          "answer": "who knows",
+          "jp": "誰が知っているか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-08",
+          "prompt": "どれが動くか",
+          "answer": "which works",
+          "jp": "どれが動くか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-09",
+          "prompt": "何がこれから起きるか",
+          "answer": "what will happen",
+          "jp": "何がこれから起きるか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-10",
+          "prompt": "誰がこれからやるか",
+          "answer": "who will do it",
+          "jp": "誰がこれからやるか",
+          "why": "疑問詞が「誰が・何が」です。現在形では単数を想定する基本例を優先します。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c04-11",
+          "prompt": "普段誰がその作業をするか知りたい。",
+          "answer": "I want to know who does it.",
+          "jp": "普段誰がやるか知りたい。",
+          "why": "who が「誰が」。通常の単数想定の現在形は does。これからの担当なら who will do it です。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "choice",
+          "base": "I want to know who do it.",
+          "options": [
+            "I want to know who do it.",
+            "I want to know who does it.",
+            "I want to know who will do it."
+          ]
+        },
+        {
+          "id": "c04-12",
+          "prompt": "機械のどれがその処理を行うかを知っている。どれが自然？",
+          "answer": "I know what does it.",
+          "jp": "何がそれを行うか知っている。",
+          "why": "この文では what が「何が」。does it は「それを行う」。直接疑問の do/does とは異なります。",
+          "tags": [
+            "subject",
+            "verb"
+          ],
+          "kind": "choice",
+          "options": [
+            "I know what does it.",
+            "I know what do it.",
+            "I know what to do."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "疑問詞とは別に主語がある場合",
+      "desc": "疑問詞が理由・場所などを担当する場合、誰が・何が、を別に入れます。",
+      "questions": [
+        {
+          "id": "c05-01",
+          "prompt": "何が起きたか",
+          "answer": "what happened",
+          "jp": "何が起きたか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-02",
+          "prompt": "どこで起きたか",
+          "answer": "where it happened",
+          "jp": "どこで起きたか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-03",
+          "prompt": "いつ起きたか",
+          "answer": "when it happened",
+          "jp": "いつ起きたか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-04",
+          "prompt": "なぜ起きたか",
+          "answer": "why it happened",
+          "jp": "なぜ起きたか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-05",
+          "prompt": "どうやって起きたか",
+          "answer": "how it happened",
+          "jp": "どうやって起きたか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-06",
+          "prompt": "彼がどこで働くか",
+          "answer": "where he works",
+          "jp": "彼がどこで働くか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-07",
+          "prompt": "彼女がいつ始めるか",
+          "answer": "when she starts",
+          "jp": "彼女がいつ始めるか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-08",
+          "prompt": "彼らがなぜ勉強するか",
+          "answer": "why they study",
+          "jp": "彼らがなぜ勉強するか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-09",
+          "prompt": "あなたが何をしたか",
+          "answer": "what you did",
+          "jp": "あなたが何をしたか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-10",
+          "prompt": "どう動くか",
+          "answer": "how it works",
+          "jp": "どう動くか",
+          "why": "what happened のwhatは主語。他の例では疑問詞と主語を区別します。",
+          "tags": [
+            "subject",
+            "order"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c05-11",
+          "prompt": "なぜ重要か知っている。基本形を選ぶ。",
+          "answer": "I know why it matters.",
+          "jp": "なぜそれが重要なのか知っている。",
+          "why": "I know why it までは合っています。it の現在形は通常 matters。強調する does matter という表現もあります。",
+          "tags": [
+            "verb"
+          ],
+          "kind": "choice",
+          "base": "I know why it matter.",
+          "options": [
+            "I know why it matter.",
+            "I know why it matters.",
+            "I know why matters it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "チャンクから直接疑問文へ",
+      "desc": "相手に直接尋ねるときだけ、do/does/did や be、助動詞の位置を変更します。",
+      "questions": [
+        {
+          "id": "c06-01",
+          "prompt": "直接質問に変換：\nwhat happened",
+          "answer": "What happened?",
+          "jp": "何が起きたの？",
+          "why": "what が主語なので語順は同じ。",
+          "tags": [
+            "subject"
+          ],
+          "kind": "arrange",
+          "base": "what happened"
+        },
+        {
+          "id": "c06-02",
+          "prompt": "直接質問に変換：\nwho did it",
+          "answer": "Who did it?",
+          "jp": "誰がやったの？",
+          "why": "who が主語。",
+          "tags": [
+            "subject"
+          ],
+          "kind": "arrange",
+          "base": "who did it"
+        },
+        {
+          "id": "c06-03",
+          "prompt": "直接質問に変換：\nwhat you want",
+          "answer": "What do you want?",
+          "jp": "何が欲しい？",
+          "why": "youの現在形はdo。",
+          "tags": [
+            "do"
+          ],
+          "kind": "arrange",
+          "base": "what you want"
+        },
+        {
+          "id": "c06-04",
+          "prompt": "直接質問に変換：\nwhen it starts",
+          "answer": "When does it start?",
+          "jp": "いつ始まる？",
+          "why": "doesを置き、startsをstartに戻す。",
+          "tags": [
+            "do",
+            "verb"
+          ],
+          "kind": "arrange",
+          "base": "when it starts"
+        },
+        {
+          "id": "c06-05",
+          "prompt": "直接質問に変換：\nwhere he lives",
+          "answer": "Where does he live?",
+          "jp": "彼はどこに住んでいる？",
+          "why": "doesの後ろはlive。",
+          "tags": [
+            "do",
+            "verb"
+          ],
+          "kind": "arrange",
+          "base": "where he lives"
+        },
+        {
+          "id": "c06-06",
+          "prompt": "直接質問に変換：\nwhy it happened",
+          "answer": "Why did it happen?",
+          "jp": "なぜ起きた？",
+          "why": "didの後ろはhappen。",
+          "tags": [
+            "do",
+            "past"
+          ],
+          "kind": "arrange",
+          "base": "why it happened"
+        },
+        {
+          "id": "c06-07",
+          "prompt": "直接質問に変換：\nwhat you did",
+          "answer": "What did you do?",
+          "jp": "何をした？",
+          "why": "didの後ろはdo。",
+          "tags": [
+            "do",
+            "past"
+          ],
+          "kind": "arrange",
+          "base": "what you did"
+        },
+        {
+          "id": "c06-08",
+          "prompt": "直接質問に変換：\nwhere you are going",
+          "answer": "Where are you going?",
+          "jp": "どこに向かっている？",
+          "why": "areを主語の前に出す。",
+          "tags": [
+            "be",
+            "order"
+          ],
+          "kind": "arrange",
+          "base": "where you are going"
+        },
+        {
+          "id": "c06-09",
+          "prompt": "直接質問に変換：\nwhy you are tired",
+          "answer": "Why are you tired?",
+          "jp": "なぜ疲れている？",
+          "why": "areを前に出す。",
+          "tags": [
+            "be"
+          ],
+          "kind": "arrange",
+          "base": "why you are tired"
+        },
+        {
+          "id": "c06-10",
+          "prompt": "直接質問に変換：\nhow you can fix it",
+          "answer": "How can you fix it?",
+          "jp": "どう直せる？",
+          "why": "canを主語の前に出す。",
+          "tags": [
+            "order"
+          ],
+          "kind": "arrange",
+          "base": "how you can fix it"
+        },
+        {
+          "id": "c06-11",
+          "prompt": "直接質問に変換：\nwhat to do",
+          "answer": "What should I do?",
+          "jp": "どうしたらいい？",
+          "why": "自分の判断を直接聞く場合の一例。",
+          "tags": [
+            "to",
+            "subject"
+          ],
+          "kind": "arrange",
+          "base": "what to do"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "文章全体を疑問文にする",
+      "desc": "前半だけを質問にすると、後半の疑問詞チャンクは基本的に変わりません。",
+      "questions": [
+        {
+          "id": "c07-01",
+          "prompt": "文全体を質問に：\nYou know when it starts.",
+          "answer": "Do you know when it starts?",
+          "jp": "いつ始まるか知っている？",
+          "why": "最初の動詞だけ疑問文にする。後ろの小さな文はそのまま。",
+          "tags": [
+            "order",
+            "do"
+          ],
+          "kind": "arrange",
+          "base": "You know when it starts."
+        },
+        {
+          "id": "c07-02",
+          "prompt": "文全体を質問に：\nYou know where he lives.",
+          "answer": "Do you know where he lives?",
+          "jp": "彼がどこに住むか知っている？",
+          "why": "最初の動詞だけ疑問文にする。後ろの小さな文はそのまま。",
+          "tags": [
+            "order",
+            "do"
+          ],
+          "kind": "arrange",
+          "base": "You know where he lives."
+        },
+        {
+          "id": "c07-03",
+          "prompt": "文全体を質問に：\nYou want to know who did it.",
+          "answer": "Do you want to know who did it?",
+          "jp": "誰がやったか知りたい？",
+          "why": "最初の動詞だけ疑問文にする。後ろの小さな文はそのまま。",
+          "tags": [
+            "order",
+            "do"
+          ],
+          "kind": "arrange",
+          "base": "You want to know who did it."
+        },
+        {
+          "id": "c07-04",
+          "prompt": "文全体を質問に：\nYou remember what happened.",
+          "answer": "Do you remember what happened?",
+          "jp": "何が起きたか覚えている？",
+          "why": "最初の動詞だけ疑問文にする。後ろの小さな文はそのまま。",
+          "tags": [
+            "order",
+            "do"
+          ],
+          "kind": "arrange",
+          "base": "You remember what happened."
+        },
+        {
+          "id": "c07-05",
+          "prompt": "文全体を質問に：\nYou know why it matters.",
+          "answer": "Do you know why it matters?",
+          "jp": "なぜ重要か知っている？",
+          "why": "最初の動詞だけ疑問文にする。後ろの小さな文はそのまま。",
+          "tags": [
+            "order",
+            "do"
+          ],
+          "kind": "arrange",
+          "base": "You know why it matters."
+        },
+        {
+          "id": "c07-06",
+          "prompt": "文全体を質問に：\nYou know where you are going.",
+          "answer": "Do you know where you are going?",
+          "jp": "どこに向かっているか分かる？",
+          "why": "最初の動詞だけ疑問文にする。後ろの小さな文はそのまま。",
+          "tags": [
+            "order",
+            "do"
+          ],
+          "kind": "arrange",
+          "base": "You know where you are going."
+        },
+        {
+          "id": "c07-07",
+          "prompt": "正しい基本形を選ぶ。",
+          "answer": "Do you know when it starts?",
+          "jp": "いつ始まるか知っていますか？",
+          "why": "後半の when it starts は直接質問ではありません。",
+          "tags": [
+            "order"
+          ],
+          "kind": "choice",
+          "options": [
+            "Do you know when does it start?",
+            "Do you know when it starts?",
+            "Do you know when it start?"
+          ]
+        },
+        {
+          "id": "c07-08",
+          "prompt": "なぜ重要か知っていますか？ 基本形を選ぶ。",
+          "answer": "Do you know why it matters?",
+          "jp": "なぜそれが重要なのか知っていますか？",
+          "why": "前半の Do you know は正しい。後半は独立した小さな文なので it matters の s は残ります。",
+          "tags": [
+            "order",
+            "verb"
+          ],
+          "kind": "choice",
+          "base": "Do you know why it matter?",
+          "options": [
+            "Do you know why it matter?",
+            "Do you know why it matters?",
+            "Do you know why does it matter?"
+          ]
+        },
+        {
+          "id": "c07-09",
+          "prompt": "今どこに向かっているか知っている。",
+          "answer": "I know where you are going.",
+          "jp": "今どこに向かっているか知っている。",
+          "why": "I know where は正しい。後半は you are going の順番です。",
+          "tags": [
+            "order",
+            "be"
+          ],
+          "kind": "choice",
+          "base": "I know where are you going.",
+          "options": [
+            "I know where are you going.",
+            "I know where you are going.",
+            "I know where are you go."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "title": "動詞の形と意味の変換",
+      "desc": "現在・過去・進行・未来のほか、判断を表す should も比較します。",
+      "questions": [
+        {
+          "id": "c08-01",
+          "prompt": "do を使う部品：普段何をするか",
+          "answer": "what I do",
+          "jp": "普段何をするか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-02",
+          "prompt": "do を使う部品：何をしたか",
+          "answer": "what I did",
+          "jp": "何をしたか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-03",
+          "prompt": "do を使う部品：今何をしているか",
+          "answer": "what I'm doing",
+          "jp": "今何をしているか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange",
+          "alt": [
+            "what I am doing"
+          ]
+        },
+        {
+          "id": "c08-04",
+          "prompt": "do を使う部品：これから何をするか",
+          "answer": "what I will do",
+          "jp": "これから何をするか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-05",
+          "prompt": "do を使う部品：どうしたらいいか",
+          "answer": "what I should do",
+          "jp": "どうしたらいいか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-06",
+          "prompt": "do を使う部品：どうしようか",
+          "answer": "what to do",
+          "jp": "どうしようか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-07",
+          "prompt": "go を使う部品：普段どこに行くか",
+          "answer": "where I go",
+          "jp": "普段どこに行くか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-08",
+          "prompt": "go を使う部品：どこに行ったか",
+          "answer": "where I went",
+          "jp": "どこに行ったか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-09",
+          "prompt": "go を使う部品：今どこに向かっているか",
+          "answer": "where I'm going",
+          "jp": "今どこに向かっているか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange",
+          "alt": [
+            "where I am going"
+          ]
+        },
+        {
+          "id": "c08-10",
+          "prompt": "go を使う部品：これからどこに行くか",
+          "answer": "where I will go",
+          "jp": "これからどこに行くか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-11",
+          "prompt": "go を使う部品：どこに行ったらいいか",
+          "answer": "where I should go",
+          "jp": "どこに行ったらいいか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-12",
+          "prompt": "go を使う部品：行き先の判断",
+          "answer": "where to go",
+          "jp": "行き先の判断",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-13",
+          "prompt": "start を使う部品：いつ始まるか",
+          "answer": "when it starts",
+          "jp": "いつ始まるか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-14",
+          "prompt": "start を使う部品：いつ始まったか",
+          "answer": "when it started",
+          "jp": "いつ始まったか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-15",
+          "prompt": "start を使う部品：これからいつ始まるか",
+          "answer": "when it will start",
+          "jp": "これからいつ始まるか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-16",
+          "prompt": "eat を使う部品：何を食べたか",
+          "answer": "what I ate",
+          "jp": "何を食べたか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-17",
+          "prompt": "eat を使う部品：今何を食べているか",
+          "answer": "what I'm eating",
+          "jp": "今何を食べているか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange",
+          "alt": [
+            "what I am eating"
+          ]
+        },
+        {
+          "id": "c08-18",
+          "prompt": "eat を使う部品：何を食べようか",
+          "answer": "what to eat",
+          "jp": "何を食べようか",
+          "why": "動詞の形が変わると時間・進行・判断の意味が変わります。should と to は単なる時制ではありません。",
+          "tags": [
+            "verb",
+            "tense"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c08-19",
+          "prompt": "今、大阪に向かっている。",
+          "answer": "You are going to Osaka.",
+          "jp": "あなたは大阪に向かっています。",
+          "why": "going は進行中を表します。主語 you の後に are を入れます。",
+          "tags": [
+            "be",
+            "tense"
+          ],
+          "kind": "choice",
+          "base": "You going to Osaka.",
+          "options": [
+            "You going to Osaka.",
+            "You are going to Osaka.",
+            "You go to Osaka."
+          ]
+        },
+        {
+          "id": "c08-20",
+          "prompt": "「普段どこへ行くか」を言う場合は？",
+          "answer": "I know where you go.",
+          "jp": "普段どこに行くか知っている。",
+          "why": "go は普段の行動。今向かっているなら where you are going。",
+          "tags": [
+            "order",
+            "tense"
+          ],
+          "kind": "choice",
+          "base": "I know where are you go.",
+          "options": [
+            "I know where are you go.",
+            "I know where you go.",
+            "I know where you are going."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c09",
+      "title": "疑問詞＋to＋動詞",
+      "desc": "どうしようか、使い方、行き先などを表す部品です。常に未来という意味ではありません。",
+      "questions": [
+        {
+          "id": "c09-01",
+          "prompt": "どうしたらいいか",
+          "answer": "what to do",
+          "jp": "どうしたらいいか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-02",
+          "prompt": "どこに行ったらいいか",
+          "answer": "where to go",
+          "jp": "どこに行ったらいいか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-03",
+          "prompt": "いつ始めたらいいか",
+          "answer": "when to start",
+          "jp": "いつ始めたらいいか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-04",
+          "prompt": "誰に聞いたらいいか",
+          "answer": "who to ask",
+          "jp": "誰に聞いたらいいか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-05",
+          "prompt": "使い方",
+          "answer": "how to use it",
+          "jp": "使い方",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-06",
+          "prompt": "どれを選ぼうか",
+          "answer": "which to choose",
+          "jp": "どれを選ぼうか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-07",
+          "prompt": "何を食べようか",
+          "answer": "what to eat",
+          "jp": "何を食べようか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-08",
+          "prompt": "何を買おうか",
+          "answer": "what to buy",
+          "jp": "何を買おうか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-09",
+          "prompt": "何て言ったらいいか",
+          "answer": "what to say",
+          "jp": "何て言ったらいいか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-10",
+          "prompt": "どこに車を停めようか",
+          "answer": "where to park",
+          "jp": "どこに車を停めようか",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-11",
+          "prompt": "直し方",
+          "answer": "how to fix it",
+          "jp": "直し方",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-12",
+          "prompt": "そこへの行き方",
+          "answer": "how to get there",
+          "jp": "そこへの行き方",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        },
+        {
+          "id": "c09-13",
+          "prompt": "始め方",
+          "answer": "how to start",
+          "jp": "始め方",
+          "why": "疑問詞＋to＋動詞の基本形。行動・選択・方法を表します。",
+          "tags": [
+            "to"
+          ],
+          "kind": "arrange"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": "誰の行動なのか",
+      "desc": "to の行動主体は文脈で決まります。必要なら主語を明示します。",
+      "questions": [
+        {
+          "id": "c10-01",
+          "prompt": "自分がどうしたらいいか分かっています。",
+          "answer": "I know what I should do.",
+          "jp": "自分がどうしたらいいか分かっています。",
+          "why": "誰の行動かを明示するには疑問詞＋主語＋should＋動詞。",
+          "tags": [
+            "subject",
+            "to"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what I should do"
+        },
+        {
+          "id": "c10-02",
+          "prompt": "あなたがどうしたらいいか分かっています。",
+          "answer": "I know what you should do.",
+          "jp": "あなたがどうしたらいいか分かっています。",
+          "why": "誰の行動かを明示するには疑問詞＋主語＋should＋動詞。",
+          "tags": [
+            "subject",
+            "to"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what you should do"
+        },
+        {
+          "id": "c10-03",
+          "prompt": "彼がどうしたらいいか分かっています。",
+          "answer": "I know what he should do.",
+          "jp": "彼がどうしたらいいか分かっています。",
+          "why": "誰の行動かを明示するには疑問詞＋主語＋should＋動詞。",
+          "tags": [
+            "subject",
+            "to"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what he should do"
+        },
+        {
+          "id": "c10-04",
+          "prompt": "彼女がどうしたらいいか分かっています。",
+          "answer": "I know what she should do.",
+          "jp": "彼女がどうしたらいいか分かっています。",
+          "why": "誰の行動かを明示するには疑問詞＋主語＋should＋動詞。",
+          "tags": [
+            "subject",
+            "to"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what she should do"
+        },
+        {
+          "id": "c10-05",
+          "prompt": "私たちがどうしたらいいか分かっています。",
+          "answer": "I know what we should do.",
+          "jp": "私たちがどうしたらいいか分かっています。",
+          "why": "誰の行動かを明示するには疑問詞＋主語＋should＋動詞。",
+          "tags": [
+            "subject",
+            "to"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what we should do"
+        },
+        {
+          "id": "c10-06",
+          "prompt": "彼らがどうしたらいいか分かっています。",
+          "answer": "I know what they should do.",
+          "jp": "彼らがどうしたらいいか分かっています。",
+          "why": "誰の行動かを明示するには疑問詞＋主語＋should＋動詞。",
+          "tags": [
+            "subject",
+            "to"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what they should do"
+        },
+        {
+          "id": "c10-07",
+          "prompt": "I'll tell you where to go.\n行くのは通常誰？",
+          "answer": "相手",
+          "jp": "行き先をあなたに教える。",
+          "why": "tell you の相手が行くと解釈される場面です。",
+          "tags": [
+            "subject"
+          ],
+          "kind": "choice",
+          "options": [
+            "自分",
+            "相手",
+            "常に誰か不明"
+          ]
+        },
+        {
+          "id": "c10-08",
+          "prompt": "Tell me what to do.\n行動するのは通常誰？",
+          "answer": "自分",
+          "jp": "どうしたらいいか教えて。",
+          "why": "me が指す話し手が行動します。",
+          "tags": [
+            "subject"
+          ],
+          "kind": "choice",
+          "options": [
+            "自分",
+            "相手",
+            "必ず第三者"
+          ]
+        },
+        {
+          "id": "c10-09",
+          "prompt": "I know where to go. を「あなたがどこに行ったらいいか分かっている」に変える。",
+          "answer": "I know where you should go.",
+          "jp": "あなたがどこに行ったらいいか分かっている。",
+          "why": "where はそのまま。行く人を you と明示し、判断を示す should を加えます。",
+          "tags": [
+            "subject",
+            "to"
+          ],
+          "kind": "arrange",
+          "base": "I know where to go."
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": "前半チャンクを交換する",
+      "desc": "後ろを固定して、前の部品だけを変えます。",
+      "questions": [
+        {
+          "id": "c11-01",
+          "prompt": "どうしたらいいか分かっている。",
+          "answer": "I know what to do.",
+          "jp": "どうしたらいいか分かっている。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-02",
+          "prompt": "どうしたらいいか分からない。",
+          "answer": "I don't know what to do.",
+          "jp": "どうしたらいいか分からない。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I don't know",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-03",
+          "prompt": "どうしたらいいか知りたい。",
+          "answer": "I want to know what to do.",
+          "jp": "どうしたらいいか知りたい。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I want to know",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-04",
+          "prompt": "どうしたらいいか知る必要がある。",
+          "answer": "I need to know what to do.",
+          "jp": "どうしたらいいか知る必要がある。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I need to know",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-05",
+          "prompt": "どうしたらいいか分かる？",
+          "answer": "Do you know what to do?",
+          "jp": "どうしたらいいか分かる？",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "Do you know",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-06",
+          "prompt": "どうしようか考えている。",
+          "answer": "I'm thinking about what to do.",
+          "jp": "どうしようか考えている。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I'm thinking about",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-07",
+          "prompt": "どうするか決めた。",
+          "answer": "I've decided what to do.",
+          "jp": "どうするか決めた。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I've decided",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-08",
+          "prompt": "どうしたらいいかよく分からない。",
+          "answer": "I'm not sure what to do.",
+          "jp": "どうしたらいいかよく分からない。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I'm not sure",
+          "back": "what to do"
+        },
+        {
+          "id": "c11-09",
+          "prompt": "どうしたらいいか教えて。",
+          "answer": "Tell me what to do.",
+          "jp": "どうしたらいいか教えて。",
+          "why": "後半は同じ。前半を交換すると意図が変わります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "Tell me",
+          "back": "what to do"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "title": "チャンクの接続ルール",
+      "desc": "know / think / thinking about のように、後ろにつながる形をセットで覚えます。",
+      "questions": [
+        {
+          "id": "c12-01",
+          "prompt": "何が起きたか知っている。\n___ what happened.",
+          "answer": "I know",
+          "jp": "何が起きたか知っている。",
+          "why": "know はこの疑問詞チャンクを直接つなげられます。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I know",
+            "I think about to",
+            "I think"
+          ],
+          "front": "I know",
+          "back": "what happened"
+        },
+        {
+          "id": "c12-02",
+          "prompt": "何を食べようか考えている。\n___ what to eat.",
+          "answer": "I'm thinking about",
+          "jp": "何を食べようか考えている。",
+          "why": "think about は考える対象をつなげます。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I think",
+            "I'm thinking about",
+            "I know"
+          ],
+          "front": "I'm thinking about",
+          "back": "what to eat"
+        },
+        {
+          "id": "c12-03",
+          "prompt": "うまく動くと思う。\n___ it works.",
+          "answer": "I think",
+          "jp": "うまく動くと思う。",
+          "why": "意見を述べる think には内容を述べる文をつなげます。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I think",
+            "I think about",
+            "I wonder"
+          ],
+          "front": "I think",
+          "back": "it works"
+        },
+        {
+          "id": "c12-04",
+          "prompt": "無事だといいな。\n___ you are okay.",
+          "answer": "I hope",
+          "jp": "無事だといいな。",
+          "why": "hope に願う内容をつなげます。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I hope",
+            "I want",
+            "I worry about"
+          ],
+          "front": "I hope",
+          "back": "you are okay"
+        },
+        {
+          "id": "c12-05",
+          "prompt": "何が起きたか推測できる。\n___ what happened.",
+          "answer": "I can guess",
+          "jp": "何が起きたか推測できる。",
+          "why": "can guess は推測できることを自然に示す一例です。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I think",
+            "I can guess",
+            "I hope"
+          ],
+          "front": "I can guess",
+          "back": "what happened"
+        },
+        {
+          "id": "c12-06",
+          "prompt": "行った方がいいと思う。\n___ you should go.",
+          "answer": "I think",
+          "jp": "行った方がいいと思う。",
+          "why": "you should go が意見の内容です。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I think",
+            "I'm thinking about",
+            "I like"
+          ],
+          "front": "I think",
+          "back": "you should go"
+        },
+        {
+          "id": "c12-07",
+          "prompt": "あなたが持っているものが欲しい。\n___ what you have.",
+          "answer": "I want",
+          "jp": "あなたが持っているものが欲しい。",
+          "why": "what you have は物を指す部品。質問の内容とは違います。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I want",
+            "I wonder",
+            "I hope"
+          ],
+          "front": "I want",
+          "back": "what you have"
+        },
+        {
+          "id": "c12-08",
+          "prompt": "どうしたらいいか分かったと思う。\n___ what to do.",
+          "answer": "I think I know",
+          "jp": "どうしたらいいか分かったと思う。",
+          "why": "think の後ろに I know what to do という文が入ります。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "options": [
+            "I think",
+            "I think I know",
+            "I hope"
+          ],
+          "front": "I think I know",
+          "back": "what to do"
+        },
+        {
+          "id": "c12-09",
+          "prompt": "「何を食べようか考えている」に直す。",
+          "answer": "I'm thinking about what to eat.",
+          "jp": "何を食べようか考えている。",
+          "why": "what to eat は正しい部品。前半を I think から I’m thinking about に置き換えます。",
+          "tags": [
+            "connection"
+          ],
+          "kind": "choice",
+          "base": "I think what to eat.",
+          "options": [
+            "I think what to eat.",
+            "I'm thinking about what to eat.",
+            "I know what to eat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "title": "ジャンル別の動詞24種類",
+      "desc": "知識・判断・確認・その他の4グループ。動詞の後ろに何がつながるか例文で学びます。",
+      "questions": [
+        {
+          "id": "c13-01",
+          "prompt": "何が起きたか知っている。",
+          "answer": "I know what happened.",
+          "jp": "何が起きたか知っている。",
+          "why": "知識・理解の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what happened"
+        },
+        {
+          "id": "c13-02",
+          "prompt": "言いたいことは理解している。",
+          "answer": "I understand what you mean.",
+          "jp": "言いたいことは理解している。",
+          "why": "知識・理解の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I understand",
+          "back": "what you mean"
+        },
+        {
+          "id": "c13-03",
+          "prompt": "何が起きたか覚えている。",
+          "answer": "I remember what happened.",
+          "jp": "何が起きたか覚えている。",
+          "why": "知識・理解の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I remember",
+          "back": "what happened"
+        },
+        {
+          "id": "c13-04",
+          "prompt": "あなたが言ったことを忘れた。",
+          "answer": "I forgot what you said.",
+          "jp": "あなたが言ったことを忘れた。",
+          "why": "知識・理解の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I forgot",
+          "back": "what you said"
+        },
+        {
+          "id": "c13-05",
+          "prompt": "使い方を学んだ。",
+          "answer": "I learned how to use it.",
+          "jp": "使い方を学んだ。",
+          "why": "知識・理解の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I learned",
+          "back": "how to use it"
+        },
+        {
+          "id": "c13-06",
+          "prompt": "なぜ重要か気づいた。",
+          "answer": "I realized why it matters.",
+          "jp": "なぜ重要か気づいた。",
+          "why": "知識・理解の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I realized",
+          "back": "why it matters"
+        },
+        {
+          "id": "c13-07",
+          "prompt": "何が起きたんだろう。",
+          "answer": "I wonder what happened.",
+          "jp": "何が起きたんだろう。",
+          "why": "考える・判断の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I wonder",
+          "back": "what happened"
+        },
+        {
+          "id": "c13-08",
+          "prompt": "何が起きたか想像できる。",
+          "answer": "I can imagine what happened.",
+          "jp": "何が起きたか想像できる。",
+          "why": "考える・判断の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I can imagine",
+          "back": "what happened"
+        },
+        {
+          "id": "c13-09",
+          "prompt": "何が起きたか推測できる。",
+          "answer": "I can guess what happened.",
+          "jp": "何が起きたか推測できる。",
+          "why": "考える・判断の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I can guess",
+          "back": "what happened"
+        },
+        {
+          "id": "c13-10",
+          "prompt": "どうするか決めた。",
+          "answer": "I decided what to do.",
+          "jp": "どうするか決めた。",
+          "why": "考える・判断の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I decided",
+          "back": "what to do"
+        },
+        {
+          "id": "c13-11",
+          "prompt": "どれを使うか選べます。",
+          "answer": "You can choose which to use.",
+          "jp": "どれを使うか選べます。",
+          "why": "考える・判断の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "You can choose",
+          "back": "which to use"
+        },
+        {
+          "id": "c13-12",
+          "prompt": "どうするか検討している。",
+          "answer": "I'm considering what to do.",
+          "jp": "どうするか検討している。",
+          "why": "考える・判断の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I'm considering",
+          "back": "what to do"
+        },
+        {
+          "id": "c13-13",
+          "prompt": "なるほど、言いたいことは分かる。",
+          "answer": "I see what you mean.",
+          "jp": "なるほど、言いたいことは分かる。",
+          "why": "見る・聞く・確認の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I see",
+          "back": "what you mean"
+        },
+        {
+          "id": "c13-14",
+          "prompt": "あなたの言ったことを聞いた。",
+          "answer": "I heard what you said.",
+          "jp": "あなたの言ったことを聞いた。",
+          "why": "見る・聞く・確認の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I heard",
+          "back": "what you said"
+        },
+        {
+          "id": "c13-15",
+          "prompt": "いつ始まるか確認する。",
+          "answer": "I'll check when it starts.",
+          "jp": "いつ始まるか確認する。",
+          "why": "見る・聞く・確認の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I'll check",
+          "back": "when it starts"
+        },
+        {
+          "id": "c13-16",
+          "prompt": "誰がやったか調べる。",
+          "answer": "I'll find out who did it.",
+          "jp": "誰がやったか調べる。",
+          "why": "見る・聞く・確認の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I'll find out",
+          "back": "who did it"
+        },
+        {
+          "id": "c13-17",
+          "prompt": "何が変わったか気づいた。",
+          "answer": "I noticed what changed.",
+          "jp": "何が変わったか気づいた。",
+          "why": "見る・聞く・確認の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I noticed",
+          "back": "what changed"
+        },
+        {
+          "id": "c13-18",
+          "prompt": "あなたが書いたものを読んだ。",
+          "answer": "I read what you wrote.",
+          "jp": "あなたが書いたものを読んだ。",
+          "why": "見る・聞く・確認の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I read",
+          "back": "what you wrote"
+        },
+        {
+          "id": "c13-19",
+          "prompt": "あなたがやっていることが好き。",
+          "answer": "I like what you do.",
+          "jp": "あなたがやっていることが好き。",
+          "why": "その他の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I like",
+          "back": "what you do"
+        },
+        {
+          "id": "c13-20",
+          "prompt": "あなたが持っているものが欲しい。",
+          "answer": "I want what you have.",
+          "jp": "あなたが持っているものが欲しい。",
+          "why": "その他の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I want",
+          "back": "what you have"
+        },
+        {
+          "id": "c13-21",
+          "prompt": "あなたが持っているものが必要だ。",
+          "answer": "I need what you have.",
+          "jp": "あなたが持っているものが必要だ。",
+          "why": "その他の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I need",
+          "back": "what you have"
+        },
+        {
+          "id": "c13-22",
+          "prompt": "あなたが言ったことを信じる。",
+          "answer": "I believe what you said.",
+          "jp": "あなたが言ったことを信じる。",
+          "why": "その他の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I believe",
+          "back": "what you said"
+        },
+        {
+          "id": "c13-23",
+          "prompt": "起きたことを受け入れる。",
+          "answer": "I accept what happened.",
+          "jp": "起きたことを受け入れる。",
+          "why": "その他の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I accept",
+          "back": "what happened"
+        },
+        {
+          "id": "c13-24",
+          "prompt": "使い方を説明する。",
+          "answer": "I'll explain how to use it.",
+          "jp": "使い方を説明する。",
+          "why": "その他の表現。この例では後半を直接つなげられます。すべての後半に使えるわけではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "arrange",
+          "front": "I'll explain",
+          "back": "how to use it"
+        },
+        {
+          "id": "c13-25",
+          "prompt": "「あなたが持っているものが欲しい」に合うのは？",
+          "answer": "I want what you have.",
+          "jp": "あなたが持っているものが欲しい。",
+          "why": "what you have は「持っているもの」。何かを知りたいという質問の意味ではありません。",
+          "tags": [
+            "connection",
+            "vocab"
+          ],
+          "kind": "choice",
+          "options": [
+            "I want what you have.",
+            "I want to know what you have.",
+            "I know what you have."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "title": "実際の会話で使い分ける",
+      "desc": "日本語訳だけではなく、場面に合う表現を選びます。",
+      "questions": [
+        {
+          "id": "c14-01",
+          "prompt": "自分が何をしているか分かっているよ。",
+          "answer": "I know what I'm doing.",
+          "jp": "自分が何をしているか分かっているよ。",
+          "why": "危険な作業を注意された場面。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what I'm doing"
+        },
+        {
+          "id": "c14-02",
+          "prompt": "どうしたらいいか分からない。",
+          "answer": "I don't know what to do.",
+          "jp": "どうしたらいいか分からない。",
+          "why": "作業に失敗して困っている。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I don't know",
+          "back": "what to do"
+        },
+        {
+          "id": "c14-03",
+          "prompt": "何を食べようか考えている。",
+          "answer": "I'm thinking about what to eat.",
+          "jp": "何を食べようか考えている。",
+          "why": "食事を選ぶ。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I'm thinking about",
+          "back": "what to eat"
+        },
+        {
+          "id": "c14-04",
+          "prompt": "どこに行ったらいいか分かっている。",
+          "answer": "I know where to go.",
+          "jp": "どこに行ったらいいか分かっている。",
+          "why": "行き先を確認する。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "where to go"
+        },
+        {
+          "id": "c14-05",
+          "prompt": "直し方が分からない。",
+          "answer": "I don't know how to fix it.",
+          "jp": "直し方が分からない。",
+          "why": "PCの不具合。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I don't know",
+          "back": "how to fix it"
+        },
+        {
+          "id": "c14-06",
+          "prompt": "なぜ起きたか知りたい。",
+          "answer": "I want to know why it happened.",
+          "jp": "なぜ起きたか知りたい。",
+          "why": "セキュリティー障害を調査する。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I want to know",
+          "back": "why it happened"
+        },
+        {
+          "id": "c14-07",
+          "prompt": "どこに車を停めたらいいか分からない。",
+          "answer": "I don't know where to park.",
+          "jp": "どこに車を停めたらいいか分からない。",
+          "why": "トラックの駐車場所。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I don't know",
+          "back": "where to park"
+        },
+        {
+          "id": "c14-08",
+          "prompt": "どこで荷降ろししたらいいか分かりますか？",
+          "answer": "Do you know where to unload the cargo?",
+          "jp": "どこで荷降ろししたらいいか分かりますか？",
+          "why": "荷降ろしの場所を聞く。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "Do you know",
+          "back": "where to unload the cargo"
+        },
+        {
+          "id": "c14-09",
+          "prompt": "次にどこに行ったらいいか教えて。",
+          "answer": "Tell me where to go next.",
+          "jp": "次にどこに行ったらいいか教えて。",
+          "why": "次の配送先を確認する。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "Tell me",
+          "back": "where to go next"
+        },
+        {
+          "id": "c14-10",
+          "prompt": "どこで給油したらいいか知りたい。",
+          "answer": "I want to know where to refuel.",
+          "jp": "どこで給油したらいいか知りたい。",
+          "why": "給油場所を探す。",
+          "tags": [
+            "context",
+            "connection"
+          ],
+          "kind": "arrange",
+          "front": "I want to know",
+          "back": "where to refuel"
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "title": "総合英文組み立て",
+      "desc": "知識・語順・接続・文全体の疑問形を組み合わせます。",
+      "questions": [
+        {
+          "id": "c15-01",
+          "prompt": "あなたが何を欲しいか知っている。",
+          "answer": "I know what you want.",
+          "jp": "あなたが何を欲しいか知っている。",
+          "why": "前半と後半の役割を意識して組み立てます。",
+          "tags": [
+            "connection",
+            "order"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "what you want"
+        },
+        {
+          "id": "c15-02",
+          "prompt": "どう動くか分かる？",
+          "answer": "Do you know how it works?",
+          "jp": "どう動くか分かる？",
+          "why": "前半と後半の役割を意識して組み立てます。",
+          "tags": [
+            "connection",
+            "order"
+          ],
+          "kind": "arrange",
+          "front": "Do you know",
+          "back": "how it works"
+        },
+        {
+          "id": "c15-03",
+          "prompt": "どこに行ったらいいか覚えている。",
+          "answer": "I remember where to go.",
+          "jp": "どこに行ったらいいか覚えている。",
+          "why": "前半と後半の役割を意識して組み立てます。",
+          "tags": [
+            "connection",
+            "order"
+          ],
+          "kind": "arrange",
+          "front": "I remember",
+          "back": "where to go"
+        },
+        {
+          "id": "c15-04",
+          "prompt": "誰に聞こうか考えている。",
+          "answer": "I'm thinking about who to ask.",
+          "jp": "誰に聞こうか考えている。",
+          "why": "前半と後半の役割を意識して組み立てます。",
+          "tags": [
+            "connection",
+            "order"
+          ],
+          "kind": "arrange",
+          "front": "I'm thinking about",
+          "back": "who to ask"
+        },
+        {
+          "id": "c15-05",
+          "prompt": "あなたがどこに行ったらいいか分かっている。",
+          "answer": "I know where you should go.",
+          "jp": "あなたがどこに行ったらいいか分かっている。",
+          "why": "前半と後半の役割を意識して組み立てます。",
+          "tags": [
+            "connection",
+            "order"
+          ],
+          "kind": "arrange",
+          "front": "I know",
+          "back": "where you should go"
+        },
+        {
+          "id": "c15-06",
+          "prompt": "いつ始まるか確認します。",
+          "answer": "I'll check when it starts.",
+          "jp": "いつ始まるか確認します。",
+          "why": "前半と後半の役割を意識して組み立てます。",
+          "tags": [
+            "connection",
+            "order"
+          ],
+          "kind": "arrange",
+          "front": "I'll check",
+          "back": "when it starts"
+        },
+        {
+          "id": "c15-07",
+          "prompt": "どうしたらいいか分かったと思う。",
+          "answer": "I think I know what to do.",
+          "jp": "どうしたらいいか分かったと思う。",
+          "why": "前半と後半の役割を意識して組み立てます。",
+          "tags": [
+            "connection",
+            "order"
+          ],
+          "kind": "arrange",
+          "front": "I think",
+          "back": "I know what to do"
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "title": "自由英作文・弱点復習",
+      "desc": "見本なしで入力します。登録された別解は受け付けます。未登録の英文は自動で不正解にせず、自己確認に回します。",
+      "questions": [
+        {
+          "id": "c16-01",
+          "prompt": "なぜそれが重要なのか知りたい。",
+          "answer": "I want to know why it matters.",
+          "jp": "なぜそれが重要なのか知りたい。",
+          "why": "見本と比較してください。別解や文脈による違いは自己確認できます。",
+          "tags": [
+            "free",
+            "connection"
+          ],
+          "kind": "type",
+          "alt": [],
+          "front": "I want to know",
+          "back": "why it matters"
+        },
+        {
+          "id": "c16-02",
+          "prompt": "どうしたらいいか分からない。",
+          "answer": "I don't know what to do.",
+          "jp": "どうしたらいいか分からない。",
+          "why": "見本と比較してください。別解や文脈による違いは自己確認できます。",
+          "tags": [
+            "free",
+            "connection"
+          ],
+          "kind": "type",
+          "alt": [
+            "I do not know what to do."
+          ],
+          "front": "I don't know",
+          "back": "what to do"
+        },
+        {
+          "id": "c16-03",
+          "prompt": "あなたがどこに行ったらいいか分かっている。",
+          "answer": "I know where you should go.",
+          "jp": "あなたがどこに行ったらいいか分かっている。",
+          "why": "見本と比較してください。別解や文脈による違いは自己確認できます。",
+          "tags": [
+            "free",
+            "connection"
+          ],
+          "kind": "type",
+          "alt": [],
+          "front": "I know",
+          "back": "where you should go"
+        },
+        {
+          "id": "c16-04",
+          "prompt": "いつ始まるか知っていますか？",
+          "answer": "Do you know when it starts?",
+          "jp": "いつ始まるか知っていますか？",
+          "why": "見本と比較してください。別解や文脈による違いは自己確認できます。",
+          "tags": [
+            "free",
+            "connection"
+          ],
+          "kind": "type",
+          "alt": [],
+          "front": "Do you know",
+          "back": "when it starts"
+        },
+        {
+          "id": "c16-05",
+          "prompt": "何を食べようか考えています。",
+          "answer": "I'm thinking about what to eat.",
+          "jp": "何を食べようか考えています。",
+          "why": "見本と比較してください。別解や文脈による違いは自己確認できます。",
+          "tags": [
+            "free",
+            "connection"
+          ],
+          "kind": "type",
+          "alt": [
+            "I am thinking about what to eat."
+          ],
+          "front": "I'm thinking about",
+          "back": "what to eat"
+        },
+        {
+          "id": "c16-06",
+          "prompt": "自分が何をしているか分かっている。",
+          "answer": "I know what I'm doing.",
+          "jp": "自分が何をしているか分かっている。",
+          "why": "見本と比較してください。別解や文脈による違いは自己確認できます。",
+          "tags": [
+            "free",
+            "connection"
+          ],
+          "kind": "type",
+          "alt": [
+            "I know what I am doing."
+          ],
+          "front": "I know",
+          "back": "what I'm doing"
+        },
+        {
+          "id": "c16-07",
+          "prompt": "何が起きたか知っています。",
+          "answer": "I know what happened.",
+          "jp": "何が起きたか知っています。",
+          "why": "見本と比較してください。別解や文脈による違いは自己確認できます。",
+          "tags": [
+            "free",
+            "connection"
+          ],
+          "kind": "type",
+          "alt": [],
+          "front": "I know",
+          "back": "what happened"
+        }
+      ]
+    }
+  ],
+  "backs": [
+    {
+      "text": "what happened",
+      "meaning": "何が起きたか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "what changed",
+      "meaning": "何が変わったか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "what works",
+      "meaning": "何が効果的か",
+      "type": "wh_clause"
+    },
+    {
+      "text": "what you mean",
+      "meaning": "あなたが言いたいこと",
+      "type": "wh_clause"
+    },
+    {
+      "text": "what you want",
+      "meaning": "あなたが何を欲しいか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "what you need",
+      "meaning": "あなたが何を必要としているか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "what you did",
+      "meaning": "あなたが何をしたか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "who did it",
+      "meaning": "誰がやったか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "where you live",
+      "meaning": "あなたがどこに住むか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "where you are going",
+      "meaning": "あなたがどこに向かっているか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "when it starts",
+      "meaning": "いつ始まるか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "why it matters",
+      "meaning": "なぜ重要か",
+      "type": "wh_clause"
+    },
+    {
+      "text": "why it happened",
+      "meaning": "なぜ起きたか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "how it works",
+      "meaning": "どう動くか",
+      "type": "wh_clause"
+    },
+    {
+      "text": "what to do",
+      "meaning": "どうしたらいいか",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "where to go",
+      "meaning": "どこに行ったらいいか",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "when to start",
+      "meaning": "いつ始めたらいいか",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "who to ask",
+      "meaning": "誰に聞いたらいいか",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "how to use it",
+      "meaning": "使い方",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "what to eat",
+      "meaning": "何を食べようか",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "what to say",
+      "meaning": "何て言ったらいいか",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "where to park",
+      "meaning": "どこに停めたらいいか",
+      "type": "wh_infinitive"
+    },
+    {
+      "text": "it works",
+      "meaning": "うまく動く",
+      "type": "statement"
+    },
+    {
+      "text": "you should go",
+      "meaning": "あなたは行った方がいい",
+      "type": "statement"
+    },
+    {
+      "text": "what you have",
+      "meaning": "あなたが持っているもの",
+      "type": "nominal_what_clause"
+    }
+  ],
+  "fronts": [
+    {
+      "id": "f00",
+      "text": "I know",
+      "meaning": "分かっている",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f01",
+      "text": "I don't know",
+      "meaning": "分からない",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f02",
+      "text": "I want to know",
+      "meaning": "知りたい",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f03",
+      "text": "I need to know",
+      "meaning": "知る必要がある",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f04",
+      "text": "Do you know",
+      "meaning": "分かりますか",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f05",
+      "text": "I understand",
+      "meaning": "理解している",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        12,
+        13,
+        18
+      ]
+    },
+    {
+      "id": "f06",
+      "text": "I remember",
+      "meaning": "覚えている",
+      "ok": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f07",
+      "text": "I forgot",
+      "meaning": "忘れた",
+      "ok": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f08",
+      "text": "I learned",
+      "meaning": "学んだ",
+      "ok": [
+        0,
+        1,
+        2,
+        7,
+        10,
+        11,
+        12,
+        13,
+        18
+      ]
+    },
+    {
+      "id": "f09",
+      "text": "I wonder",
+      "meaning": "どうなんだろうと思う",
+      "ok": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f10",
+      "text": "I've decided",
+      "meaning": "決めた",
+      "ok": [
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f11",
+      "text": "I'm thinking about",
+      "meaning": "考えている",
+      "ok": [
+        0,
+        1,
+        4,
+        5,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f12",
+      "text": "I'm not sure",
+      "meaning": "よく分からない",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "f13",
+      "text": "Tell me",
+      "meaning": "教えて",
+      "ok": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "f14",
+      "text": "Show me",
+      "meaning": "見せて・教えて",
+      "ok": [
+        1,
+        2,
+        3,
+        13,
+        18
+      ]
+    },
+    {
+      "id": "f15",
+      "text": "I'll check",
+      "meaning": "確認する",
+      "ok": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        10,
+        12,
+        13,
+        15,
+        18,
+        21
+      ]
+    },
+    {
+      "id": "f16",
+      "text": "I'll find out",
+      "meaning": "調べてみる",
+      "ok": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21
+      ]
+    },
+    {
+      "id": "f17",
+      "text": "I think",
+      "meaning": "と思う",
+      "ok": [
+        22,
+        23
+      ]
+    },
+    {
+      "id": "f18",
+      "text": "I believe",
+      "meaning": "と信じている",
+      "ok": [
+        22,
+        23
+      ]
+    },
+    {
+      "id": "f19",
+      "text": "I want",
+      "meaning": "が欲しい",
+      "ok": [
+        24
+      ]
+    },
+    {
+      "id": "f20",
+      "text": "I need",
+      "meaning": "が必要",
+      "ok": [
+        24
+      ]
+    }
+  ],
+  "overrides": {
+    "17:14": [
+      "不自然",
+      "考える対象なら I'm thinking about what to do."
+    ],
+    "17:19": [
+      "不自然",
+      "考える対象なら I'm thinking about what to eat."
+    ],
+    "17:15": [
+      "不自然",
+      "考える対象なら I'm thinking about where to go."
+    ],
+    "17:17": [
+      "不自然",
+      "考える対象なら I'm thinking about who to ask."
+    ],
+    "17:0": [
+      "不自然",
+      "起きたことについて考えているなら I'm thinking about what happened."
+    ],
+    "19:0": [
+      "文脈が必要",
+      "起きたことを望むという読み方には特殊な文脈が必要です。"
+    ],
+    "11:22": [
+      "修正が必要",
+      "通常は whether it works または how it works など、意味に合う部品を使います。"
+    ]
+  },
+  "translations": {
+    "I know what happened": "何が起きたか知っています。",
+    "I know what changed": "何が変わったか分かっている。",
+    "I know what works": "何が効果的か分かっている。",
+    "I know what you mean": "あなたが言いたいこと分かっている。",
+    "I know what you want": "あなたが何を欲しいか知っている。",
+    "I know what you need": "あなたが何を必要としているか分かっている。",
+    "I know what you did": "あなたが何をしたか分かっている。",
+    "I know who did it": "誰がやったか分かっている。",
+    "I know where you live": "あなたがどこに住むか分かっている。",
+    "I know where you are going": "あなたがどこに向かっているか分かっている。",
+    "I know when it starts": "いつ始まるか分かっている。",
+    "I know why it matters": "なぜ重要か分かっている。",
+    "I know why it happened": "なぜ起きたか分かっている。",
+    "I know how it works": "どう動くか分かっている。",
+    "I know what to do": "どうしたらいいか分かっている。",
+    "I don't know what to do": "どうしたらいいか分からない。",
+    "I want to know what to do": "どうしたらいいか知りたい。",
+    "I need to know what to do": "どうしたらいいか知る必要がある。",
+    "Do you know what to do": "どうしたらいいか分かる？",
+    "I wonder what to do": "どうしようかなと思う。",
+    "I've decided what to do": "どうするか決めた。",
+    "I'm thinking about what to do": "どうしようか考えている。",
+    "I'm not sure what to do": "どうしたらいいかよく分からない。",
+    "Tell me what to do": "どうしたらいいか教えて。",
+    "I know what I should do": "自分がどうしたらいいか分かっています。",
+    "I know what you should do": "あなたがどうしたらいいか分かっています。",
+    "I know what he should do": "彼がどうしたらいいか分かっています。",
+    "I know what she should do": "彼女がどうしたらいいか分かっています。",
+    "I know what we should do": "私たちがどうしたらいいか分かっています。",
+    "I know what they should do": "彼らがどうしたらいいか分かっています。",
+    "I'm thinking about what to eat": "何を食べようか考えている。",
+    "I think it works": "うまく動くと思う。",
+    "I hope you are okay": "無事だといいな。",
+    "I can guess what happened": "何が起きたか推測できる。",
+    "I think you should go": "あなたは行った方がいいと思う。",
+    "I want what you have": "あなたが持っているものが欲しい。",
+    "I think I know what to do": "どうしたらいいか分かったと思う。",
+    "I understand what you mean": "言いたいことは理解している。",
+    "I remember what happened": "何が起きたか覚えている。",
+    "I forgot what you said": "あなたが言ったことを忘れた。",
+    "I learned how to use it": "使い方を学んだ。",
+    "I realized why it matters": "なぜ重要か気づいた。",
+    "I wonder what happened": "何が起きたんだろう。",
+    "I can imagine what happened": "何が起きたか想像できる。",
+    "I decided what to do": "どうするか決めた。",
+    "You can choose which to use": "どれを使うか選べます。",
+    "I'm considering what to do": "どうするか検討している。",
+    "I see what you mean": "なるほど、言いたいことは分かる。",
+    "I heard what you said": "あなたの言ったことを聞いた。",
+    "I'll check when it starts": "いつ始まるか確認します。",
+    "I'll find out who did it": "誰がやったか調べる。",
+    "I noticed what changed": "何が変わったか気づいた。",
+    "I read what you wrote": "あなたが書いたものを読んだ。",
+    "I like what you do": "あなたがやっていることが好き。",
+    "I need what you have": "あなたが持っているものが必要だ。",
+    "I believe what you said": "あなたが言ったことを信じる。",
+    "I accept what happened": "起きたことを受け入れる。",
+    "I'll explain how to use it": "使い方を説明する。",
+    "I know what I'm doing": "自分が何をしているか分かっている。",
+    "I know where to go": "どこに行ったらいいか分かっている。",
+    "I don't know how to fix it": "直し方が分からない。",
+    "I want to know why it happened": "なぜ起きたか知りたい。",
+    "I don't know where to park": "どこに車を停めたらいいか分からない。",
+    "Do you know where to unload the cargo": "どこで荷降ろししたらいいか分かりますか？",
+    "Tell me where to go next": "次にどこに行ったらいいか教えて。",
+    "I want to know where to refuel": "どこで給油したらいいか知りたい。",
+    "Do you know how it works": "どう動くか分かる？",
+    "I remember where to go": "どこに行ったらいいか覚えている。",
+    "I'm thinking about who to ask": "誰に聞こうか考えている。",
+    "I know where you should go": "あなたがどこに行ったらいいか分かっている。",
+    "I want to know why it matters": "なぜそれが重要なのか知りたい。",
+    "Do you know when it starts": "いつ始まるか知っていますか？"
+  }
+}</script><script>
+'use strict';const D=JSON.parse(document.getElementById('course-data').textContent),$=id=>document.getElementById(id),app=$('app'),KEY='english-builder-chunk-v1';const all=D.levels.flatMap(l=>l.questions.map(q=>({...q,level:l.id})));const byId=new Map(all.map(q=>[q.id,q]));let state={records:{},last:null};try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&typeof s==='object'&&s.records&&typeof s.records==='object')state=s}catch{}let queue=[],idx=0,current=null,used=[],pool=[],view='chunk',ja=true,labels=true,answered=false,reviewing=false;let saveFailed=false;function save(){try{localStorage.setItem(KEY,JSON.stringify(state));saveFailed=false}catch{saveFailed=true}}function e(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function norm(s){return String(s).trim().toLowerCase().replace(/[’‘]/g,"'").replace(/\bi am\b/g,"i'm").replace(/\byou are\b/g,"you're").replace(/\bdo not\b/g,"don't").replace(/\bdoes not\b/g,"doesn't").replace(/\bdid not\b/g,"didn't").replace(/[.!?。？！]+$/g,'').replace(/\s+/g,' ')}function accepted(q,s){return [q.answer,...(q.alt||[])].some(a=>norm(a)===norm(s))}function shuffled(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}const roles={S:'誰が・何が (S)',V:'どうする (V)',O:'対象・内容 (O)',C:'状態・説明 (C)',M:'追加情報 (M)',A:'助ける部品 (to/助動詞)',W:'疑問詞',front:'前半',back:'後半'};function chunks(p){return '<div class="chunks">'+p.map(([t,r])=>`<span class="chunk ${r}"><b>${e(t)}</b>${labels?`<small>${e(roles[r]||r)}</small>`:''}</span>`).join('')+'</div>'}function speech(s){try{if(!('speechSynthesis'in window)||!('SpeechSynthesisUtterance'in window))throw Error();const u=new SpeechSynthesisUtterance(s);u.lang='en-US';u.rate=.83;u.onerror=()=>notice('読み上げできませんでした。学習は続けられます。');speechSynthesis.cancel();speechSynthesis.speak(u)}catch{notice('この端末では読み上げが利用できません。')}}function notice(s){const el=$('notice');if(el)el.textContent=s}function model(q){return q.kind==='boundary'?q.parts.map(p=>p[0]).join(' ')+'.':q.front&&q.back?q.front+' '+q.back+(/^(Do you|Have you)/.test(q.front)?'?':'.'):q.answer}function display(q){let html='';if(view==='structure'&&q.parts)html=chunks(q.parts);else if(view==='inner'&&q.inner?.length)html='<div class="nested">'+chunks(q.inner)+'</div>';else if(view==='inner'&&!q.inner?.length)html='<p class="muted">この例文には内部構造の個別データがありません。</p><p>'+e(model(q))+'</p>';else if(view==='structure'&&!q.parts)html='<p class="muted">この例文には文型の個別データがありません。</p><p>'+e(model(q))+'</p>';else if(view==='chunk'&&q.front&&q.back)html=chunks([[q.front,'front'],[q.back,'back']]);else if(view==='compare'&&q.base)html=`<p>${e(q.base)}</p><p>↓</p><p><b>${e(model(q))}</b></p>`;else html=`<p><b>${e(model(q))}</b></p>`;return html+(ja?`<p>${e(q.jp)}</p>`:'')}
+function home(){const done=all.filter(q=>state.records[q.id]?.last==='correct').length;app.innerHTML=`<section><h2>追加コース：16レベル</h2><p>骨組み → ぼかす文 → 疑問文 → 接続 → 会話。既存の12レベルを終えていなくても選べます。</p><progress max="${all.length}" value="${done}"></progress><p class="muted">直近正解 ${done} / ${all.length} 問</p>${state.last&&byId.has(state.last)?'<button class="primary" onclick="resume()">前回から再開</button>':''}<p id="notice" class="muted">${saveFailed?'端末に保存できていません。':''}</p></section><div class="lessonlist">${D.levels.map((l,i)=>`<button class="lesson" onclick="openLevel(${i})"><strong>Lv.${i+1} ${e(l.title)}</strong><small>${l.questions.length}問 ・ ${e(l.desc)}</small></button>`).join('')}</div>`}function openLevel(i,start=0){const l=D.levels[i];if(!l)return;queue=l.questions.map(q=>q.id);idx=start;reviewing=false;lessonIntro(l)}function lessonIntro(l){app.innerHTML=`<section><h2>${e(l.title)}</h2><p>${e(l.desc)}</p><details open><summary>例文とポイントを見る</summary>${l.questions.slice(0,3).map(q=>`<p><b>${e(model(q))}</b><br>${e(q.jp)}<br><small>${e(q.why)}</small></p>`).join('')}</details><button class="primary" onclick="question()">練習を始める</button></section>`}function resume(){const q=byId.get(state.last);const l=D.levels.find(l=>l.id===q.level);queue=l.questions.map(q=>q.id);idx=queue.indexOf(q.id);reviewing=false;question()}function question(){current=byId.get(queue[idx]);if(!current){app.innerHTML='<section><h2>練習完了</h2><button onclick="home()">ホームへ</button><button onclick="weak()">弱点復習</button></section>';return}answered=false;used=[];pool=shuffled(current.answer.split(/\s+/).map((t,i)=>({t,i})));state.last=current.id;save();const l=D.levels.find(l=>l.id===current.level);app.innerHTML=`<section><p class="muted">${reviewing?'復習':e(l.title)} ・ ${idx+1}/${queue.length}</p><pre><b>${e(current.prompt)}</b></pre>${current.base?`<p class="muted">元の文：${e(current.base)}</p>`:''}<div id="exercise"></div><div class="actions"><button onclick="hint()">ヒント</button><button onclick="reveal()">答えを見る</button><button onclick="question()">やり直す</button></div><div id="hint" aria-live="polite"></div><div id="result" aria-live="polite"></div><p class="muted" id="notice"></p></section><div class="actions"><button ${idx===0?'disabled':''} onclick="move(-1)">前の問題</button><button onclick="move(1)">次の問題</button><button onclick="home()">中断・ホーム</button><button onclick="shuffleQueue()">シャッフル</button></div>`;renderExercise();window.scrollTo(0,0)}function renderExercise(){if(current.options){const options=shuffled(current.options);$('exercise').innerHTML='<div class="actions">'+options.map((s,i)=>`<button data-option="${i}">${e(s)}</button>`).join('')+'</div>';$('exercise').querySelectorAll('[data-option]').forEach((b,i)=>b.onclick=()=>grade(options[i]))}else if(current.kind==='arrange'){$('exercise').innerHTML='<div id="target" class="target"></div><div id="pool" class="actions"></div><button class="primary" onclick="grade(used.map(i=>pool[i].t).join(\' \'))">答え合わせ</button> <button onclick="typeMode()">入力で答える</button>';draw()}else typeMode()}function typeMode(){$('exercise').innerHTML='<label for="typed">英文を入力</label><textarea id="typed" rows="3" autocapitalize="none" spellcheck="false" autocomplete="off"></textarea><button class="primary" onclick="grade($(\'typed\').value,true)">答え合わせ</button>'}function draw(){$('target').innerHTML=used.length?used.map((n,i)=>`<button onclick="remove(${i})">${e(pool[n].t)}</button>`).join(' '):'<span class="muted">ここに並べます</span>';$('pool').innerHTML=pool.map((p,i)=>`<button ${used.includes(i)?'disabled':''} onclick="add(${i})">${e(p.t)}</button>`).join('')}function add(i){if(!answered&&!used.includes(i)){used.push(i);draw()}}function remove(i){if(!answered){used.splice(i,1);draw()}}function hint(){$('hint').textContent=current.why+' 最初の部品：'+current.answer.split(' ')[0]}function record(status){const r=state.records[current.id]||{tries:0,wrong:0,unknown:0};r.tries++;if(status==='wrong')r.wrong++;if(status==='unknown')r.unknown++;r.last=status;r.time=Date.now();state.records[current.id]=r;save()}function grade(s,typed=false){if(answered||!s.trim())return;answered=true;const ok=accepted(current,s);const status=ok?'correct':typed?'unknown':'wrong';record(status);feedback(status,s)}function reveal(){if(answered)return;answered=true;record('unknown');feedback('unknown','')}function feedback(status,s){$('result').innerHTML=`<h3 class="${status==='correct'?'good':status==='wrong'?'bad':''}">${status==='correct'?'正解！':status==='wrong'?'見本と比較しましょう':'見本と照合・自己確認'}</h3>${s?`<p>あなたの回答：${e(s)}</p>`:''}<p>見本：<b>${e(current.answer)}</b></p>${current.alt?.length?`<p>登録済みの別解：${e(current.alt.join(' / '))}</p>`:''}<p>${e(current.why)}</p><div class="actions">${['chunk','structure','inner','compare','plain'].map((v,i)=>`<button onclick="setView('${v}')">${['会話チャンク','文型','内部構造','変換比較','英文のみ'][i]}</button>`).join('')}</div><label><input type="checkbox" ${labels?'checked':''} onchange="labels=this.checked;drawAnswer()">役割ラベル</label><label><input type="checkbox" ${ja?'checked':''} onchange="ja=this.checked;drawAnswer()">日本語</label><div id="answerView"></div><div class="actions">${/^[\x00-\x7F’]+$/.test(model(current))?'<button onclick="speech(model(current))">🔊 読み上げ</button>':''}<button onclick="copyText(model(current))">コピー</button>${status==='unknown'?'<button onclick="selfGrade(\'correct\')">自分で確認：言えた</button><button onclick="selfGrade(\'wrong\')">復習する</button>':''}<button class="primary" onclick="move(1)">次へ</button></div>`;drawAnswer();if(saveFailed)notice('端末に保存できませんでした。')}function setView(v){view=v;if(v==='plain'){ja=false;const box=document.querySelector('#result input[onchange^="ja="]');if(box)box.checked=false}drawAnswer()}function drawAnswer(){if($('answerView'))$('answerView').innerHTML=display(current)}function selfGrade(s){const r=state.records[current.id];if(r&&r.last==='unknown'){r.last=s;r.unknown=Math.max(0,r.unknown-1);if(s==='wrong')r.wrong++;save();feedback(s,'')}}async function copyText(s){try{await navigator.clipboard.writeText(s);notice('コピーしました。')}catch{notice('コピー機能が利用できません。英文を長押ししてコピーしてください。')}}function move(d){idx=Math.max(0,idx+d);question()}function shuffleQueue(){queue=shuffled(queue);idx=0;question()}function weak(){const counts={};for(const q of all){const r=state.records[q.id];if(!r)continue;for(const t of q.tags){const c=counts[t]||{tries:0,wrong:0,unknown:0};c.tries+=r.tries;c.wrong+=r.wrong;c.unknown+=r.unknown;counts[t]=c}}const tags={chunk:'チャンク理解',transform:'変換',wh:'疑問詞',subject:'主語',verb:'動詞の形',order:'語順',do:'do/does/did',past:'過去形',be:'be動詞',tense:'時間・判断',to:'疑問詞＋to',connection:'接続',vocab:'動詞',context:'使用場面',free:'自由英作文'};app.innerHTML=`<section><h2>弱点復習</h2><p class="muted">未確認の回答は誤答と分けて表示します。</p>${Object.entries(counts).map(([t,c])=>`<p><b>${e(tags[t]||t)}</b>：誤答 ${c.wrong} / ${c.tries}回 ・ 未確認 ${c.unknown}回 <button data-tag="${e(t)}">この型を練習</button></p>`).join('')||'<p>まだ記録がありません。</p>'}<button onclick="reviewTag('')">苦手・未確認の問題</button></section>`;app.querySelectorAll('[data-tag]').forEach(b=>b.onclick=()=>reviewTag(b.dataset.tag))}function reviewTag(t){queue=all.filter(q=>t?q.tags.includes(t):['wrong','unknown'].includes(state.records[q.id]?.last)).sort((a,b)=>(state.records[b.id]?.wrong||0)-(state.records[a.id]?.wrong||0)).map(q=>q.id);if(!queue.length){app.innerHTML='<section><p>対象の問題はありません。</p><button onclick="home()">ホームへ</button></section>';return}idx=0;reviewing=true;question()}
+function verdict(f,b){if(D.fronts[f].ok.includes(b))return ['自然','登録済みの学習用組み合わせです。場面により意味が変わることがあります。'];return D.overrides[f+':'+b]||['未確認','この組み合わせは登録されていません。自然さを自動断定しません。']}
+function builder(){app.innerHTML=`<section><h2>前半と後半の組み合わせ</h2><p>後半の内容を固定して、前半の意図を交換します。</p><label>前半<select id="front" onchange="buildOut()">${D.fronts.map((f,i)=>`<option value="${i}">${e(f.text)} — ${e(f.meaning)}</option>`).join('')}</select></label><label>後半<select id="back" onchange="buildOut()">${D.backs.map((b,i)=>`<option value="${i}">${e(b.text)} — ${e(b.meaning)}</option>`).join('')}</select></label><div class="actions"><button onclick="randomPair()">自然な組み合わせをランダムに</button><button onclick="setSameBack()">同じ後半で前半を変える</button></div><div id="out"></div><p id="notice" class="muted"></p></section><section><h3>動詞の形を交換</h3><p>時間・行動の判断の違いを比較します。</p><label>動詞<select id="verb" onchange="verbOut()"><option>go</option><option>do</option><option>start</option><option>eat</option></select></label><div id="verbs"></div></section>`;buildOut();verbOut()}function buildOut(){const f=+$('front').value,b=+$('back').value;const F=D.fronts[f],B=D.backs[b],v=verdict(f,b);const s=F.text+' '+B.text+(F.text.startsWith('Do you')?'?':'.');$('out').innerHTML=`${chunks([[F.text,'front'],[B.text,'back']])}<p><b>${e(s)}</b></p>${D.translations[F.text+' '+B.text]?`<p>${e(D.translations[F.text+' '+B.text])}</p>`:''}<p>前半：${e(F.meaning)} ／ 後半：${e(B.meaning)}</p><p class="${v[0]==='自然'?'good':''}"><b>${e(v[0])}</b> — ${e(v[1])}</p>${v[0]==='自然'?'<button onclick="speakPair()">🔊 読み上げ</button> <button onclick="copyPair()">コピー</button>':''}`}function pairSentence(){const F=D.fronts[+$('front').value],B=D.backs[+$('back').value];return F.text+' '+B.text+(F.text.startsWith('Do you')?'?':'.')}function speakPair(){speech(pairSentence())}function copyPair(){copyText(pairSentence())}function randomPair(){let f=Math.floor(Math.random()*D.fronts.length),ok=D.fronts[f].ok; $('front').value=f;$('back').value=ok[Math.floor(Math.random()*ok.length)];buildOut()}function setSameBack(){const b=+$('back').value,f=+$('front').value;let ids=D.fronts.map((x,i)=>x.ok.includes(b)?i:-1).filter(i=>i>=0);if(ids.length){$('front').value=ids[(ids.indexOf(f)+1)%ids.length];buildOut()}}function verbOut(){const v=$('verb').value;const l=D.levels[7];$('verbs').innerHTML=l.questions.filter(q=>q.prompt.startsWith(v+' ')).map(q=>`<p><b>${e(q.answer)}</b><br>${e(q.jp)}</p>`).join('')}
+home();
+</script></body></html>
