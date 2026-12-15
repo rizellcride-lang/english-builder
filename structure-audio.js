@@ -22,7 +22,15 @@ function start(){
   }
   const token=run;
   const pool=STRUCTURE_BANK.filter(q=>select.value==='all'||q.meta?.g===select.value);
-  const queue=pool.sort(()=>Math.random()-.5).filter((q,i,a)=>a.findIndex(x=>x.en===q.en)===i).slice(0,10);
+  const queue=[], seen=new Set();
+  while(pool.length && queue.length<10){
+    const i=Math.floor(Math.random()*pool.length);
+    const q=pool[i];
+    pool[i]=pool[pool.length-1];
+    pool.pop();
+    if(!seen.has(q.en))queue.push(q);
+    seen.add(q.en);
+  }
   let index=0;
   function failed(){
     if(token!==run)return;

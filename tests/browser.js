@@ -6,6 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {chromium} = require('playwright');
 const regression = require('./browser-regression');
+const quality = require('./quality');
 
 const key = 'english-builder-random-v1';
 const click = (root,name) => root.getByRole('button',{name,exact:true}).click();
@@ -206,8 +207,9 @@ async function check(browser,base,mobile) {
     await randomPractice(page);
     await audioError(page);
     await offline(page,base);
+    await quality(page,base);
     assert.deepEqual(errors,[]);
-    console.log(page.viewportSize(),'PASS: existing courses, random practice, history, audio error, offline, 0 browser errors');
+    console.log(page.viewportSize(),'PASS: existing courses, random practice, history, audio error, offline, 88 draws, colors, drafts, 0 browser errors');
   } finally { await context.close(); }
 }
 

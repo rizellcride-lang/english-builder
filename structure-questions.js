@@ -397,9 +397,9 @@ const STRUCTURE_EXTRA = [
     "jp": "会えるのを楽しみにしている。"
   },
   {
-    "id": "extra-067",
+    "id": "extra-067-r2",
     "pattern": "VC10",
-    "en": "He gave up trying to fix it.",
+    "en": "He gave up on trying to fix it.",
     "jp": "彼はそれを直そうとするのを諦めた。"
   },
   {
@@ -903,8 +903,8 @@ const STRUCTURE_EXTRA = [
   {
     "id": "extra-151",
     "pattern": "O02",
-    "en": "I found your keys.",
-    "jp": "あなたの鍵を見つけた。"
+    "en": "I found your keys under the couch.",
+    "jp": "ソファの下に君の鍵があったよ。"
   },
   {
     "id": "extra-152",
@@ -1671,7 +1671,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "VC02",
     "genre": "security",
     "en": "We need to investigate the incident.",
-    "jp": "そのインシデントを調査する必要がある。"
+    "jp": "その件について調査する必要がある。"
   },
   {
     "id": "extra-270",
@@ -1846,7 +1846,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "S01",
     "genre": "daily",
     "en": "You look familiar.",
-    "jp": "見覚えがある顔ですね。"
+    "jp": "どこかでお会いしたような気がします。"
   },
   {
     "id": "extra-295",
@@ -2013,7 +2013,7 @@ const STRUCTURE_EXTRA = [
     "id": "extra-318",
     "pattern": "O03",
     "genre": "work",
-    "en": "We need a larger storage space.",
+    "en": "We need a bigger storage area.",
     "jp": "もっと広い保管場所が必要だ。"
   },
   {
@@ -2063,7 +2063,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "O10",
     "genre": "security",
     "en": "We suspect that someone used a stolen password.",
-    "jp": "誰かが盗まれたパスワードを使ったと考えている。"
+    "jp": "誰かが盗んだパスワードを使ったのではないかと疑っている。"
   },
   {
     "id": "extra-326",
@@ -3204,7 +3204,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "O02",
     "genre": "travel",
     "en": "We missed our flight.",
-    "jp": "自分たちの便に乗り遅れた。"
+    "jp": "私たちは乗るはずの飛行機に乗り遅れた。"
   },
   {
     "id": "extra-489",
@@ -3400,7 +3400,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "O08",
     "genre": "family",
     "en": "We hope to see you soon.",
-    "jp": "近いうちに会えるといいね。"
+    "jp": "近いうちにお会いできるといいですね。"
   },
   {
     "id": "extra-517",
@@ -3546,8 +3546,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-537",
     "pattern": "C03",
     "genre": "work",
-    "en": "He became a manager.",
-    "jp": "彼は責任者になった。"
+    "en": "He became a manager last spring.",
+    "jp": "彼は去年の春に管理職になった。"
   },
   {
     "id": "extra-538",
@@ -3729,7 +3729,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "C08",
     "genre": "family",
     "en": "Our hope is to spend more time together.",
-    "jp": "もっと一緒に過ごしたいと思っている。"
+    "jp": "もっと一緒に過ごせたらと思っている。"
   },
   {
     "id": "extra-564",
@@ -4219,7 +4219,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "M12",
     "genre": "family",
     "en": "He watched the children while she went shopping.",
-    "jp": "彼女が買い物に行っている間、彼が子どもたちを見ていた。"
+    "jp": "彼女が買い物に行っている間、彼は子どもたちの面倒を見た。"
   },
   {
     "id": "extra-634",
@@ -4254,7 +4254,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "S01",
     "genre": "feelings",
     "en": "Nothing seems easy today.",
-    "jp": "今日は何も簡単には思えない。"
+    "jp": "今日は何をするにも難しく感じる。"
   },
   {
     "id": "extra-639",
@@ -4352,7 +4352,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "S06",
     "genre": "work",
     "en": "The customer who called earlier needs help.",
-    "jp": "さっき電話してきた顧客は助けを必要としている。"
+    "jp": "先ほど電話をくださったお客様がお困りです。"
   },
   {
     "id": "extra-653",
@@ -4597,7 +4597,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "V08",
     "genre": "daily",
     "en": "You should check the expiration date.",
-    "jp": "賞味期限などの日付を確認したほうがいい。"
+    "jp": "有効期限を確認したほうがいい。"
   },
   {
     "id": "extra-688",
@@ -4754,11 +4754,11 @@ const STRUCTURE_EXTRA = [
     "jp": "もっと丈夫な積み込み用スロープが必要だ。"
   },
   {
-    "id": "extra-710",
+    "id": "extra-710-r2",
     "pattern": "O03",
     "genre": "it",
-    "en": "I'm looking for an affordable laptop.",
-    "jp": "手頃な価格のノートパソコンを探している。"
+    "en": "I need an affordable laptop for school.",
+    "jp": "学校で使う手頃な価格のノートパソコンが必要だ。"
   },
   {
     "id": "extra-711",
@@ -4946,8 +4946,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-737",
     "pattern": "C02",
     "genre": "it",
-    "en": "The instructions are fairly simple.",
-    "jp": "手順はわりと簡単だ。"
+    "en": "The instructions are easy enough to follow.",
+    "jp": "手順は分かりやすくて、そのとおりに進められる。"
   },
   {
     "id": "extra-738",
@@ -5402,7 +5402,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "VC02",
     "genre": "work",
     "en": "The customer agreed to accept the delivery tomorrow.",
-    "jp": "顧客は明日の配送を受け入れることに同意した。"
+    "jp": "お客様は明日の配達で了承してくれた。"
   },
   {
     "id": "extra-803",
@@ -5458,7 +5458,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "VC05",
     "genre": "daily",
     "en": "Let me carry that for you.",
-    "jp": "それを持たせて。"
+    "jp": "それ、私が持ちますよ。"
   },
   {
     "id": "extra-811",
@@ -5520,8 +5520,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-819",
     "pattern": "VC08",
     "genre": "daily",
-    "en": "I had my watch repaired.",
-    "jp": "腕時計を修理してもらった。"
+    "en": "I got my watch fixed at a local shop.",
+    "jp": "近所の店で腕時計を直してもらった。"
   },
   {
     "id": "extra-820",
@@ -5759,7 +5759,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "V03",
     "genre": "work",
     "en": "We're waiting for an empty loading dock.",
-    "jp": "空いている積み込み場を待っている。"
+    "jp": "積み込み場が空くのを待っている。"
   },
   {
     "id": "extra-854",
@@ -5885,14 +5885,14 @@ const STRUCTURE_EXTRA = [
     "pattern": "V12",
     "genre": "it",
     "en": "I saved the document and shut down the computer.",
-    "jp": "書類を保存してパソコンを終了した。"
+    "jp": "文書を保存してパソコンの電源を切った。"
   },
   {
     "id": "extra-872",
     "pattern": "O01",
     "genre": "daily",
-    "en": "I found something.",
-    "jp": "何かを見つけた。"
+    "en": "I found something in the drawer.",
+    "jp": "引き出しの中に何か見つけた。"
   },
   {
     "id": "extra-873",
@@ -5905,8 +5905,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-874",
     "pattern": "O02",
     "genre": "daily",
-    "en": "I forgot my glasses.",
-    "jp": "眼鏡を忘れた。"
+    "en": "I left my glasses at home.",
+    "jp": "家に眼鏡を忘れてきた。"
   },
   {
     "id": "extra-875",
@@ -5937,11 +5937,11 @@ const STRUCTURE_EXTRA = [
     "jp": "ベランダの植物に水をやった。"
   },
   {
-    "id": "extra-879",
+    "id": "extra-879-r2",
     "pattern": "O04",
     "genre": "work",
-    "en": "Please move the pallet beside the truck.",
-    "jp": "トラックの横のパレットを移動してください。"
+    "en": "Please move the pallet with the blue label.",
+    "jp": "青いラベルの付いたパレットを移動してください。"
   },
   {
     "id": "extra-880",
@@ -5969,7 +5969,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "O06",
     "genre": "it",
     "en": "I installed the update that fixed the issue.",
-    "jp": "問題を修正した更新をインストールした。"
+    "jp": "不具合を解消するための更新プログラムをインストールした。"
   },
   {
     "id": "extra-884",
@@ -6129,8 +6129,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-906",
     "pattern": "C08",
     "genre": "daily",
-    "en": "My intention is to learn something new.",
-    "jp": "何か新しいことを学ぶつもりだ。"
+    "en": "My goal this year is to learn something new.",
+    "jp": "今年の目標は何か新しいことを学ぶことだ。"
   },
   {
     "id": "extra-907",
@@ -6231,11 +6231,11 @@ const STRUCTURE_EXTRA = [
     "jp": "昨夜はほとんど眠れなかった。"
   },
   {
-    "id": "extra-921",
+    "id": "extra-921-r2",
     "pattern": "M05",
     "genre": "work",
-    "en": "Please lower the pallet slowly.",
-    "jp": "パレットをゆっくり下ろしてください。"
+    "en": "Please lower the pallet a little more slowly.",
+    "jp": "もう少しゆっくりパレットを下ろしてください。"
   },
   {
     "id": "extra-922",
@@ -6333,7 +6333,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "M12",
     "genre": "work",
     "en": "I called the customer while I was parked.",
-    "jp": "駐車している間に顧客に電話した。"
+    "jp": "車を止めている間にお客様に電話した。"
   },
   {
     "id": "extra-936",
@@ -6451,7 +6451,7 @@ const STRUCTURE_EXTRA = [
     "id": "extra-952",
     "pattern": "VC09",
     "genre": "daily",
-    "en": "I don't know which bus to take.",
+    "en": "I can't figure out which bus to take.",
     "jp": "どのバスに乗ればいいか分からない。"
   },
   {
@@ -6612,8 +6612,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-975",
     "pattern": "V10",
     "genre": "work",
-    "en": "The damaged box was returned.",
-    "jp": "破損した箱は返品された。"
+    "en": "The damaged box was sent back to the warehouse.",
+    "jp": "破損した箱は倉庫に送り返された。"
   },
   {
     "id": "extra-976",
@@ -6633,8 +6633,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-978",
     "pattern": "O01",
     "genre": "family",
-    "en": "She invited us.",
-    "jp": "彼女は私たちを招待した。"
+    "en": "She invited us over for dinner.",
+    "jp": "彼女は私たちを自宅での夕食に招いてくれた。"
   },
   {
     "id": "extra-979",
@@ -6798,18 +6798,18 @@ const STRUCTURE_EXTRA = [
     "jp": "指紋を使ってログインした。"
   },
   {
-    "id": "extra-1002",
+    "id": "extra-1002-r2",
     "pattern": "M05",
     "genre": "daily",
-    "en": "Please stir the soup gently.",
-    "jp": "スープを優しくかき混ぜてください。"
+    "en": "Please stir the soup very gently.",
+    "jp": "スープをそっと優しくかき混ぜてください。"
   },
   {
-    "id": "extra-1003",
+    "id": "extra-1003-r2",
     "pattern": "M06",
     "genre": "work",
-    "en": "The loading process took an hour.",
-    "jp": "積み込み作業には1時間かかった。"
+    "en": "We spent an hour loading the truck.",
+    "jp": "トラックへの積み込みに1時間かけた。"
   },
   {
     "id": "extra-1004",
@@ -6906,8 +6906,8 @@ const STRUCTURE_EXTRA = [
     "id": "extra-1017",
     "pattern": "VC08",
     "genre": "daily",
-    "en": "I had my shoes repaired.",
-    "jp": "靴を修理してもらった。"
+    "en": "I had my shoes repaired before the trip.",
+    "jp": "旅行の前に靴を修理してもらった。"
   },
   {
     "id": "extra-1018",
@@ -7047,7 +7047,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "V08",
     "genre": "feelings",
     "en": "You should give yourself some time.",
-    "jp": "自分に少し時間を与えたほうがいい。"
+    "jp": "もう少し時間をかけてもいいと思うよ。"
   },
   {
     "id": "extra-1038",
@@ -7106,11 +7106,11 @@ const STRUCTURE_EXTRA = [
     "jp": "建物の裏のスロープを点検した。"
   },
   {
-    "id": "extra-1046",
+    "id": "extra-1046-r2",
     "pattern": "O05",
     "genre": "daily",
-    "en": "I bought flour and butter.",
-    "jp": "小麦粉とバターを買った。"
+    "en": "I weighed the flour and butter.",
+    "jp": "小麦粉とバターの分量を量った。"
   },
   {
     "id": "extra-1047",
@@ -7897,11 +7897,11 @@ const STRUCTURE_EXTRA = [
     "jp": "無料の写真編集アプリをインストールした。"
   },
   {
-    "id": "extra-1159",
+    "id": "extra-1159-r2",
     "pattern": "O04",
     "genre": "daily",
-    "en": "I washed the blanket on the sofa.",
-    "jp": "ソファの上の毛布を洗った。"
+    "en": "I washed the blanket with the striped border.",
+    "jp": "縁がしま模様の毛布を洗った。"
   },
   {
     "id": "extra-1160",
@@ -8125,7 +8125,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "C04",
     "genre": "it",
     "en": "It's a flexible data analysis tool.",
-    "jp": "これは柔軟なデータ分析ツールだ。"
+    "jp": "これは柔軟に使えるデータ分析ツールだ。"
   },
   {
     "id": "extra-1192",
@@ -8195,7 +8195,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "C08",
     "genre": "daily",
     "en": "My resolution is to spend less money.",
-    "jp": "私の決意は出費を減らすことだ。"
+    "jp": "出費を減らそうと決めている。"
   },
   {
     "id": "extra-1202",
@@ -8237,7 +8237,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "C10",
     "genre": "daily",
     "en": "The good thing is that we still have time.",
-    "jp": "良いのはまだ時間があることだ。"
+    "jp": "幸い、まだ時間はある。"
   },
   {
     "id": "extra-1208",
@@ -8338,18 +8338,18 @@ const STRUCTURE_EXTRA = [
     "jp": "圧縮してファイルのサイズを小さくした。"
   },
   {
-    "id": "extra-1222",
+    "id": "extra-1222-r2",
     "pattern": "M05",
     "genre": "daily",
-    "en": "Please close the door quietly.",
-    "jp": "静かにドアを閉めてください。"
+    "en": "Please close the door as quietly as possible.",
+    "jp": "できるだけ静かにドアを閉めてください。"
   },
   {
-    "id": "extra-1223",
+    "id": "extra-1223-r2",
     "pattern": "M05",
     "genre": "work",
-    "en": "The truck moved gradually forward.",
-    "jp": "トラックは徐々に前に進んだ。"
+    "en": "The truck moved forward just a little.",
+    "jp": "トラックはほんの少し前に進んだ。"
   },
   {
     "id": "extra-1224",
@@ -8415,11 +8415,11 @@ const STRUCTURE_EXTRA = [
     "jp": "積み込み場が使用中だったので待った。"
   },
   {
-    "id": "extra-1233",
+    "id": "extra-1233-r2",
     "pattern": "M08",
     "genre": "family",
-    "en": "He stayed home because his child was ill.",
-    "jp": "子どもが病気だったので彼は家にいた。"
+    "en": "He took the day off because his child was ill.",
+    "jp": "子どもの具合が悪かったので、彼は仕事を休んだ。"
   },
   {
     "id": "extra-1234",
@@ -8811,7 +8811,7 @@ const STRUCTURE_EXTRA = [
     "pattern": "C10",
     "genre": "it",
     "en": "The risk is that the device could overheat.",
-    "jp": "リスクは機器が過熱する可能性があることだ。"
+    "jp": "心配なのは、機器が過熱するおそれがあることだ。"
   },
   {
     "id": "extra-1290",
@@ -8842,11 +8842,11 @@ const STRUCTURE_EXTRA = [
     "jp": "HDMIケーブルでモニターを接続した。"
   },
   {
-    "id": "extra-1294",
+    "id": "extra-1294-r2",
     "pattern": "M05",
     "genre": "daily",
-    "en": "Please press the button firmly.",
-    "jp": "ボタンをしっかり押してください。"
+    "en": "Please press the button a bit harder.",
+    "jp": "ボタンをもう少し強く押してください。"
   },
   {
     "id": "extra-1295",

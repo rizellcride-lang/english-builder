@@ -78,6 +78,19 @@ test('読み上げエラーで停止し、遅れて届いた終了通知を無�
   assert.equal(p.timers.size, 0);
 });
 
+test('音声エラー後の再開で日本語から英語に進める', () => {
+  const p = player();
+  p.start();
+  p.spoken[0].onerror({ error: 'voice-unavailable' });
+  p.start();
+  assert.equal(p.spoken[1].lang, 'ja-JP');
+  p.spoken[1].onend();
+  p.tick(3000);
+  assert.equal(p.spoken[2].lang, 'en-US');
+  p.stop();
+  assert.equal(p.status.textContent, '停止中');
+});
+
 test('再生し直した後に前回の通知が届いても現在の再生と停止を妨げない', () => {
   const p = player();
   p.start();
