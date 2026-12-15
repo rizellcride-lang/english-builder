@@ -4234,5 +4234,1349 @@ const STRUCTURE_EXTRA = [
     "genre": "travel",
     "en": "We took photos while we walked around the town.",
     "jp": "町を歩きながら写真を撮った。"
+  },
+  {
+    "id": "extra-636",
+    "pattern": "S01",
+    "genre": "daily",
+    "en": "Everybody laughed.",
+    "jp": "みんなが笑った。"
+  },
+  {
+    "id": "extra-637",
+    "pattern": "S01",
+    "genre": "work",
+    "en": "We are ready to leave.",
+    "jp": "私たちは出発する準備ができている。"
+  },
+  {
+    "id": "extra-638",
+    "pattern": "S01",
+    "genre": "feelings",
+    "en": "Nothing seems easy today.",
+    "jp": "今日は何も簡単には思えない。"
+  },
+  {
+    "id": "extra-639",
+    "pattern": "S02",
+    "genre": "daily",
+    "en": "That clock is five minutes fast.",
+    "jp": "あの時計は5分進んでいる。"
+  },
+  {
+    "id": "extra-640",
+    "pattern": "S02",
+    "genre": "work",
+    "en": "Their shipment arrived safely.",
+    "jp": "彼らの荷物は無事に届いた。"
+  },
+  {
+    "id": "extra-641",
+    "pattern": "S02",
+    "genre": "it",
+    "en": "This update fixes several bugs.",
+    "jp": "この更新でいくつかの不具合が修正される。"
+  },
+  {
+    "id": "extra-642",
+    "pattern": "S03",
+    "genre": "daily",
+    "en": "A freshly baked loaf smells wonderful.",
+    "jp": "焼きたてのパンはとてもいい匂いがする。"
+  },
+  {
+    "id": "extra-643",
+    "pattern": "S03",
+    "genre": "work",
+    "en": "Two experienced drivers joined our team.",
+    "jp": "経験豊富な運転手が2人、チームに加わった。"
+  },
+  {
+    "id": "extra-644",
+    "pattern": "S03",
+    "genre": "it",
+    "en": "My old wireless keyboard stopped working.",
+    "jp": "古い無線キーボードが動かなくなった。"
+  },
+  {
+    "id": "extra-645",
+    "pattern": "S04",
+    "genre": "daily",
+    "en": "The milk in this bottle is still fresh.",
+    "jp": "この瓶の牛乳はまだ新鮮だ。"
+  },
+  {
+    "id": "extra-646",
+    "pattern": "S04",
+    "genre": "work",
+    "en": "The pallets near the loading dock are damaged.",
+    "jp": "積み込み場の近くのパレットは壊れている。"
+  },
+  {
+    "id": "extra-647",
+    "pattern": "S04",
+    "genre": "travel",
+    "en": "The train from Osaka has arrived.",
+    "jp": "大阪からの電車が到着した。"
+  },
+  {
+    "id": "extra-648",
+    "pattern": "S05",
+    "genre": "daily",
+    "en": "Rice and vegetables are on the menu.",
+    "jp": "ご飯と野菜がメニューにある。"
+  },
+  {
+    "id": "extra-649",
+    "pattern": "S05",
+    "genre": "family",
+    "en": "My aunt and uncle live overseas.",
+    "jp": "おばとおじは海外に住んでいる。"
+  },
+  {
+    "id": "extra-650",
+    "pattern": "S05",
+    "genre": "it",
+    "en": "The camera and microphone work fine.",
+    "jp": "カメラとマイクは正常に動く。"
+  },
+  {
+    "id": "extra-651",
+    "pattern": "S06",
+    "genre": "daily",
+    "en": "The jacket I ordered finally arrived.",
+    "jp": "注文したジャケットがようやく届いた。"
+  },
+  {
+    "id": "extra-652",
+    "pattern": "S06",
+    "genre": "work",
+    "en": "The customer who called earlier needs help.",
+    "jp": "さっき電話してきた顧客は助けを必要としている。"
+  },
+  {
+    "id": "extra-653",
+    "pattern": "S06",
+    "genre": "it",
+    "en": "The file that contains the settings is missing.",
+    "jp": "設定が入っているファイルが見当たらない。"
+  },
+  {
+    "id": "extra-654",
+    "pattern": "S07",
+    "genre": "daily",
+    "en": "Cooking at home saves money.",
+    "jp": "自炊するとお金を節約できる。"
+  },
+  {
+    "id": "extra-655",
+    "pattern": "S07",
+    "genre": "work",
+    "en": "Driving in heavy rain requires extra care.",
+    "jp": "大雨の中で運転するにはいつも以上の注意が必要だ。"
+  },
+  {
+    "id": "extra-656",
+    "pattern": "S07",
+    "genre": "it",
+    "en": "Learning to code takes practice.",
+    "jp": "プログラミングを学ぶには練習が必要だ。"
+  },
+  {
+    "id": "extra-657",
+    "pattern": "S08",
+    "genre": "daily",
+    "en": "To live alone can be challenging.",
+    "jp": "一人暮らしは大変なこともある。"
+  },
+  {
+    "id": "extra-658",
+    "pattern": "S08",
+    "genre": "feelings",
+    "en": "To forgive someone takes strength.",
+    "jp": "誰かを許すには強さが必要だ。"
+  },
+  {
+    "id": "extra-659",
+    "pattern": "S08",
+    "genre": "it",
+    "en": "To maintain this system requires experience.",
+    "jp": "このシステムを維持するには経験が必要だ。"
+  },
+  {
+    "id": "extra-660",
+    "pattern": "S09",
+    "genre": "daily",
+    "en": "What you do next is up to you.",
+    "jp": "次に何をするかはあなた次第だ。"
+  },
+  {
+    "id": "extra-661",
+    "pattern": "S09",
+    "genre": "work",
+    "en": "When the goods arrive depends on traffic.",
+    "jp": "荷物がいつ届くかは交通状況による。"
+  },
+  {
+    "id": "extra-662",
+    "pattern": "S09",
+    "genre": "it",
+    "en": "How the software handles errors is important.",
+    "jp": "ソフトがエラーをどう処理するかは重要だ。"
+  },
+  {
+    "id": "extra-663",
+    "pattern": "S10",
+    "genre": "daily",
+    "en": "That the shop accepted cash only was inconvenient.",
+    "jp": "その店が現金しか受け付けなかったのは不便だった。"
+  },
+  {
+    "id": "extra-664",
+    "pattern": "S10",
+    "genre": "work",
+    "en": "That no goods were damaged was good news.",
+    "jp": "商品が一つも破損していなかったのは良い知らせだった。"
+  },
+  {
+    "id": "extra-665",
+    "pattern": "S10",
+    "genre": "feelings",
+    "en": "That you came all this way means a lot to me.",
+    "jp": "わざわざここまで来てくれたことが本当に嬉しい。"
+  },
+  {
+    "id": "extra-666",
+    "pattern": "V01",
+    "genre": "daily",
+    "en": "I take the stairs whenever possible.",
+    "jp": "できるだけ階段を使う。"
+  },
+  {
+    "id": "extra-667",
+    "pattern": "V01",
+    "genre": "work",
+    "en": "He handles customer complaints.",
+    "jp": "彼は顧客からの苦情に対応する。"
+  },
+  {
+    "id": "extra-668",
+    "pattern": "V01",
+    "genre": "it",
+    "en": "The system sends a notification every hour.",
+    "jp": "システムは1時間ごとに通知を送る。"
+  },
+  {
+    "id": "extra-669",
+    "pattern": "V02",
+    "genre": "daily",
+    "en": "I spilled coffee on my shirt.",
+    "jp": "シャツにコーヒーをこぼした。"
+  },
+  {
+    "id": "extra-670",
+    "pattern": "V02",
+    "genre": "work",
+    "en": "We received the wrong shipment.",
+    "jp": "間違った荷物を受け取った。"
+  },
+  {
+    "id": "extra-671",
+    "pattern": "V02",
+    "genre": "it",
+    "en": "I changed the default settings.",
+    "jp": "初期設定を変更した。"
+  },
+  {
+    "id": "extra-672",
+    "pattern": "V03",
+    "genre": "daily",
+    "en": "I'm looking for my glasses.",
+    "jp": "眼鏡を探している。"
+  },
+  {
+    "id": "extra-673",
+    "pattern": "V03",
+    "genre": "work",
+    "en": "We're checking the delivery documents.",
+    "jp": "配送書類を確認している。"
+  },
+  {
+    "id": "extra-674",
+    "pattern": "V03",
+    "genre": "it",
+    "en": "The app is using too much memory.",
+    "jp": "アプリがメモリを使いすぎている。"
+  },
+  {
+    "id": "extra-675",
+    "pattern": "V04",
+    "genre": "daily",
+    "en": "I've seen that movie twice.",
+    "jp": "その映画は2回見たことがある。"
+  },
+  {
+    "id": "extra-676",
+    "pattern": "V04",
+    "genre": "work",
+    "en": "The customer hasn't arrived yet.",
+    "jp": "顧客はまだ到着していない。"
+  },
+  {
+    "id": "extra-677",
+    "pattern": "V04",
+    "genre": "it",
+    "en": "We've tested the new feature.",
+    "jp": "新機能のテストを済ませた。"
+  },
+  {
+    "id": "extra-678",
+    "pattern": "V05",
+    "genre": "daily",
+    "en": "I'll make some tea.",
+    "jp": "お茶を入れるよ。"
+  },
+  {
+    "id": "extra-679",
+    "pattern": "V05",
+    "genre": "work",
+    "en": "We'll contact you as soon as possible.",
+    "jp": "できるだけ早くご連絡します。"
+  },
+  {
+    "id": "extra-680",
+    "pattern": "V05",
+    "genre": "it",
+    "en": "I'll save a copy of the file.",
+    "jp": "ファイルのコピーを保存するよ。"
+  },
+  {
+    "id": "extra-681",
+    "pattern": "V06",
+    "genre": "daily",
+    "en": "I can't find my glasses.",
+    "jp": "眼鏡が見つからない。"
+  },
+  {
+    "id": "extra-682",
+    "pattern": "V06",
+    "genre": "work",
+    "en": "We can deliver it tomorrow.",
+    "jp": "明日届けることができます。"
+  },
+  {
+    "id": "extra-683",
+    "pattern": "V06",
+    "genre": "it",
+    "en": "Can you show me the error message?",
+    "jp": "エラーメッセージを見せてもらえますか？"
+  },
+  {
+    "id": "extra-684",
+    "pattern": "V07",
+    "genre": "daily",
+    "en": "I have to take the garbage out.",
+    "jp": "ゴミを出さないといけない。"
+  },
+  {
+    "id": "extra-685",
+    "pattern": "V07",
+    "genre": "work",
+    "en": "We have to follow the safety rules.",
+    "jp": "安全規則に従わなければならない。"
+  },
+  {
+    "id": "extra-686",
+    "pattern": "V07",
+    "genre": "it",
+    "en": "You don't have to install anything.",
+    "jp": "何もインストールする必要はない。"
+  },
+  {
+    "id": "extra-687",
+    "pattern": "V08",
+    "genre": "daily",
+    "en": "You should check the expiration date.",
+    "jp": "賞味期限などの日付を確認したほうがいい。"
+  },
+  {
+    "id": "extra-688",
+    "pattern": "V08",
+    "genre": "work",
+    "en": "You should report the damage.",
+    "jp": "破損を報告したほうがいい。"
+  },
+  {
+    "id": "extra-689",
+    "pattern": "V08",
+    "genre": "it",
+    "en": "You should keep a backup.",
+    "jp": "バックアップを取っておいたほうがいい。"
+  },
+  {
+    "id": "extra-690",
+    "pattern": "V09",
+    "genre": "daily",
+    "en": "I'm going to buy some vegetables.",
+    "jp": "野菜を買うつもりだ。"
+  },
+  {
+    "id": "extra-691",
+    "pattern": "V09",
+    "genre": "work",
+    "en": "We're going to change the route.",
+    "jp": "ルートを変更する予定だ。"
+  },
+  {
+    "id": "extra-692",
+    "pattern": "V09",
+    "genre": "it",
+    "en": "I'm going to upgrade my computer.",
+    "jp": "パソコンをアップグレードする予定だ。"
+  },
+  {
+    "id": "extra-693",
+    "pattern": "V10",
+    "genre": "daily",
+    "en": "My bike was stolen last night.",
+    "jp": "昨夜自転車が盗まれた。"
+  },
+  {
+    "id": "extra-694",
+    "pattern": "V10",
+    "genre": "work",
+    "en": "The invoice was sent this morning.",
+    "jp": "請求書は今朝送られた。"
+  },
+  {
+    "id": "extra-695",
+    "pattern": "V10",
+    "genre": "security",
+    "en": "The suspicious email was blocked.",
+    "jp": "不審なメールは遮断された。"
+  },
+  {
+    "id": "extra-696",
+    "pattern": "V11",
+    "genre": "daily",
+    "en": "I threw away the empty bottles.",
+    "jp": "空き瓶を捨てた。"
+  },
+  {
+    "id": "extra-697",
+    "pattern": "V11",
+    "genre": "work",
+    "en": "The driver dropped off the packages.",
+    "jp": "運転手は荷物を届けた。"
+  },
+  {
+    "id": "extra-698",
+    "pattern": "V11",
+    "genre": "it",
+    "en": "I looked up the error code.",
+    "jp": "エラーコードを調べた。"
+  },
+  {
+    "id": "extra-699",
+    "pattern": "V12",
+    "genre": "daily",
+    "en": "I showered and got dressed.",
+    "jp": "シャワーを浴びて服を着た。"
+  },
+  {
+    "id": "extra-700",
+    "pattern": "V12",
+    "genre": "work",
+    "en": "We unloaded the goods and checked the quantity.",
+    "jp": "荷降ろしをして数量を確認した。"
+  },
+  {
+    "id": "extra-701",
+    "pattern": "V12",
+    "genre": "it",
+    "en": "I opened the terminal and ran the command.",
+    "jp": "ターミナルを開いてコマンドを実行した。"
+  },
+  {
+    "id": "extra-702",
+    "pattern": "O01",
+    "genre": "daily",
+    "en": "I found it.",
+    "jp": "それを見つけた。"
+  },
+  {
+    "id": "extra-703",
+    "pattern": "O01",
+    "genre": "family",
+    "en": "She hugged him.",
+    "jp": "彼女は彼を抱きしめた。"
+  },
+  {
+    "id": "extra-704",
+    "pattern": "O01",
+    "genre": "feelings",
+    "en": "I need you.",
+    "jp": "あなたが必要だ。"
+  },
+  {
+    "id": "extra-705",
+    "pattern": "O02",
+    "genre": "daily",
+    "en": "I locked the front door.",
+    "jp": "玄関のドアに鍵をかけた。"
+  },
+  {
+    "id": "extra-706",
+    "pattern": "O02",
+    "genre": "work",
+    "en": "I checked our schedule.",
+    "jp": "私たちの予定を確認した。"
+  },
+  {
+    "id": "extra-707",
+    "pattern": "O02",
+    "genre": "it",
+    "en": "Please enter your email address.",
+    "jp": "メールアドレスを入力してください。"
+  },
+  {
+    "id": "extra-708",
+    "pattern": "O03",
+    "genre": "daily",
+    "en": "I bought a reusable shopping bag.",
+    "jp": "繰り返し使える買い物袋を買った。"
+  },
+  {
+    "id": "extra-709",
+    "pattern": "O03",
+    "genre": "work",
+    "en": "We need a stronger loading ramp.",
+    "jp": "もっと丈夫な積み込み用スロープが必要だ。"
+  },
+  {
+    "id": "extra-710",
+    "pattern": "O03",
+    "genre": "it",
+    "en": "I'm looking for an affordable laptop.",
+    "jp": "手頃な価格のノートパソコンを探している。"
+  },
+  {
+    "id": "extra-711",
+    "pattern": "O04",
+    "genre": "daily",
+    "en": "I opened the window in the kitchen.",
+    "jp": "台所の窓を開けた。"
+  },
+  {
+    "id": "extra-712",
+    "pattern": "O04",
+    "genre": "work",
+    "en": "I inspected the tires on the trailer.",
+    "jp": "トレーラーのタイヤを点検した。"
+  },
+  {
+    "id": "extra-713",
+    "pattern": "O04",
+    "genre": "it",
+    "en": "I copied the folder on the external drive.",
+    "jp": "外付けドライブにあるフォルダーをコピーした。"
+  },
+  {
+    "id": "extra-714",
+    "pattern": "O05",
+    "genre": "daily",
+    "en": "I bought soap and shampoo.",
+    "jp": "石けんとシャンプーを買った。"
+  },
+  {
+    "id": "extra-715",
+    "pattern": "O05",
+    "genre": "work",
+    "en": "We need gloves and safety shoes.",
+    "jp": "手袋と安全靴が必要だ。"
+  },
+  {
+    "id": "extra-716",
+    "pattern": "O05",
+    "genre": "it",
+    "en": "I checked the username and password.",
+    "jp": "ユーザー名とパスワードを確認した。"
+  },
+  {
+    "id": "extra-717",
+    "pattern": "O06",
+    "genre": "daily",
+    "en": "I wore the shirt you gave me.",
+    "jp": "あなたがくれたシャツを着た。"
+  },
+  {
+    "id": "extra-718",
+    "pattern": "O06",
+    "genre": "work",
+    "en": "I followed the instructions the manager gave me.",
+    "jp": "責任者から受けた指示に従った。"
+  },
+  {
+    "id": "extra-719",
+    "pattern": "O06",
+    "genre": "it",
+    "en": "I restored the file that was accidentally deleted.",
+    "jp": "誤って削除されたファイルを復元した。"
+  },
+  {
+    "id": "extra-720",
+    "pattern": "O07",
+    "genre": "daily",
+    "en": "I hate washing dishes.",
+    "jp": "皿洗いが嫌いだ。"
+  },
+  {
+    "id": "extra-721",
+    "pattern": "O07",
+    "genre": "work",
+    "en": "I finished preparing the shipment.",
+    "jp": "出荷準備が終わった。"
+  },
+  {
+    "id": "extra-722",
+    "pattern": "O07",
+    "genre": "it",
+    "en": "I enjoy building small applications.",
+    "jp": "小さなアプリを作るのが楽しい。"
+  },
+  {
+    "id": "extra-723",
+    "pattern": "O08",
+    "genre": "daily",
+    "en": "I decided to eat less sugar.",
+    "jp": "砂糖を控えることに決めた。"
+  },
+  {
+    "id": "extra-724",
+    "pattern": "O08",
+    "genre": "work",
+    "en": "We agreed to change the delivery time.",
+    "jp": "配送時間を変更することに同意した。"
+  },
+  {
+    "id": "extra-725",
+    "pattern": "O08",
+    "genre": "it",
+    "en": "I hope to improve the software.",
+    "jp": "ソフトを改善したいと思っている。"
+  },
+  {
+    "id": "extra-726",
+    "pattern": "O09",
+    "genre": "daily",
+    "en": "I forgot where I put my keys.",
+    "jp": "鍵をどこに置いたか忘れた。"
+  },
+  {
+    "id": "extra-727",
+    "pattern": "O09",
+    "genre": "work",
+    "en": "Please tell me how much the goods weigh.",
+    "jp": "商品の重さを教えてください。"
+  },
+  {
+    "id": "extra-728",
+    "pattern": "O09",
+    "genre": "it",
+    "en": "I want to know why the connection failed.",
+    "jp": "なぜ接続に失敗したのか知りたい。"
+  },
+  {
+    "id": "extra-729",
+    "pattern": "O10",
+    "genre": "daily",
+    "en": "I realized that I was wrong.",
+    "jp": "自分が間違っていたと気づいた。"
+  },
+  {
+    "id": "extra-730",
+    "pattern": "O10",
+    "genre": "work",
+    "en": "We confirmed that the goods had arrived.",
+    "jp": "商品が届いていることを確認した。"
+  },
+  {
+    "id": "extra-731",
+    "pattern": "O10",
+    "genre": "it",
+    "en": "I discovered that the backup was incomplete.",
+    "jp": "バックアップが不完全だったと分かった。"
+  },
+  {
+    "id": "extra-732",
+    "pattern": "C01",
+    "genre": "daily",
+    "en": "The leaves turned yellow.",
+    "jp": "葉が黄色くなった。"
+  },
+  {
+    "id": "extra-733",
+    "pattern": "C01",
+    "genre": "work",
+    "en": "The engine sounds normal.",
+    "jp": "エンジンの音は正常に聞こえる。"
+  },
+  {
+    "id": "extra-734",
+    "pattern": "C01",
+    "genre": "feelings",
+    "en": "I feel relieved.",
+    "jp": "ほっとしている。"
+  },
+  {
+    "id": "extra-735",
+    "pattern": "C02",
+    "genre": "daily",
+    "en": "The bag is too heavy.",
+    "jp": "かばんが重すぎる。"
+  },
+  {
+    "id": "extra-736",
+    "pattern": "C02",
+    "genre": "work",
+    "en": "The road is quite narrow.",
+    "jp": "道路はかなり狭い。"
+  },
+  {
+    "id": "extra-737",
+    "pattern": "C02",
+    "genre": "it",
+    "en": "The instructions are fairly simple.",
+    "jp": "手順はわりと簡単だ。"
+  },
+  {
+    "id": "extra-738",
+    "pattern": "C03",
+    "genre": "daily",
+    "en": "This is my receipt.",
+    "jp": "これが私のレシートです。"
+  },
+  {
+    "id": "extra-739",
+    "pattern": "C03",
+    "genre": "work",
+    "en": "That man is our customer.",
+    "jp": "あの男性はうちの顧客です。"
+  },
+  {
+    "id": "extra-740",
+    "pattern": "C03",
+    "genre": "it",
+    "en": "This is a temporary folder.",
+    "jp": "これは一時フォルダーです。"
+  },
+  {
+    "id": "extra-741",
+    "pattern": "C04",
+    "genre": "daily",
+    "en": "It's a practical everyday bag.",
+    "jp": "これは実用的な普段使いのかばんだ。"
+  },
+  {
+    "id": "extra-742",
+    "pattern": "C04",
+    "genre": "work",
+    "en": "She's an experienced warehouse supervisor.",
+    "jp": "彼女は経験豊富な倉庫責任者だ。"
+  },
+  {
+    "id": "extra-743",
+    "pattern": "C04",
+    "genre": "it",
+    "en": "It's a lightweight open-source tool.",
+    "jp": "これは軽量なオープンソースツールだ。"
+  },
+  {
+    "id": "extra-744",
+    "pattern": "C05",
+    "genre": "daily",
+    "en": "The towel is soft and dry.",
+    "jp": "タオルは柔らかく乾いている。"
+  },
+  {
+    "id": "extra-745",
+    "pattern": "C05",
+    "genre": "work",
+    "en": "The load is secure and stable.",
+    "jp": "積み荷は固定され安定している。"
+  },
+  {
+    "id": "extra-746",
+    "pattern": "C05",
+    "genre": "it",
+    "en": "The interface is simple and intuitive.",
+    "jp": "操作画面はシンプルで直感的だ。"
+  },
+  {
+    "id": "extra-747",
+    "pattern": "C06",
+    "genre": "daily",
+    "en": "I'm pleased with the service.",
+    "jp": "サービスに満足している。"
+  },
+  {
+    "id": "extra-748",
+    "pattern": "C06",
+    "genre": "work",
+    "en": "We're ready for the next delivery.",
+    "jp": "次の配送の準備ができている。"
+  },
+  {
+    "id": "extra-749",
+    "pattern": "C06",
+    "genre": "it",
+    "en": "I'm confused about the settings.",
+    "jp": "設定がよく分からず混乱している。"
+  },
+  {
+    "id": "extra-750",
+    "pattern": "C07",
+    "genre": "daily",
+    "en": "My least favorite chore is ironing clothes.",
+    "jp": "一番嫌いな家事はアイロンがけだ。"
+  },
+  {
+    "id": "extra-751",
+    "pattern": "C07",
+    "genre": "work",
+    "en": "The priority is checking the goods for damage.",
+    "jp": "優先事項は商品の破損を確認することだ。"
+  },
+  {
+    "id": "extra-752",
+    "pattern": "C07",
+    "genre": "it",
+    "en": "The next challenge is improving performance.",
+    "jp": "次の課題は性能を改善することだ。"
+  },
+  {
+    "id": "extra-753",
+    "pattern": "C08",
+    "genre": "daily",
+    "en": "My aim is to exercise more often.",
+    "jp": "目標はもっと頻繁に運動することだ。"
+  },
+  {
+    "id": "extra-754",
+    "pattern": "C08",
+    "genre": "work",
+    "en": "Our mission is to deliver the goods safely.",
+    "jp": "私たちの使命は商品を安全に届けることだ。"
+  },
+  {
+    "id": "extra-755",
+    "pattern": "C08",
+    "genre": "it",
+    "en": "The purpose is to reduce memory usage.",
+    "jp": "目的はメモリ使用量を減らすことだ。"
+  },
+  {
+    "id": "extra-756",
+    "pattern": "C09",
+    "genre": "daily",
+    "en": "That's what I bought yesterday.",
+    "jp": "それが昨日買ったものだ。"
+  },
+  {
+    "id": "extra-757",
+    "pattern": "C09",
+    "genre": "work",
+    "en": "This is where we unload the truck.",
+    "jp": "ここがトラックの荷降ろし場所だ。"
+  },
+  {
+    "id": "extra-758",
+    "pattern": "C09",
+    "genre": "it",
+    "en": "That's why the program failed.",
+    "jp": "だからプログラムが失敗したんだ。"
+  },
+  {
+    "id": "extra-759",
+    "pattern": "C10",
+    "genre": "daily",
+    "en": "The problem is that we're out of milk.",
+    "jp": "問題は牛乳を切らしていることだ。"
+  },
+  {
+    "id": "extra-760",
+    "pattern": "C10",
+    "genre": "work",
+    "en": "The issue is that the road is blocked.",
+    "jp": "問題は道路がふさがっていることだ。"
+  },
+  {
+    "id": "extra-761",
+    "pattern": "C10",
+    "genre": "it",
+    "en": "The good news is that our data is safe.",
+    "jp": "幸いデータは無事だ。"
+  },
+  {
+    "id": "extra-762",
+    "pattern": "M01",
+    "genre": "daily",
+    "en": "I received a letter this morning.",
+    "jp": "今朝手紙を受け取った。"
+  },
+  {
+    "id": "extra-763",
+    "pattern": "M01",
+    "genre": "work",
+    "en": "The warehouse closes at six.",
+    "jp": "倉庫は6時に閉まる。"
+  },
+  {
+    "id": "extra-764",
+    "pattern": "M01",
+    "genre": "it",
+    "en": "The update completed yesterday evening.",
+    "jp": "昨夕更新が完了した。"
+  },
+  {
+    "id": "extra-765",
+    "pattern": "M02",
+    "genre": "daily",
+    "en": "I keep my keys in a drawer.",
+    "jp": "鍵は引き出しに入れている。"
+  },
+  {
+    "id": "extra-766",
+    "pattern": "M02",
+    "genre": "work",
+    "en": "We parked beside the loading dock.",
+    "jp": "積み込み場の横に駐車した。"
+  },
+  {
+    "id": "extra-767",
+    "pattern": "M02",
+    "genre": "it",
+    "en": "I saved the report in the shared folder.",
+    "jp": "共有フォルダーに報告書を保存した。"
+  },
+  {
+    "id": "extra-768",
+    "pattern": "M03",
+    "genre": "daily",
+    "en": "I floss my teeth every night.",
+    "jp": "毎晩デンタルフロスを使う。"
+  },
+  {
+    "id": "extra-769",
+    "pattern": "M03",
+    "genre": "work",
+    "en": "We inspect the vehicle once a day.",
+    "jp": "1日1回車両を点検する。"
+  },
+  {
+    "id": "extra-770",
+    "pattern": "M03",
+    "genre": "it",
+    "en": "I regularly check for software updates.",
+    "jp": "定期的にソフトの更新を確認する。"
+  },
+  {
+    "id": "extra-771",
+    "pattern": "M04",
+    "genre": "daily",
+    "en": "I opened the box with a knife.",
+    "jp": "ナイフで箱を開けた。"
+  },
+  {
+    "id": "extra-772",
+    "pattern": "M04",
+    "genre": "work",
+    "en": "We confirmed the order by telephone.",
+    "jp": "電話で注文を確認した。"
+  },
+  {
+    "id": "extra-773",
+    "pattern": "M04",
+    "genre": "it",
+    "en": "I connected the devices via Bluetooth.",
+    "jp": "Bluetoothで機器を接続した。"
+  },
+  {
+    "id": "extra-774",
+    "pattern": "M05",
+    "genre": "daily",
+    "en": "I slept very well last night.",
+    "jp": "昨夜はよく眠れた。"
+  },
+  {
+    "id": "extra-775",
+    "pattern": "M05",
+    "genre": "work",
+    "en": "Please move the truck slightly forward.",
+    "jp": "トラックを少し前に移動してください。"
+  },
+  {
+    "id": "extra-776",
+    "pattern": "M05",
+    "genre": "it",
+    "en": "The system responds much faster now.",
+    "jp": "今はシステムの反応がずっと速い。"
+  },
+  {
+    "id": "extra-777",
+    "pattern": "M06",
+    "genre": "daily",
+    "en": "I read for half an hour.",
+    "jp": "30分読書した。"
+  },
+  {
+    "id": "extra-778",
+    "pattern": "M06",
+    "genre": "work",
+    "en": "The engine ran for ten minutes.",
+    "jp": "エンジンは10分間動いていた。"
+  },
+  {
+    "id": "extra-779",
+    "pattern": "M06",
+    "genre": "it",
+    "en": "The server was offline for an hour.",
+    "jp": "サーバーは1時間停止していた。"
+  },
+  {
+    "id": "extra-780",
+    "pattern": "M07",
+    "genre": "daily",
+    "en": "I put on a jacket to stay warm.",
+    "jp": "暖かくするため上着を着た。"
+  },
+  {
+    "id": "extra-781",
+    "pattern": "M07",
+    "genre": "work",
+    "en": "We stopped to inspect the load.",
+    "jp": "積み荷を点検するため停車した。"
+  },
+  {
+    "id": "extra-782",
+    "pattern": "M07",
+    "genre": "it",
+    "en": "I added a comment to explain the code.",
+    "jp": "コードを説明するためコメントを加えた。"
+  },
+  {
+    "id": "extra-783",
+    "pattern": "M08",
+    "genre": "daily",
+    "en": "I wore boots because the ground was wet.",
+    "jp": "地面がぬれていたのでブーツを履いた。"
+  },
+  {
+    "id": "extra-784",
+    "pattern": "M08",
+    "genre": "work",
+    "en": "We arrived late because traffic was heavy.",
+    "jp": "渋滞していたので到着が遅れた。"
+  },
+  {
+    "id": "extra-785",
+    "pattern": "M08",
+    "genre": "it",
+    "en": "I disabled the feature because it caused errors.",
+    "jp": "エラーが起きるのでその機能を無効にした。"
+  },
+  {
+    "id": "extra-786",
+    "pattern": "M09",
+    "genre": "daily",
+    "en": "Take an umbrella if it looks like rain.",
+    "jp": "雨が降りそうなら傘を持っていって。"
+  },
+  {
+    "id": "extra-787",
+    "pattern": "M09",
+    "genre": "work",
+    "en": "Call the office if you have any problems.",
+    "jp": "何か問題があれば事務所に電話して。"
+  },
+  {
+    "id": "extra-788",
+    "pattern": "M09",
+    "genre": "it",
+    "en": "Save a copy if you change the file.",
+    "jp": "ファイルを変更するならコピーを保存して。"
+  },
+  {
+    "id": "extra-789",
+    "pattern": "M10",
+    "genre": "daily",
+    "en": "I was taking a shower when the phone rang.",
+    "jp": "電話が鳴ったときシャワーを浴びていた。"
+  },
+  {
+    "id": "extra-790",
+    "pattern": "M10",
+    "genre": "work",
+    "en": "Check the quantity when the goods arrive.",
+    "jp": "商品が届いたら数量を確認して。"
+  },
+  {
+    "id": "extra-791",
+    "pattern": "M10",
+    "genre": "it",
+    "en": "The screen goes dark when the battery is low.",
+    "jp": "バッテリー残量が少なくなると画面が暗くなる。"
+  },
+  {
+    "id": "extra-792",
+    "pattern": "M11",
+    "genre": "daily",
+    "en": "I stretch before I go for a run.",
+    "jp": "走りに行く前にストレッチする。"
+  },
+  {
+    "id": "extra-793",
+    "pattern": "M11",
+    "genre": "work",
+    "en": "We cleaned the truck after making the delivery.",
+    "jp": "配送を終えた後トラックを掃除した。"
+  },
+  {
+    "id": "extra-794",
+    "pattern": "M11",
+    "genre": "it",
+    "en": "Read the instructions before installing the software.",
+    "jp": "ソフトをインストールする前に説明を読んで。"
+  },
+  {
+    "id": "extra-795",
+    "pattern": "M12",
+    "genre": "daily",
+    "en": "I made breakfast while the coffee was brewing.",
+    "jp": "コーヒーを入れている間に朝食を作った。"
+  },
+  {
+    "id": "extra-796",
+    "pattern": "M12",
+    "genre": "work",
+    "en": "We checked the schedule while the truck was being loaded.",
+    "jp": "トラックに積み込んでいる間に予定を確認した。"
+  },
+  {
+    "id": "extra-797",
+    "pattern": "M12",
+    "genre": "it",
+    "en": "I read the documentation while the test was running.",
+    "jp": "テストの実行中に説明書を読んだ。"
+  },
+  {
+    "id": "extra-798",
+    "pattern": "VC01",
+    "genre": "daily",
+    "en": "I can't stand waiting in the cold.",
+    "jp": "寒い中で待つのは耐えられない。"
+  },
+  {
+    "id": "extra-799",
+    "pattern": "VC01",
+    "genre": "work",
+    "en": "We discussed changing the route.",
+    "jp": "ルートを変更することについて話し合った。"
+  },
+  {
+    "id": "extra-800",
+    "pattern": "VC01",
+    "genre": "it",
+    "en": "I recommend saving a copy first.",
+    "jp": "最初にコピーを保存することを勧める。"
+  },
+  {
+    "id": "extra-801",
+    "pattern": "VC02",
+    "genre": "daily",
+    "en": "I decided to take a day off.",
+    "jp": "1日休むことに決めた。"
+  },
+  {
+    "id": "extra-802",
+    "pattern": "VC02",
+    "genre": "work",
+    "en": "The customer agreed to accept the delivery tomorrow.",
+    "jp": "顧客は明日の配送を受け入れることに同意した。"
+  },
+  {
+    "id": "extra-803",
+    "pattern": "VC02",
+    "genre": "it",
+    "en": "I managed to restore the settings.",
+    "jp": "何とか設定を復元できた。"
+  },
+  {
+    "id": "extra-804",
+    "pattern": "VC03",
+    "genre": "daily",
+    "en": "I love to cook for my friends.",
+    "jp": "友人のために料理するのが大好きだ。"
+  },
+  {
+    "id": "extra-805",
+    "pattern": "VC03",
+    "genre": "work",
+    "en": "We began checking the goods.",
+    "jp": "商品の確認を始めた。"
+  },
+  {
+    "id": "extra-806",
+    "pattern": "VC03",
+    "genre": "it",
+    "en": "The system continued to run overnight.",
+    "jp": "システムは一晩中動き続けた。"
+  },
+  {
+    "id": "extra-807",
+    "pattern": "VC04",
+    "genre": "daily",
+    "en": "I remembered to take my umbrella.",
+    "jp": "忘れずに傘を持っていった。"
+  },
+  {
+    "id": "extra-808",
+    "pattern": "VC04",
+    "genre": "work",
+    "en": "I remember delivering goods to this address.",
+    "jp": "この住所に荷物を届けたことを覚えている。"
+  },
+  {
+    "id": "extra-809",
+    "pattern": "VC04",
+    "genre": "it",
+    "en": "Try clearing the browser cache.",
+    "jp": "試しにブラウザのキャッシュを消してみて。"
+  },
+  {
+    "id": "extra-810",
+    "pattern": "VC05",
+    "genre": "daily",
+    "en": "Let me carry that for you.",
+    "jp": "それを持たせて。"
+  },
+  {
+    "id": "extra-811",
+    "pattern": "VC05",
+    "genre": "work",
+    "en": "The supervisor had me check the paperwork.",
+    "jp": "責任者に書類を確認するよう言われた。"
+  },
+  {
+    "id": "extra-812",
+    "pattern": "VC05",
+    "genre": "it",
+    "en": "The error made the app stop.",
+    "jp": "そのエラーでアプリが停止した。"
+  },
+  {
+    "id": "extra-813",
+    "pattern": "VC06",
+    "genre": "daily",
+    "en": "I asked her to speak more slowly.",
+    "jp": "彼女にもっとゆっくり話すよう頼んだ。"
+  },
+  {
+    "id": "extra-814",
+    "pattern": "VC06",
+    "genre": "work",
+    "en": "We need the customer to sign here.",
+    "jp": "顧客にここに署名してもらう必要がある。"
+  },
+  {
+    "id": "extra-815",
+    "pattern": "VC06",
+    "genre": "it",
+    "en": "The instructions tell us to restart the computer.",
+    "jp": "説明書にはパソコンを再起動するよう書いてある。"
+  },
+  {
+    "id": "extra-816",
+    "pattern": "VC07",
+    "genre": "daily",
+    "en": "I saw the water boiling.",
+    "jp": "お湯が沸いているのが見えた。"
+  },
+  {
+    "id": "extra-817",
+    "pattern": "VC07",
+    "genre": "work",
+    "en": "I noticed a tire losing air.",
+    "jp": "タイヤの空気が抜けていることに気づいた。"
+  },
+  {
+    "id": "extra-818",
+    "pattern": "VC07",
+    "genre": "it",
+    "en": "I found the program running in the background.",
+    "jp": "プログラムが裏で動いていることに気づいた。"
+  },
+  {
+    "id": "extra-819",
+    "pattern": "VC08",
+    "genre": "daily",
+    "en": "I had my watch repaired.",
+    "jp": "腕時計を修理してもらった。"
+  },
+  {
+    "id": "extra-820",
+    "pattern": "VC08",
+    "genre": "work",
+    "en": "We had the cargo weighed.",
+    "jp": "積み荷の重さを量ってもらった。"
+  },
+  {
+    "id": "extra-821",
+    "pattern": "VC08",
+    "genre": "it",
+    "en": "I got the damaged screen replaced.",
+    "jp": "壊れた画面を交換してもらった。"
+  },
+  {
+    "id": "extra-822",
+    "pattern": "VC09",
+    "genre": "daily",
+    "en": "I can't remember where to get off.",
+    "jp": "どこで降りればいいか思い出せない。"
+  },
+  {
+    "id": "extra-823",
+    "pattern": "VC09",
+    "genre": "work",
+    "en": "Please tell me where to unload the goods.",
+    "jp": "どこで荷降ろしすればいいか教えてください。"
+  },
+  {
+    "id": "extra-824",
+    "pattern": "VC09",
+    "genre": "it",
+    "en": "I learned how to read the error logs.",
+    "jp": "エラーログの読み方を学んだ。"
+  },
+  {
+    "id": "extra-825",
+    "pattern": "VC10",
+    "genre": "daily",
+    "en": "I'm thinking about taking a cooking class.",
+    "jp": "料理教室に通おうか考えている。"
+  },
+  {
+    "id": "extra-826",
+    "pattern": "VC10",
+    "genre": "it",
+    "en": "Thanks for explaining the problem.",
+    "jp": "問題を説明してくれてありがとう。"
+  },
+  {
+    "id": "extra-827",
+    "pattern": "VC10",
+    "genre": "work",
+    "en": "We talked about improving the loading process.",
+    "jp": "積み込み作業の改善について話した。"
   }
 ];
