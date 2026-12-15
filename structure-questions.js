@@ -743,5 +743,521 @@ const STRUCTURE_EXTRA = [
     "pattern": "M12",
     "en": "I listened to music while I cooked.",
     "jp": "料理をしながら音楽を聞いた。"
+  },
+  {
+    "id": "extra-125",
+    "pattern": "S01",
+    "en": "They live nearby.",
+    "jp": "彼らは近くに住んでいる。"
+  },
+  {
+    "id": "extra-126",
+    "pattern": "S02",
+    "en": "Our manager is on vacation.",
+    "jp": "うちの責任者は休暇中だ。"
+  },
+  {
+    "id": "extra-127",
+    "pattern": "S03",
+    "en": "An old wooden bridge crosses the river.",
+    "jp": "古い木の橋が川に架かっている。"
+  },
+  {
+    "id": "extra-128",
+    "pattern": "S04",
+    "en": "The woman next to me is a nurse.",
+    "jp": "私の隣の女性は看護師だ。"
+  },
+  {
+    "id": "extra-129",
+    "pattern": "S05",
+    "en": "My phone and wallet are missing.",
+    "jp": "スマホと財布が見当たらない。"
+  },
+  {
+    "id": "extra-130",
+    "pattern": "S06",
+    "en": "The truck that I bought last year broke down.",
+    "jp": "去年買ったトラックが故障した。"
+  },
+  {
+    "id": "extra-131",
+    "pattern": "S06",
+    "en": "The person I called yesterday didn't answer.",
+    "jp": "昨日電話した相手は出なかった。"
+  },
+  {
+    "id": "extra-132",
+    "pattern": "S07",
+    "en": "Getting enough sleep is important.",
+    "jp": "十分に眠ることは大切だ。"
+  },
+  {
+    "id": "extra-133",
+    "pattern": "S08",
+    "en": "To change careers takes courage.",
+    "jp": "転職するには勇気がいる。"
+  },
+  {
+    "id": "extra-134",
+    "pattern": "S09",
+    "en": "How you spend your time matters.",
+    "jp": "時間をどう使うかが大事だ。"
+  },
+  {
+    "id": "extra-135",
+    "pattern": "S09",
+    "en": "What I need is more practice.",
+    "jp": "私に必要なのはもっと練習することだ。"
+  },
+  {
+    "id": "extra-136",
+    "pattern": "S10",
+    "en": "That nobody noticed the mistake surprised me.",
+    "jp": "誰もそのミスに気づかなかったことに驚いた。"
+  },
+  {
+    "id": "extra-137",
+    "pattern": "V01",
+    "en": "She usually takes the bus.",
+    "jp": "彼女は普段バスに乗る。"
+  },
+  {
+    "id": "extra-138",
+    "pattern": "V02",
+    "en": "I left my keys at home.",
+    "jp": "家に鍵を忘れた。"
+  },
+  {
+    "id": "extra-139",
+    "pattern": "V03",
+    "en": "They're repairing the road.",
+    "jp": "道路を修理しているところだ。"
+  },
+  {
+    "id": "extra-140",
+    "pattern": "V04",
+    "en": "I've lost my keys.",
+    "jp": "鍵をなくしてしまった。"
+  },
+  {
+    "id": "extra-141",
+    "pattern": "V05",
+    "en": "I'll help you with that.",
+    "jp": "それを手伝うよ。"
+  },
+  {
+    "id": "extra-142",
+    "pattern": "V06",
+    "en": "Can you hear me?",
+    "jp": "私の声が聞こえる？"
+  },
+  {
+    "id": "extra-143",
+    "pattern": "V07",
+    "en": "We don't have to hurry.",
+    "jp": "急ぐ必要はない。"
+  },
+  {
+    "id": "extra-144",
+    "pattern": "V08",
+    "en": "You shouldn't skip breakfast.",
+    "jp": "朝食を抜かないほうがいいよ。"
+  },
+  {
+    "id": "extra-145",
+    "pattern": "V09",
+    "en": "It's going to rain.",
+    "jp": "雨が降りそうだ。"
+  },
+  {
+    "id": "extra-146",
+    "pattern": "V10",
+    "en": "The files were deleted by mistake.",
+    "jp": "ファイルが誤って削除された。"
+  },
+  {
+    "id": "extra-147",
+    "pattern": "V11",
+    "en": "I picked up my son from school.",
+    "jp": "息子を学校まで迎えに行った。"
+  },
+  {
+    "id": "extra-148",
+    "pattern": "V11",
+    "en": "Please fill out this form.",
+    "jp": "この用紙に記入してください。"
+  },
+  {
+    "id": "extra-149",
+    "pattern": "V12",
+    "en": "I opened the door and stepped inside.",
+    "jp": "ドアを開けて中に入った。"
+  },
+  {
+    "id": "extra-150",
+    "pattern": "O01",
+    "en": "Please call me.",
+    "jp": "私に電話してください。"
+  },
+  {
+    "id": "extra-151",
+    "pattern": "O02",
+    "en": "I found your keys.",
+    "jp": "あなたの鍵を見つけた。"
+  },
+  {
+    "id": "extra-152",
+    "pattern": "O03",
+    "en": "We need a reliable internet connection.",
+    "jp": "安定したインターネット接続が必要だ。"
+  },
+  {
+    "id": "extra-153",
+    "pattern": "O04",
+    "en": "I like the house near the river.",
+    "jp": "川の近くにある家が好きだ。"
+  },
+  {
+    "id": "extra-154",
+    "pattern": "O05",
+    "en": "She speaks English and Thai.",
+    "jp": "彼女は英語とタイ語を話す。"
+  },
+  {
+    "id": "extra-155",
+    "pattern": "O06",
+    "en": "I want the laptop that you recommended.",
+    "jp": "あなたが勧めてくれたノートパソコンが欲しい。"
+  },
+  {
+    "id": "extra-156",
+    "pattern": "O07",
+    "en": "He hates getting up early.",
+    "jp": "彼は早起きするのが嫌いだ。"
+  },
+  {
+    "id": "extra-157",
+    "pattern": "O08",
+    "en": "We decided to take the train.",
+    "jp": "電車で行くことに決めた。"
+  },
+  {
+    "id": "extra-158",
+    "pattern": "O09",
+    "en": "Do you know where she lives?",
+    "jp": "彼女がどこに住んでいるか知ってる？"
+  },
+  {
+    "id": "extra-159",
+    "pattern": "O09",
+    "en": "I wonder when the store opens.",
+    "jp": "その店はいつ開くんだろう。"
+  },
+  {
+    "id": "extra-160",
+    "pattern": "O09",
+    "en": "I don't understand what he means.",
+    "jp": "彼の言いたいことが分からない。"
+  },
+  {
+    "id": "extra-161",
+    "pattern": "O10",
+    "en": "I heard that the road is closed.",
+    "jp": "道路が通行止めだと聞いた。"
+  },
+  {
+    "id": "extra-162",
+    "pattern": "O10",
+    "en": "I hope you feel better soon.",
+    "jp": "早く元気になるといいね。"
+  },
+  {
+    "id": "extra-163",
+    "pattern": "C01",
+    "en": "You look tired.",
+    "jp": "疲れているように見えるよ。"
+  },
+  {
+    "id": "extra-164",
+    "pattern": "C02",
+    "en": "This coffee is too hot.",
+    "jp": "このコーヒーは熱すぎる。"
+  },
+  {
+    "id": "extra-165",
+    "pattern": "C03",
+    "en": "He became a teacher.",
+    "jp": "彼は教師になった。"
+  },
+  {
+    "id": "extra-166",
+    "pattern": "C04",
+    "en": "She is a very patient person.",
+    "jp": "彼女はとても辛抱強い人だ。"
+  },
+  {
+    "id": "extra-167",
+    "pattern": "C05",
+    "en": "The instructions are simple and clear.",
+    "jp": "説明は簡単で分かりやすい。"
+  },
+  {
+    "id": "extra-168",
+    "pattern": "C06",
+    "en": "I'm afraid of making mistakes.",
+    "jp": "間違えるのが怖い。"
+  },
+  {
+    "id": "extra-169",
+    "pattern": "C07",
+    "en": "His job is repairing computers.",
+    "jp": "彼の仕事はパソコンの修理だ。"
+  },
+  {
+    "id": "extra-170",
+    "pattern": "C08",
+    "en": "My dream is to start my own business.",
+    "jp": "夢は自分の事業を始めることだ。"
+  },
+  {
+    "id": "extra-171",
+    "pattern": "C09",
+    "en": "This is how I usually do it.",
+    "jp": "普段はこうやっているよ。"
+  },
+  {
+    "id": "extra-172",
+    "pattern": "C10",
+    "en": "The truth is that I forgot.",
+    "jp": "実は忘れていたんだ。"
+  },
+  {
+    "id": "extra-173",
+    "pattern": "M01",
+    "en": "I woke up at six this morning.",
+    "jp": "今朝6時に起きた。"
+  },
+  {
+    "id": "extra-174",
+    "pattern": "M02",
+    "en": "We met at the station.",
+    "jp": "駅で会った。"
+  },
+  {
+    "id": "extra-175",
+    "pattern": "M03",
+    "en": "I rarely eat out.",
+    "jp": "外食はめったにしない。"
+  },
+  {
+    "id": "extra-176",
+    "pattern": "M04",
+    "en": "I sent the document by email.",
+    "jp": "メールで書類を送った。"
+  },
+  {
+    "id": "extra-177",
+    "pattern": "M05",
+    "en": "Please speak more clearly.",
+    "jp": "もう少しはっきり話してください。"
+  },
+  {
+    "id": "extra-178",
+    "pattern": "M06",
+    "en": "I've lived here for ten years.",
+    "jp": "ここに10年間住んでいる。"
+  },
+  {
+    "id": "extra-179",
+    "pattern": "M07",
+    "en": "I called to ask a question.",
+    "jp": "質問するために電話した。"
+  },
+  {
+    "id": "extra-180",
+    "pattern": "M08",
+    "en": "I took a taxi because I was late.",
+    "jp": "遅刻しそうだったのでタクシーに乗った。"
+  },
+  {
+    "id": "extra-181",
+    "pattern": "M09",
+    "en": "If it rains, we'll stay home.",
+    "jp": "雨なら家にいよう。"
+  },
+  {
+    "id": "extra-182",
+    "pattern": "M10",
+    "en": "Text me when you get home.",
+    "jp": "家に着いたらメッセージを送って。"
+  },
+  {
+    "id": "extra-183",
+    "pattern": "M11",
+    "en": "I checked the mirrors before changing lanes.",
+    "jp": "車線変更の前にミラーを確認した。"
+  },
+  {
+    "id": "extra-184",
+    "pattern": "M12",
+    "en": "Please wait here while I check the address.",
+    "jp": "住所を確認している間ここで待ってください。"
+  },
+  {
+    "id": "extra-185",
+    "pattern": "VC01",
+    "en": "She denied taking the money.",
+    "jp": "彼女はお金を取ったことを否定した。"
+  },
+  {
+    "id": "extra-186",
+    "pattern": "VC01",
+    "en": "I put off calling the bank.",
+    "jp": "銀行に電話するのを後回しにした。"
+  },
+  {
+    "id": "extra-187",
+    "pattern": "VC01",
+    "en": "Would you mind closing the door?",
+    "jp": "ドアを閉めていただけますか？"
+  },
+  {
+    "id": "extra-188",
+    "pattern": "VC01",
+    "en": "He risked losing his job.",
+    "jp": "彼は仕事を失う危険を冒した。"
+  },
+  {
+    "id": "extra-189",
+    "pattern": "VC01",
+    "en": "I recommend checking the manual.",
+    "jp": "説明書を確認することを勧める。"
+  },
+  {
+    "id": "extra-190",
+    "pattern": "VC02",
+    "en": "I can't afford to buy a new computer.",
+    "jp": "新しいパソコンを買う余裕がない。"
+  },
+  {
+    "id": "extra-191",
+    "pattern": "VC02",
+    "en": "She failed to notice the warning.",
+    "jp": "彼女は警告に気づかなかった。"
+  },
+  {
+    "id": "extra-192",
+    "pattern": "VC02",
+    "en": "He seems to understand the problem.",
+    "jp": "彼は問題を理解しているようだ。"
+  },
+  {
+    "id": "extra-193",
+    "pattern": "VC02",
+    "en": "I tend to forget people's names.",
+    "jp": "人の名前を忘れがちだ。"
+  },
+  {
+    "id": "extra-194",
+    "pattern": "VC02",
+    "en": "We chose to wait outside.",
+    "jp": "外で待つことにした。"
+  },
+  {
+    "id": "extra-195",
+    "pattern": "VC03",
+    "en": "I hate waiting in long lines.",
+    "jp": "長い列に並ぶのが嫌いだ。"
+  },
+  {
+    "id": "extra-196",
+    "pattern": "VC03",
+    "en": "She started to feel better.",
+    "jp": "彼女は体調が良くなり始めた。"
+  },
+  {
+    "id": "extra-197",
+    "pattern": "VC04",
+    "en": "I regret telling him the truth.",
+    "jp": "彼に本当のことを言ったのを後悔している。"
+  },
+  {
+    "id": "extra-198",
+    "pattern": "VC04",
+    "en": "I regret to inform you that the event is canceled.",
+    "jp": "残念ながらイベントは中止になりました。"
+  },
+  {
+    "id": "extra-199",
+    "pattern": "VC05",
+    "en": "Let us help you.",
+    "jp": "私たちに手伝わせてください。"
+  },
+  {
+    "id": "extra-200",
+    "pattern": "VC05",
+    "en": "The joke made everyone laugh.",
+    "jp": "その冗談でみんなが笑った。"
+  },
+  {
+    "id": "extra-201",
+    "pattern": "VC06",
+    "en": "I need you to check this file.",
+    "jp": "このファイルを確認してほしい。"
+  },
+  {
+    "id": "extra-202",
+    "pattern": "VC06",
+    "en": "They invited me to join the meeting.",
+    "jp": "会議に参加するよう招待された。"
+  },
+  {
+    "id": "extra-203",
+    "pattern": "VC07",
+    "en": "I caught him looking at my screen.",
+    "jp": "彼が私の画面を見ているところを見つけた。"
+  },
+  {
+    "id": "extra-204",
+    "pattern": "VC07",
+    "en": "She felt her phone vibrating.",
+    "jp": "彼女はスマホが振動しているのを感じた。"
+  },
+  {
+    "id": "extra-205",
+    "pattern": "VC08",
+    "en": "I had my tires replaced.",
+    "jp": "タイヤを交換してもらった。"
+  },
+  {
+    "id": "extra-206",
+    "pattern": "VC08",
+    "en": "He got his passport renewed.",
+    "jp": "彼はパスポートを更新してもらった。"
+  },
+  {
+    "id": "extra-207",
+    "pattern": "VC09",
+    "en": "Show me how to install the app.",
+    "jp": "アプリのインストール方法を教えて。"
+  },
+  {
+    "id": "extra-208",
+    "pattern": "VC09",
+    "en": "I'm not sure what to say.",
+    "jp": "何と言えばいいのか分からない。"
+  },
+  {
+    "id": "extra-209",
+    "pattern": "VC10",
+    "en": "I'm tired of hearing the same excuse.",
+    "jp": "同じ言い訳を聞くのはうんざりだ。"
+  },
+  {
+    "id": "extra-210",
+    "pattern": "VC10",
+    "en": "He apologized for being late.",
+    "jp": "彼は遅刻したことを謝った。"
   }
 ];
