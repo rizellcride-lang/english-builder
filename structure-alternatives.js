@@ -601,5 +601,17 @@ const STRUCTURE_ALTERNATIVES = {
   "exp-b-M04-02": [{"en":"Sketching the layout helped her learn it.","note":"図を描くことを主語にすると、覚える助けになったことを強調できます。"}],
   "exp-b-M08-03": [{"en":"We had to wait outside as no one had the key.","note":"as を使って理由を後ろに添えた言い方です。"}],
   "exp-b-M09-07": [{"en":"You're welcome to take photos if you don't use the flash.","note":"provided よりも会話で使いやすい許可の言い方です。"}],
-  "exp-b-M11-03": [{"en":"Switch off the power before taking off the cover.","note":"前後の動作をする人が同じなので、before の後を ing 形にできます。"}]
+  "exp-b-M11-03": [{"en":"Switch off the power before taking off the cover.","note":"前後の動作をする人が同じなので、before の後を ing 形にできます。"}],
+  "exp-c-S05-05": [{"en":"A flute played in harmony with a cello.","note":"with を使い、フルートを主語にして一緒に演奏した楽器を添えています。"}],
+  "exp-c-S08-10": [{"en":"I was more than a little disappointed.","note":"more than a little は、控えめに言いながら落胆が大きかったことを伝えます。"}],
+  "exp-c-V02-09": [{"en":"All the water boiled away in the kettle.","note":"boil away は水分が沸騰してなくなることを表します。"}],
+  "exp-c-V03-08": [{"en":"If you pull that hard, you'll tear the paper.","note":"破れているところを指摘する代わりに、破れる可能性を条件文で伝えています。"}],
+  "exp-c-V07-08": [{"en":"The kitchen window was my only way in.","note":"only way を使うと、ほかに入り方がなかったことを強調できます。"}],
+  "exp-c-V12-07": [{"en":"The runner tripped but got her balance back quickly.","note":"get one's balance back は regain one's balance より会話的です。"}],
+  "exp-c-O08-06": [{"en":"The company refused to discuss the dispute publicly.","note":"decline to comment は報道などで使う定型表現で、refuse よりも抑えた響きです。"}],
+  "exp-c-C06-03": [{"en":"She feels sure she'll get a good result.","note":"sure の後に節を続け、何を確信しているかを述べています。"}],
+  "exp-c-M03-08": [{"en":"He picks up empty bottles once every two weeks, on a Friday.","note":"every other Friday の間隔を言葉で説明しています。"}],
+  "exp-c-M07-05": [{"en":"I checked the pronunciation by looking up the word.","note":"目的を述べる to の代わりに、確認した方法を by で伝えています。"}],
+  "exp-c-M09-06": [{"en":"If you're unsure, ask the instructor to look over your work.","note":"if in doubt は if you are in doubt を縮めた表現です。"}],
+  "exp-c-M12-05": [{"en":"The fog got thicker as we waited for the ferry.","note":"as も、ここでは二つの状況が同時に進むことを表します。"}]
 };

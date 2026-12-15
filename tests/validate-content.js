@@ -61,7 +61,10 @@ for (const q of bank) {
   } else unique.set(key,q.id);
   counts.set(q.pattern, (counts.get(q.pattern)||0)+1);
 }
-for (const p of patterns) assert.ok(counts.get(p)>=40, 'Fewer than 40 questions in '+p);
+for (const p of patterns) {
+  const minimum = p.startsWith('VC') ? 40 : 50;
+  assert.ok(counts.get(p)>=minimum, 'Fewer than '+minimum+' questions in '+p);
+}
 const alternativeTexts = new Set(Object.values(alternatives).flat().map(a=>normalize(a.en)));
 for (const q of [...additions, ...expansion]) {
   assert.ok(!alternativeTexts.has(normalize(q.en)), 'Repeats an alternative: '+q.id);
