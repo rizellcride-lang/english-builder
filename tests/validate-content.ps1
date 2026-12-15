@@ -12,7 +12,7 @@ function Values($text, $name) {
 $ids = @(Values $questionText 'id')
 $ens = @(Values $questionText 'en')
 $ruleIds = @(Values $ruleText 'id')
-$stage2Ids = @(Values $stage2Text 'id')
+$stage2Ids = @([regex]::Matches($stage2Text, "'id'\s*:\s*'([^']*)'") | ForEach-Object { $_.Groups[1].Value })
 if (($ids | Sort-Object -Unique).Count -ne $ids.Count) { throw 'Duplicate question IDs' }
 if (($ruleIds | Sort-Object -Unique).Count -ne $ruleIds.Count) { throw 'Duplicate rule IDs' }
 if (($ens | Sort-Object -Unique).Count -ne $ens.Count) { throw 'Duplicate English sentences' }
