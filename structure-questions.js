@@ -6922,5 +6922,453 @@ const STRUCTURE_EXTRA = [
     "genre": "daily",
     "en": "I'm looking forward to spending time outdoors.",
     "jp": "屋外で過ごすのを楽しみにしている。"
+  },
+  {
+    "id": "extra-1020",
+    "pattern": "S01",
+    "genre": "daily",
+    "en": "Nobody is perfect.",
+    "jp": "完璧な人はいない。"
+  },
+  {
+    "id": "extra-1021",
+    "pattern": "S02",
+    "genre": "work",
+    "en": "The shipment has arrived.",
+    "jp": "荷物が到着した。"
+  },
+  {
+    "id": "extra-1022",
+    "pattern": "S03",
+    "genre": "daily",
+    "en": "A bright red umbrella caught my eye.",
+    "jp": "鮮やかな赤い傘が目に留まった。"
+  },
+  {
+    "id": "extra-1023",
+    "pattern": "S04",
+    "genre": "daily",
+    "en": "The clock on the wall is slow.",
+    "jp": "壁の時計は遅れている。"
+  },
+  {
+    "id": "extra-1024",
+    "pattern": "S05",
+    "genre": "family",
+    "en": "My sister and I share a room.",
+    "jp": "妹と私は同じ部屋を使っている。"
+  },
+  {
+    "id": "extra-1025",
+    "pattern": "S06",
+    "genre": "daily",
+    "en": "The person who found my wallet called me.",
+    "jp": "財布を見つけた人が電話してくれた。"
+  },
+  {
+    "id": "extra-1026",
+    "pattern": "S07",
+    "genre": "daily",
+    "en": "Eating slowly helps you enjoy your food.",
+    "jp": "ゆっくり食べると食事を楽しめる。"
+  },
+  {
+    "id": "extra-1027",
+    "pattern": "S08",
+    "genre": "feelings",
+    "en": "To make a fresh start takes courage.",
+    "jp": "新たな一歩を踏み出すには勇気がいる。"
+  },
+  {
+    "id": "extra-1028",
+    "pattern": "S09",
+    "genre": "work",
+    "en": "Who answers the phone depends on the shift.",
+    "jp": "誰が電話に出るかは勤務シフトによる。"
+  },
+  {
+    "id": "extra-1029",
+    "pattern": "S10",
+    "genre": "it",
+    "en": "That the files were still intact was reassuring.",
+    "jp": "ファイルが無事だったので安心した。"
+  },
+  {
+    "id": "extra-1030",
+    "pattern": "V01",
+    "genre": "daily",
+    "en": "I water the plants every morning.",
+    "jp": "毎朝植物に水をやる。"
+  },
+  {
+    "id": "extra-1031",
+    "pattern": "V02",
+    "genre": "daily",
+    "en": "I burned my toast this morning.",
+    "jp": "今朝トーストを焦がした。"
+  },
+  {
+    "id": "extra-1032",
+    "pattern": "V03",
+    "genre": "work",
+    "en": "The staff are checking the shipment.",
+    "jp": "スタッフが荷物を確認している。"
+  },
+  {
+    "id": "extra-1033",
+    "pattern": "V04",
+    "genre": "it",
+    "en": "I've backed up all my documents.",
+    "jp": "すべての書類をバックアップした。"
+  },
+  {
+    "id": "extra-1034",
+    "pattern": "V05",
+    "genre": "daily",
+    "en": "I'll put the kettle on.",
+    "jp": "お湯を沸かすね。"
+  },
+  {
+    "id": "extra-1035",
+    "pattern": "V06",
+    "genre": "work",
+    "en": "Can I unload here?",
+    "jp": "ここで荷降ろししてもいいですか？"
+  },
+  {
+    "id": "extra-1036",
+    "pattern": "V07",
+    "genre": "daily",
+    "en": "I have to refill the soap dispenser.",
+    "jp": "せっけんの容器に補充しなければならない。"
+  },
+  {
+    "id": "extra-1037",
+    "pattern": "V08",
+    "genre": "feelings",
+    "en": "You should give yourself some time.",
+    "jp": "自分に少し時間を与えたほうがいい。"
+  },
+  {
+    "id": "extra-1038",
+    "pattern": "V09",
+    "genre": "family",
+    "en": "We're going to celebrate her birthday.",
+    "jp": "彼女の誕生日を祝う予定だ。"
+  },
+  {
+    "id": "extra-1039",
+    "pattern": "V10",
+    "genre": "it",
+    "en": "The data was encrypted automatically.",
+    "jp": "データは自動的に暗号化された。"
+  },
+  {
+    "id": "extra-1040",
+    "pattern": "V11",
+    "genre": "daily",
+    "en": "I turned up the heating.",
+    "jp": "暖房を強めた。"
+  },
+  {
+    "id": "extra-1041",
+    "pattern": "V12",
+    "genre": "work",
+    "en": "I parked the truck and checked the paperwork.",
+    "jp": "トラックを駐車して書類を確認した。"
+  },
+  {
+    "id": "extra-1042",
+    "pattern": "O01",
+    "genre": "daily",
+    "en": "I chose this.",
+    "jp": "これを選んだ。"
+  },
+  {
+    "id": "extra-1043",
+    "pattern": "O02",
+    "genre": "daily",
+    "en": "I washed those cups.",
+    "jp": "あのカップを洗った。"
+  },
+  {
+    "id": "extra-1044",
+    "pattern": "O03",
+    "genre": "daily",
+    "en": "I bought a sturdy folding chair.",
+    "jp": "丈夫な折りたたみ椅子を買った。"
+  },
+  {
+    "id": "extra-1045",
+    "pattern": "O04",
+    "genre": "work",
+    "en": "I inspected the ramp behind the building.",
+    "jp": "建物の裏のスロープを点検した。"
+  },
+  {
+    "id": "extra-1046",
+    "pattern": "O05",
+    "genre": "daily",
+    "en": "I bought flour and butter.",
+    "jp": "小麦粉とバターを買った。"
+  },
+  {
+    "id": "extra-1047",
+    "pattern": "O06",
+    "genre": "family",
+    "en": "I thanked the neighbor who helped my mother.",
+    "jp": "母を助けてくれた近所の人にお礼を言った。"
+  },
+  {
+    "id": "extra-1048",
+    "pattern": "O07",
+    "genre": "daily",
+    "en": "I prefer shopping in the morning.",
+    "jp": "朝に買い物するほうが好きだ。"
+  },
+  {
+    "id": "extra-1049",
+    "pattern": "O08",
+    "genre": "daily",
+    "en": "I chose to stay home today.",
+    "jp": "今日は家にいることにした。"
+  },
+  {
+    "id": "extra-1050",
+    "pattern": "O09",
+    "genre": "it",
+    "en": "I wonder which setting controls the sound.",
+    "jp": "どの設定で音を調整するのだろう。"
+  },
+  {
+    "id": "extra-1051",
+    "pattern": "O10",
+    "genre": "work",
+    "en": "I confirmed that the gate was unlocked.",
+    "jp": "門の鍵が開いていることを確認した。"
+  },
+  {
+    "id": "extra-1052",
+    "pattern": "C01",
+    "genre": "daily",
+    "en": "The blanket feels soft.",
+    "jp": "毛布は肌触りが柔らかい。"
+  },
+  {
+    "id": "extra-1053",
+    "pattern": "C02",
+    "genre": "daily",
+    "en": "The water is unusually warm.",
+    "jp": "水がいつもより暖かい。"
+  },
+  {
+    "id": "extra-1054",
+    "pattern": "C03",
+    "genre": "family",
+    "en": "That woman is my aunt.",
+    "jp": "あの女性は私のおばです。"
+  },
+  {
+    "id": "extra-1055",
+    "pattern": "C04",
+    "genre": "work",
+    "en": "He's a highly experienced forklift operator.",
+    "jp": "彼は非常に経験豊富なフォークリフト作業員だ。"
+  },
+  {
+    "id": "extra-1056",
+    "pattern": "C05",
+    "genre": "daily",
+    "en": "The room is warm and cozy.",
+    "jp": "部屋は暖かく居心地がいい。"
+  },
+  {
+    "id": "extra-1057",
+    "pattern": "C06",
+    "genre": "it",
+    "en": "I'm familiar with the command line.",
+    "jp": "コマンドラインには慣れている。"
+  },
+  {
+    "id": "extra-1058",
+    "pattern": "C07",
+    "genre": "daily",
+    "en": "My favorite way to relax is listening to music.",
+    "jp": "一番好きな気分転換は音楽を聞くことだ。"
+  },
+  {
+    "id": "extra-1059",
+    "pattern": "C08",
+    "genre": "it",
+    "en": "Our next step is to run the tests.",
+    "jp": "次の手順はテストを実行することだ。"
+  },
+  {
+    "id": "extra-1060",
+    "pattern": "C09",
+    "genre": "feelings",
+    "en": "That's how I see it.",
+    "jp": "私はそう考えている。"
+  },
+  {
+    "id": "extra-1061",
+    "pattern": "C10",
+    "genre": "work",
+    "en": "The advantage is that we can finish early.",
+    "jp": "利点は早く終えられることだ。"
+  },
+  {
+    "id": "extra-1062",
+    "pattern": "M01",
+    "genre": "daily",
+    "en": "I bought it the day before yesterday.",
+    "jp": "おとといそれを買った。"
+  },
+  {
+    "id": "extra-1063",
+    "pattern": "M02",
+    "genre": "work",
+    "en": "The driver waited beside the entrance.",
+    "jp": "運転手は入り口の横で待っていた。"
+  },
+  {
+    "id": "extra-1064",
+    "pattern": "M03",
+    "genre": "daily",
+    "en": "I rarely buy bottled water.",
+    "jp": "ペットボトルの水はめったに買わない。"
+  },
+  {
+    "id": "extra-1065",
+    "pattern": "M04",
+    "genre": "daily",
+    "en": "I mixed the ingredients with a whisk.",
+    "jp": "泡立て器で材料を混ぜた。"
+  },
+  {
+    "id": "extra-1066",
+    "pattern": "M05",
+    "genre": "it",
+    "en": "The program runs remarkably smoothly.",
+    "jp": "プログラムは驚くほどスムーズに動く。"
+  },
+  {
+    "id": "extra-1067",
+    "pattern": "M06",
+    "genre": "daily",
+    "en": "We talked for nearly an hour.",
+    "jp": "1時間近く話した。"
+  },
+  {
+    "id": "extra-1068",
+    "pattern": "M07",
+    "genre": "family",
+    "en": "I went home early to spend time with my family.",
+    "jp": "家族と過ごすため早めに帰宅した。"
+  },
+  {
+    "id": "extra-1069",
+    "pattern": "M08",
+    "genre": "daily",
+    "en": "I took the stairs because the elevator was broken.",
+    "jp": "エレベーターが故障していたので階段を使った。"
+  },
+  {
+    "id": "extra-1070",
+    "pattern": "M09",
+    "genre": "work",
+    "en": "Use the side entrance if the main gate is closed.",
+    "jp": "正門が閉まっていたら横の入り口を使ってください。"
+  },
+  {
+    "id": "extra-1071",
+    "pattern": "M10",
+    "genre": "daily",
+    "en": "I turn off the lights when I leave the room.",
+    "jp": "部屋を出るとき照明を消す。"
+  },
+  {
+    "id": "extra-1072",
+    "pattern": "M11",
+    "genre": "it",
+    "en": "I tested the connection after replacing the cable.",
+    "jp": "ケーブル交換後に接続をテストした。"
+  },
+  {
+    "id": "extra-1073",
+    "pattern": "M12",
+    "genre": "daily",
+    "en": "I made tea while the bread was toasting.",
+    "jp": "パンを焼いている間にお茶を入れた。"
+  },
+  {
+    "id": "extra-1074",
+    "pattern": "VC01",
+    "genre": "daily",
+    "en": "I keep losing my keys.",
+    "jp": "何度も鍵をなくしてしまう。"
+  },
+  {
+    "id": "extra-1075",
+    "pattern": "VC02",
+    "genre": "daily",
+    "en": "I promised to return the book tomorrow.",
+    "jp": "明日本を返すと約束した。"
+  },
+  {
+    "id": "extra-1076",
+    "pattern": "VC03",
+    "genre": "daily",
+    "en": "She began to laugh.",
+    "jp": "彼女は笑い始めた。"
+  },
+  {
+    "id": "extra-1077",
+    "pattern": "VC04",
+    "genre": "daily",
+    "en": "I stopped to tie my shoelaces.",
+    "jp": "靴ひもを結ぶため立ち止まった。"
+  },
+  {
+    "id": "extra-1078",
+    "pattern": "VC05",
+    "genre": "daily",
+    "en": "Let me show you around.",
+    "jp": "案内させて。"
+  },
+  {
+    "id": "extra-1079",
+    "pattern": "VC06",
+    "genre": "work",
+    "en": "I told the driver to use the other entrance.",
+    "jp": "運転手に別の入り口を使うよう伝えた。"
+  },
+  {
+    "id": "extra-1080",
+    "pattern": "VC07",
+    "genre": "daily",
+    "en": "I saw a bird flying over the river.",
+    "jp": "鳥が川の上を飛んでいるのを見た。"
+  },
+  {
+    "id": "extra-1081",
+    "pattern": "VC08",
+    "genre": "daily",
+    "en": "I got my glasses adjusted.",
+    "jp": "眼鏡を調整してもらった。"
+  },
+  {
+    "id": "extra-1082",
+    "pattern": "VC09",
+    "genre": "daily",
+    "en": "I can't decide what to cook tonight.",
+    "jp": "今夜何を作るか決められない。"
+  },
+  {
+    "id": "extra-1083",
+    "pattern": "VC10",
+    "genre": "daily",
+    "en": "I'm afraid of flying.",
+    "jp": "飛行機に乗るのが怖い。"
   }
 ];
