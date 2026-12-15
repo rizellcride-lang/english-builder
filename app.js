@@ -33,4 +33,7 @@ function showPatterns(){app.innerHTML='<h2>基本パターン30種類</h2><p cla
 const freeVerbs=[['know','知っています'],["don't know",'分かりません'],['understand','理解しています'],['want to know','知りたいです'],['need to know','知る必要があります']];const freeContents=[['what happened','何が起きたのか'],['what you mean','あなたの言いたいこと'],['where to park the truck','トラックをどこに停めるべきか'],['when to unload','いつ荷降ろしすべきか'],['why it happened','なぜ起きたのか'],['how it works','どう動くのか'],['who did it','誰がやったのか']];
 function free(){app.innerHTML=`<section><h2>自由に部品を入れ替える</h2><p>自然な組み合わせに限定した練習です。</p><label>主語<select id="fs" onchange="updateFree()"><option>I</option><option>You</option><option>We</option></select></label><label>動詞<select id="fv" onchange="updateFree()">${freeVerbs.map((x,i)=>`<option value="${i}">${esc(x[0])} — ${esc(x[1])}</option>`).join('')}</select></label><label>内容<select id="fc" onchange="updateFree()">${freeContents.map((x,i)=>`<option value="${i}">${esc(x[0])} — ${esc(x[1])}</option>`).join('')}</select></label><div id="freeout"></div>${button('🔊 読み上げ','speak(freeSentence())')}</section>`;updateFree()}
 function freeSentence(){return $('fs').value+' '+freeVerbs[$('fv').value][0]+' '+freeContents[$('fc').value][0]+'.'}function updateFree(){let s=$('fs').value,v=freeVerbs[$('fv').value],c=freeContents[$('fc').value],j={I:'私は',You:'あなたは',We:'私たちは'}[s];$('freeout').innerHTML=chunks([[s,'S',j],[v[0],'V',v[1]],[c[0],'O',c[1]]])+`<p>${j}${esc(c[1])}${esc(v[1])}。</p>`}
-go('home');if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
+go('home');
+if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
+  navigator.serviceWorker.register('./sw.js').catch(error=>console.warn('オフライン用の登録に失敗しました。',error));
+}
