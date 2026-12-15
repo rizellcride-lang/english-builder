@@ -2386,5 +2386,1853 @@ const STRUCTURE_EXTRA = [
     "genre": "security",
     "en": "We're responsible for protecting customer data.",
     "jp": "顧客データを守る責任がある。"
+  },
+  {
+    "id": "extra-372",
+    "pattern": "S01",
+    "genre": "daily",
+    "en": "Someone is knocking.",
+    "jp": "誰かがノックしている。"
+  },
+  {
+    "id": "extra-373",
+    "pattern": "S01",
+    "genre": "family",
+    "en": "Everyone is ready.",
+    "jp": "みんな準備できている。"
+  },
+  {
+    "id": "extra-374",
+    "pattern": "S01",
+    "genre": "daily",
+    "en": "Nothing has changed.",
+    "jp": "何も変わっていない。"
+  },
+  {
+    "id": "extra-375",
+    "pattern": "S01",
+    "genre": "work",
+    "en": "Nobody answered.",
+    "jp": "誰も返事をしなかった。"
+  },
+  {
+    "id": "extra-376",
+    "pattern": "S01",
+    "genre": "feelings",
+    "en": "Something feels wrong.",
+    "jp": "何かおかしい気がする。"
+  },
+  {
+    "id": "extra-377",
+    "pattern": "S02",
+    "genre": "daily",
+    "en": "This chair is comfortable.",
+    "jp": "この椅子は座り心地がいい。"
+  },
+  {
+    "id": "extra-378",
+    "pattern": "S02",
+    "genre": "work",
+    "en": "Your order is ready.",
+    "jp": "ご注文の品は準備できています。"
+  },
+  {
+    "id": "extra-379",
+    "pattern": "S02",
+    "genre": "family",
+    "en": "Her father retired last year.",
+    "jp": "彼女のお父さんは去年退職した。"
+  },
+  {
+    "id": "extra-380",
+    "pattern": "S02",
+    "genre": "travel",
+    "en": "Those seats are taken.",
+    "jp": "あの席は埋まっている。"
+  },
+  {
+    "id": "extra-381",
+    "pattern": "S02",
+    "genre": "it",
+    "en": "These files contain personal information.",
+    "jp": "これらのファイルには個人情報が入っている。"
+  },
+  {
+    "id": "extra-382",
+    "pattern": "S03",
+    "genre": "daily",
+    "en": "A warm bowl of soup sounds nice.",
+    "jp": "温かいスープが一杯あるといいね。"
+  },
+  {
+    "id": "extra-383",
+    "pattern": "S03",
+    "genre": "work",
+    "en": "Several heavy boxes fell over.",
+    "jp": "重い箱がいくつか倒れた。"
+  },
+  {
+    "id": "extra-384",
+    "pattern": "S03",
+    "genre": "family",
+    "en": "My younger sister lives alone.",
+    "jp": "妹は一人暮らしをしている。"
+  },
+  {
+    "id": "extra-385",
+    "pattern": "S03",
+    "genre": "it",
+    "en": "A new security update is available.",
+    "jp": "新しいセキュリティ更新が利用できる。"
+  },
+  {
+    "id": "extra-386",
+    "pattern": "S03",
+    "genre": "travel",
+    "en": "The first morning flight was canceled.",
+    "jp": "朝一番の便が欠航した。"
+  },
+  {
+    "id": "extra-387",
+    "pattern": "S04",
+    "genre": "daily",
+    "en": "The food in the fridge smells bad.",
+    "jp": "冷蔵庫の中の食べ物が嫌な匂いをしている。"
+  },
+  {
+    "id": "extra-388",
+    "pattern": "S04",
+    "genre": "work",
+    "en": "The truck behind us is empty.",
+    "jp": "私たちの後ろのトラックは空だ。"
+  },
+  {
+    "id": "extra-389",
+    "pattern": "S04",
+    "genre": "family",
+    "en": "The boy with glasses is my nephew.",
+    "jp": "眼鏡をかけた男の子は私のおいだ。"
+  },
+  {
+    "id": "extra-390",
+    "pattern": "S04",
+    "genre": "travel",
+    "en": "The road to the airport is closed.",
+    "jp": "空港へ向かう道路は通行止めだ。"
+  },
+  {
+    "id": "extra-391",
+    "pattern": "S04",
+    "genre": "it",
+    "en": "The button at the bottom opens the menu.",
+    "jp": "一番下のボタンでメニューが開く。"
+  },
+  {
+    "id": "extra-392",
+    "pattern": "S05",
+    "genre": "daily",
+    "en": "Coffee and toast are enough for me.",
+    "jp": "コーヒーとトーストで十分だ。"
+  },
+  {
+    "id": "extra-393",
+    "pattern": "S05",
+    "genre": "work",
+    "en": "The driver and the warehouse manager agreed.",
+    "jp": "運転手と倉庫の責任者は合意した。"
+  },
+  {
+    "id": "extra-394",
+    "pattern": "S05",
+    "genre": "family",
+    "en": "My mother and father are both retired.",
+    "jp": "母も父も退職している。"
+  },
+  {
+    "id": "extra-395",
+    "pattern": "S05",
+    "genre": "it",
+    "en": "The monitor and speakers are connected.",
+    "jp": "モニターとスピーカーは接続されている。"
+  },
+  {
+    "id": "extra-396",
+    "pattern": "S05",
+    "genre": "travel",
+    "en": "My friend and I missed the bus.",
+    "jp": "友人と私はバスに乗り遅れた。"
+  },
+  {
+    "id": "extra-397",
+    "pattern": "S06",
+    "genre": "daily",
+    "en": "The shop that sells fresh bread opens early.",
+    "jp": "焼きたてのパンを売る店は早く開く。"
+  },
+  {
+    "id": "extra-398",
+    "pattern": "S06",
+    "genre": "family",
+    "en": "The woman I met yesterday is my cousin.",
+    "jp": "昨日会った女性はいとこだ。"
+  },
+  {
+    "id": "extra-399",
+    "pattern": "S06",
+    "genre": "it",
+    "en": "The program that runs in the background uses memory.",
+    "jp": "裏で動いているプログラムはメモリを使う。"
+  },
+  {
+    "id": "extra-400",
+    "pattern": "S06",
+    "genre": "travel",
+    "en": "The place where we stayed was quiet.",
+    "jp": "泊まった場所は静かだった。"
+  },
+  {
+    "id": "extra-401",
+    "pattern": "S07",
+    "genre": "daily",
+    "en": "Walking every morning helps me relax.",
+    "jp": "毎朝散歩すると気分が落ち着く。"
+  },
+  {
+    "id": "extra-402",
+    "pattern": "S07",
+    "genre": "work",
+    "en": "Checking the mirrors takes only a few seconds.",
+    "jp": "ミラーの確認には数秒しかかからない。"
+  },
+  {
+    "id": "extra-403",
+    "pattern": "S07",
+    "genre": "family",
+    "en": "Spending time together is important.",
+    "jp": "一緒に過ごす時間は大切だ。"
+  },
+  {
+    "id": "extra-404",
+    "pattern": "S07",
+    "genre": "it",
+    "en": "Writing clear code saves time.",
+    "jp": "分かりやすいコードを書くと時間を節約できる。"
+  },
+  {
+    "id": "extra-405",
+    "pattern": "S07",
+    "genre": "feelings",
+    "en": "Making mistakes is part of learning.",
+    "jp": "間違えることも学習の一部だ。"
+  },
+  {
+    "id": "extra-406",
+    "pattern": "S08",
+    "genre": "daily",
+    "en": "To eat well requires some planning.",
+    "jp": "健康的な食事をするにはある程度計画が必要だ。"
+  },
+  {
+    "id": "extra-407",
+    "pattern": "S08",
+    "genre": "work",
+    "en": "To drive safely requires concentration.",
+    "jp": "安全に運転するには集中力が必要だ。"
+  },
+  {
+    "id": "extra-408",
+    "pattern": "S08",
+    "genre": "it",
+    "en": "To solve this problem will take time.",
+    "jp": "この問題を解決するには時間がかかるだろう。"
+  },
+  {
+    "id": "extra-409",
+    "pattern": "S08",
+    "genre": "feelings",
+    "en": "To admit a mistake takes courage.",
+    "jp": "間違いを認めるには勇気がいる。"
+  },
+  {
+    "id": "extra-410",
+    "pattern": "S08",
+    "genre": "daily",
+    "en": "To save money is not always easy.",
+    "jp": "お金を貯めるのは必ずしも簡単ではない。"
+  },
+  {
+    "id": "extra-411",
+    "pattern": "S09",
+    "genre": "daily",
+    "en": "What you eat affects your health.",
+    "jp": "食べるものは健康に影響する。"
+  },
+  {
+    "id": "extra-412",
+    "pattern": "S09",
+    "genre": "work",
+    "en": "Where we park depends on the situation.",
+    "jp": "どこに駐車するかは状況による。"
+  },
+  {
+    "id": "extra-413",
+    "pattern": "S09",
+    "genre": "feelings",
+    "en": "How you feel matters to me.",
+    "jp": "あなたがどう感じているかは私にとって大切だ。"
+  },
+  {
+    "id": "extra-414",
+    "pattern": "S09",
+    "genre": "it",
+    "en": "Why the app crashed remains a mystery.",
+    "jp": "なぜアプリが落ちたのかはまだ謎だ。"
+  },
+  {
+    "id": "extra-415",
+    "pattern": "S10",
+    "genre": "family",
+    "en": "That everyone arrived safely was a relief.",
+    "jp": "みんな無事に着いたことにほっとした。"
+  },
+  {
+    "id": "extra-416",
+    "pattern": "S10",
+    "genre": "work",
+    "en": "That the delivery was late caused problems.",
+    "jp": "配送が遅れたことで問題が起きた。"
+  },
+  {
+    "id": "extra-417",
+    "pattern": "S10",
+    "genre": "it",
+    "en": "That the backup failed worried me.",
+    "jp": "バックアップが失敗したことが心配だった。"
+  },
+  {
+    "id": "extra-418",
+    "pattern": "S10",
+    "genre": "feelings",
+    "en": "That he apologized made me feel better.",
+    "jp": "彼が謝ってくれたので気が楽になった。"
+  },
+  {
+    "id": "extra-419",
+    "pattern": "S10",
+    "genre": "daily",
+    "en": "That the store was closed surprised us.",
+    "jp": "店が閉まっていたことに驚いた。"
+  },
+  {
+    "id": "extra-420",
+    "pattern": "V01",
+    "genre": "daily",
+    "en": "I usually eat breakfast at home.",
+    "jp": "普段は家で朝食を食べる。"
+  },
+  {
+    "id": "extra-421",
+    "pattern": "V01",
+    "genre": "work",
+    "en": "She checks the schedule every morning.",
+    "jp": "彼女は毎朝予定を確認する。"
+  },
+  {
+    "id": "extra-422",
+    "pattern": "V01",
+    "genre": "family",
+    "en": "He helps his parents on weekends.",
+    "jp": "彼は週末に両親を手伝う。"
+  },
+  {
+    "id": "extra-423",
+    "pattern": "V01",
+    "genre": "it",
+    "en": "This app stores data locally.",
+    "jp": "このアプリはデータを端末内に保存する。"
+  },
+  {
+    "id": "extra-424",
+    "pattern": "V01",
+    "genre": "daily",
+    "en": "I drink water throughout the day.",
+    "jp": "一日を通して水を飲む。"
+  },
+  {
+    "id": "extra-425",
+    "pattern": "V02",
+    "genre": "daily",
+    "en": "I bought groceries on my way home.",
+    "jp": "帰り道に食料品を買った。"
+  },
+  {
+    "id": "extra-426",
+    "pattern": "V02",
+    "genre": "work",
+    "en": "We unloaded the truck at noon.",
+    "jp": "正午にトラックの荷降ろしをした。"
+  },
+  {
+    "id": "extra-427",
+    "pattern": "V02",
+    "genre": "family",
+    "en": "My son lost his school bag.",
+    "jp": "息子が通学かばんをなくした。"
+  },
+  {
+    "id": "extra-428",
+    "pattern": "V02",
+    "genre": "it",
+    "en": "I found a bug in the program.",
+    "jp": "プログラムに不具合を見つけた。"
+  },
+  {
+    "id": "extra-429",
+    "pattern": "V02",
+    "genre": "travel",
+    "en": "We took the wrong train.",
+    "jp": "間違った電車に乗った。"
+  },
+  {
+    "id": "extra-430",
+    "pattern": "V03",
+    "genre": "daily",
+    "en": "I'm getting ready for bed.",
+    "jp": "寝る準備をしている。"
+  },
+  {
+    "id": "extra-431",
+    "pattern": "V03",
+    "genre": "work",
+    "en": "They're loading the next shipment.",
+    "jp": "次の荷物を積み込んでいる。"
+  },
+  {
+    "id": "extra-432",
+    "pattern": "V03",
+    "genre": "family",
+    "en": "She's talking to her teacher.",
+    "jp": "彼女は先生と話している。"
+  },
+  {
+    "id": "extra-433",
+    "pattern": "V03",
+    "genre": "it",
+    "en": "The system is running a test.",
+    "jp": "システムがテストを実行している。"
+  },
+  {
+    "id": "extra-434",
+    "pattern": "V03",
+    "genre": "travel",
+    "en": "We're looking for a place to eat.",
+    "jp": "食事する場所を探している。"
+  },
+  {
+    "id": "extra-435",
+    "pattern": "V04",
+    "genre": "daily",
+    "en": "I've already paid the bill.",
+    "jp": "もう代金を支払った。"
+  },
+  {
+    "id": "extra-436",
+    "pattern": "V04",
+    "genre": "work",
+    "en": "We've delivered all the packages.",
+    "jp": "すべての荷物を届け終えた。"
+  },
+  {
+    "id": "extra-437",
+    "pattern": "V04",
+    "genre": "family",
+    "en": "She's never been abroad.",
+    "jp": "彼女は海外に行ったことがない。"
+  },
+  {
+    "id": "extra-438",
+    "pattern": "V04",
+    "genre": "it",
+    "en": "I've installed the latest update.",
+    "jp": "最新の更新をインストールした。"
+  },
+  {
+    "id": "extra-439",
+    "pattern": "V04",
+    "genre": "feelings",
+    "en": "I've been worried about you.",
+    "jp": "ずっとあなたのことを心配していた。"
+  },
+  {
+    "id": "extra-440",
+    "pattern": "V05",
+    "genre": "daily",
+    "en": "I'll wash the dishes tonight.",
+    "jp": "今夜は皿を洗うよ。"
+  },
+  {
+    "id": "extra-441",
+    "pattern": "V05",
+    "genre": "work",
+    "en": "I'll send you the delivery details.",
+    "jp": "配送の詳細を送ります。"
+  },
+  {
+    "id": "extra-442",
+    "pattern": "V05",
+    "genre": "family",
+    "en": "We'll visit you next month.",
+    "jp": "来月会いに行くよ。"
+  },
+  {
+    "id": "extra-443",
+    "pattern": "V05",
+    "genre": "it",
+    "en": "I'll check the settings later.",
+    "jp": "後で設定を確認するよ。"
+  },
+  {
+    "id": "extra-444",
+    "pattern": "V05",
+    "genre": "travel",
+    "en": "It'll take about an hour.",
+    "jp": "1時間くらいかかるよ。"
+  },
+  {
+    "id": "extra-445",
+    "pattern": "V06",
+    "genre": "daily",
+    "en": "I can carry this myself.",
+    "jp": "これは自分で運べる。"
+  },
+  {
+    "id": "extra-446",
+    "pattern": "V06",
+    "genre": "work",
+    "en": "Can you sign here?",
+    "jp": "ここに署名してもらえますか？"
+  },
+  {
+    "id": "extra-447",
+    "pattern": "V06",
+    "genre": "family",
+    "en": "My daughter can swim now.",
+    "jp": "娘はもう泳げる。"
+  },
+  {
+    "id": "extra-448",
+    "pattern": "V06",
+    "genre": "it",
+    "en": "We can't open this file.",
+    "jp": "このファイルを開けない。"
+  },
+  {
+    "id": "extra-449",
+    "pattern": "V06",
+    "genre": "travel",
+    "en": "Can I sit here?",
+    "jp": "ここに座ってもいいですか？"
+  },
+  {
+    "id": "extra-450",
+    "pattern": "V07",
+    "genre": "daily",
+    "en": "I have to pay the rent tomorrow.",
+    "jp": "明日家賃を払わなければならない。"
+  },
+  {
+    "id": "extra-451",
+    "pattern": "V07",
+    "genre": "work",
+    "en": "We have to wait for permission.",
+    "jp": "許可を待たなければならない。"
+  },
+  {
+    "id": "extra-452",
+    "pattern": "V07",
+    "genre": "family",
+    "en": "You don't have to apologize.",
+    "jp": "謝らなくていいよ。"
+  },
+  {
+    "id": "extra-453",
+    "pattern": "V07",
+    "genre": "it",
+    "en": "I have to restart the router.",
+    "jp": "ルーターを再起動しなければならない。"
+  },
+  {
+    "id": "extra-454",
+    "pattern": "V07",
+    "genre": "travel",
+    "en": "Do I have to show my passport?",
+    "jp": "パスポートを見せる必要がありますか？"
+  },
+  {
+    "id": "extra-455",
+    "pattern": "V08",
+    "genre": "daily",
+    "en": "You should drink more water.",
+    "jp": "もっと水を飲んだほうがいいよ。"
+  },
+  {
+    "id": "extra-456",
+    "pattern": "V08",
+    "genre": "work",
+    "en": "We should check the address again.",
+    "jp": "もう一度住所を確認したほうがいい。"
+  },
+  {
+    "id": "extra-457",
+    "pattern": "V08",
+    "genre": "family",
+    "en": "You should get some sleep.",
+    "jp": "少し寝たほうがいいよ。"
+  },
+  {
+    "id": "extra-458",
+    "pattern": "V08",
+    "genre": "security",
+    "en": "You shouldn't share your password.",
+    "jp": "パスワードを他人に教えないほうがいい。"
+  },
+  {
+    "id": "extra-459",
+    "pattern": "V08",
+    "genre": "travel",
+    "en": "We should leave before rush hour.",
+    "jp": "混雑する前に出発したほうがいい。"
+  },
+  {
+    "id": "extra-460",
+    "pattern": "V09",
+    "genre": "daily",
+    "en": "I'm going to clean the kitchen.",
+    "jp": "台所を掃除する予定だ。"
+  },
+  {
+    "id": "extra-461",
+    "pattern": "V09",
+    "genre": "work",
+    "en": "We're going to load the truck first.",
+    "jp": "まずトラックに積み込む予定だ。"
+  },
+  {
+    "id": "extra-462",
+    "pattern": "V09",
+    "genre": "family",
+    "en": "She's going to start school in April.",
+    "jp": "彼女は4月から学校に通う予定だ。"
+  },
+  {
+    "id": "extra-463",
+    "pattern": "V09",
+    "genre": "it",
+    "en": "I'm going to build a simple website.",
+    "jp": "簡単なウェブサイトを作るつもりだ。"
+  },
+  {
+    "id": "extra-464",
+    "pattern": "V09",
+    "genre": "travel",
+    "en": "They're going to stay for a week.",
+    "jp": "彼らは1週間滞在する予定だ。"
+  },
+  {
+    "id": "extra-465",
+    "pattern": "V10",
+    "genre": "daily",
+    "en": "The door was left open.",
+    "jp": "ドアが開けっぱなしにされていた。"
+  },
+  {
+    "id": "extra-466",
+    "pattern": "V10",
+    "genre": "work",
+    "en": "The shipment was delayed by bad weather.",
+    "jp": "悪天候で配送が遅れた。"
+  },
+  {
+    "id": "extra-467",
+    "pattern": "V10",
+    "genre": "family",
+    "en": "The photos were taken last summer.",
+    "jp": "写真は去年の夏に撮られた。"
+  },
+  {
+    "id": "extra-468",
+    "pattern": "V10",
+    "genre": "it",
+    "en": "The settings were changed automatically.",
+    "jp": "設定が自動的に変更された。"
+  },
+  {
+    "id": "extra-469",
+    "pattern": "V10",
+    "genre": "travel",
+    "en": "Our reservation was confirmed.",
+    "jp": "予約が確定した。"
+  },
+  {
+    "id": "extra-470",
+    "pattern": "V11",
+    "genre": "daily",
+    "en": "I put away the clean clothes.",
+    "jp": "洗濯済みの服を片付けた。"
+  },
+  {
+    "id": "extra-471",
+    "pattern": "V11",
+    "genre": "work",
+    "en": "The truck broke down on the highway.",
+    "jp": "高速道路でトラックが故障した。"
+  },
+  {
+    "id": "extra-472",
+    "pattern": "V11",
+    "genre": "it",
+    "en": "I logged out of my account.",
+    "jp": "アカウントからログアウトした。"
+  },
+  {
+    "id": "extra-473",
+    "pattern": "V11",
+    "genre": "travel",
+    "en": "We checked in at the hotel.",
+    "jp": "ホテルでチェックインした。"
+  },
+  {
+    "id": "extra-474",
+    "pattern": "V12",
+    "genre": "daily",
+    "en": "I made coffee and read the newspaper.",
+    "jp": "コーヒーを入れて新聞を読んだ。"
+  },
+  {
+    "id": "extra-475",
+    "pattern": "V12",
+    "genre": "work",
+    "en": "I checked the load and closed the doors.",
+    "jp": "積み荷を確認して扉を閉めた。"
+  },
+  {
+    "id": "extra-476",
+    "pattern": "V12",
+    "genre": "family",
+    "en": "We talked and laughed all evening.",
+    "jp": "夕方からずっと話して笑っていた。"
+  },
+  {
+    "id": "extra-477",
+    "pattern": "V12",
+    "genre": "it",
+    "en": "I downloaded the file and opened it.",
+    "jp": "ファイルをダウンロードして開いた。"
+  },
+  {
+    "id": "extra-478",
+    "pattern": "V12",
+    "genre": "travel",
+    "en": "We packed our bags and left the hotel.",
+    "jp": "荷物をまとめてホテルを出た。"
+  },
+  {
+    "id": "extra-479",
+    "pattern": "O01",
+    "genre": "daily",
+    "en": "I bought it yesterday.",
+    "jp": "昨日それを買った。"
+  },
+  {
+    "id": "extra-480",
+    "pattern": "O01",
+    "genre": "family",
+    "en": "She called me last night.",
+    "jp": "昨夜彼女から電話があった。"
+  },
+  {
+    "id": "extra-481",
+    "pattern": "O01",
+    "genre": "work",
+    "en": "Please help us.",
+    "jp": "私たちを手伝ってください。"
+  },
+  {
+    "id": "extra-482",
+    "pattern": "O01",
+    "genre": "feelings",
+    "en": "I believe you.",
+    "jp": "あなたを信じている。"
+  },
+  {
+    "id": "extra-483",
+    "pattern": "O01",
+    "genre": "daily",
+    "en": "I forgot everything.",
+    "jp": "全部忘れてしまった。"
+  },
+  {
+    "id": "extra-484",
+    "pattern": "O02",
+    "genre": "daily",
+    "en": "I need this ticket.",
+    "jp": "この切符が必要だ。"
+  },
+  {
+    "id": "extra-485",
+    "pattern": "O02",
+    "genre": "work",
+    "en": "Please check the invoice.",
+    "jp": "請求書を確認してください。"
+  },
+  {
+    "id": "extra-486",
+    "pattern": "O02",
+    "genre": "family",
+    "en": "He borrowed his father's car.",
+    "jp": "彼は父親の車を借りた。"
+  },
+  {
+    "id": "extra-487",
+    "pattern": "O02",
+    "genre": "it",
+    "en": "I changed my password.",
+    "jp": "パスワードを変更した。"
+  },
+  {
+    "id": "extra-488",
+    "pattern": "O02",
+    "genre": "travel",
+    "en": "We missed our flight.",
+    "jp": "自分たちの便に乗り遅れた。"
+  },
+  {
+    "id": "extra-489",
+    "pattern": "O03",
+    "genre": "daily",
+    "en": "I bought a cheap digital watch.",
+    "jp": "安いデジタル腕時計を買った。"
+  },
+  {
+    "id": "extra-490",
+    "pattern": "O03",
+    "genre": "work",
+    "en": "We need two large cardboard boxes.",
+    "jp": "大きな段ボール箱が2つ必要だ。"
+  },
+  {
+    "id": "extra-491",
+    "pattern": "O03",
+    "genre": "family",
+    "en": "She made a delicious birthday cake.",
+    "jp": "彼女はおいしい誕生日ケーキを作った。"
+  },
+  {
+    "id": "extra-492",
+    "pattern": "O03",
+    "genre": "it",
+    "en": "I found a useful free tool.",
+    "jp": "役立つ無料ツールを見つけた。"
+  },
+  {
+    "id": "extra-493",
+    "pattern": "O03",
+    "genre": "travel",
+    "en": "We booked a small seaside hotel.",
+    "jp": "海辺の小さなホテルを予約した。"
+  },
+  {
+    "id": "extra-494",
+    "pattern": "O04",
+    "genre": "daily",
+    "en": "I washed the dishes in the sink.",
+    "jp": "流しにあった皿を洗った。"
+  },
+  {
+    "id": "extra-495",
+    "pattern": "O04",
+    "genre": "work",
+    "en": "We moved the boxes near the door.",
+    "jp": "ドアのそばにあった箱を移動させた。"
+  },
+  {
+    "id": "extra-496",
+    "pattern": "O04",
+    "genre": "family",
+    "en": "I recognized the boy with the red hat.",
+    "jp": "赤い帽子の男の子が誰か分かった。"
+  },
+  {
+    "id": "extra-497",
+    "pattern": "O04",
+    "genre": "it",
+    "en": "Open the file on your desktop.",
+    "jp": "デスクトップにあるファイルを開いて。"
+  },
+  {
+    "id": "extra-498",
+    "pattern": "O04",
+    "genre": "travel",
+    "en": "I photographed the bridge over the river.",
+    "jp": "川に架かる橋の写真を撮った。"
+  },
+  {
+    "id": "extra-499",
+    "pattern": "O05",
+    "genre": "daily",
+    "en": "I bought eggs and bread.",
+    "jp": "卵とパンを買った。"
+  },
+  {
+    "id": "extra-500",
+    "pattern": "O05",
+    "genre": "work",
+    "en": "We checked the tires and brakes.",
+    "jp": "タイヤとブレーキを確認した。"
+  },
+  {
+    "id": "extra-501",
+    "pattern": "O05",
+    "genre": "family",
+    "en": "I invited my parents and my brother.",
+    "jp": "両親と兄を招待した。"
+  },
+  {
+    "id": "extra-502",
+    "pattern": "O05",
+    "genre": "it",
+    "en": "I use a laptop and a tablet.",
+    "jp": "ノートパソコンとタブレットを使っている。"
+  },
+  {
+    "id": "extra-503",
+    "pattern": "O05",
+    "genre": "travel",
+    "en": "We visited Kyoto and Osaka.",
+    "jp": "京都と大阪を訪れた。"
+  },
+  {
+    "id": "extra-504",
+    "pattern": "O06",
+    "genre": "daily",
+    "en": "I ate the sandwich she made.",
+    "jp": "彼女が作ったサンドイッチを食べた。"
+  },
+  {
+    "id": "extra-505",
+    "pattern": "O06",
+    "genre": "work",
+    "en": "I called the customer who placed the order.",
+    "jp": "注文した顧客に電話した。"
+  },
+  {
+    "id": "extra-506",
+    "pattern": "O06",
+    "genre": "family",
+    "en": "I met the teacher who helped my son.",
+    "jp": "息子を助けてくれた先生に会った。"
+  },
+  {
+    "id": "extra-507",
+    "pattern": "O06",
+    "genre": "it",
+    "en": "I deleted the files that I no longer needed.",
+    "jp": "もう必要ないファイルを削除した。"
+  },
+  {
+    "id": "extra-508",
+    "pattern": "O06",
+    "genre": "travel",
+    "en": "We visited the town where my father grew up.",
+    "jp": "父が育った町を訪れた。"
+  },
+  {
+    "id": "extra-509",
+    "pattern": "O07",
+    "genre": "daily",
+    "en": "I enjoy reading before bed.",
+    "jp": "寝る前に読書するのが好きだ。"
+  },
+  {
+    "id": "extra-510",
+    "pattern": "O07",
+    "genre": "work",
+    "en": "I finished checking the documents.",
+    "jp": "書類の確認が終わった。"
+  },
+  {
+    "id": "extra-511",
+    "pattern": "O07",
+    "genre": "family",
+    "en": "She loves playing with her dog.",
+    "jp": "彼女は犬と遊ぶのが大好きだ。"
+  },
+  {
+    "id": "extra-512",
+    "pattern": "O07",
+    "genre": "it",
+    "en": "I avoid installing unknown apps.",
+    "jp": "知らないアプリをインストールするのは避けている。"
+  },
+  {
+    "id": "extra-513",
+    "pattern": "O07",
+    "genre": "feelings",
+    "en": "I miss spending time with my friends.",
+    "jp": "友人たちと過ごせなくて寂しい。"
+  },
+  {
+    "id": "extra-514",
+    "pattern": "O08",
+    "genre": "daily",
+    "en": "I decided to cook at home.",
+    "jp": "家で料理することに決めた。"
+  },
+  {
+    "id": "extra-515",
+    "pattern": "O08",
+    "genre": "work",
+    "en": "I promised to deliver it tomorrow.",
+    "jp": "明日届けると約束した。"
+  },
+  {
+    "id": "extra-516",
+    "pattern": "O08",
+    "genre": "family",
+    "en": "We hope to see you soon.",
+    "jp": "近いうちに会えるといいね。"
+  },
+  {
+    "id": "extra-517",
+    "pattern": "O08",
+    "genre": "it",
+    "en": "I managed to recover the file.",
+    "jp": "何とかファイルを復元できた。"
+  },
+  {
+    "id": "extra-518",
+    "pattern": "O08",
+    "genre": "travel",
+    "en": "We chose to walk to the station.",
+    "jp": "駅まで歩くことにした。"
+  },
+  {
+    "id": "extra-519",
+    "pattern": "O09",
+    "genre": "daily",
+    "en": "I don't know what she wants.",
+    "jp": "彼女が何を欲しがっているか分からない。"
+  },
+  {
+    "id": "extra-520",
+    "pattern": "O09",
+    "genre": "work",
+    "en": "I know when the warehouse opens.",
+    "jp": "倉庫がいつ開くか知っている。"
+  },
+  {
+    "id": "extra-521",
+    "pattern": "O09",
+    "genre": "it",
+    "en": "I understand how this program works.",
+    "jp": "このプログラムの仕組みが分かる。"
+  },
+  {
+    "id": "extra-522",
+    "pattern": "O10",
+    "genre": "daily",
+    "en": "I forgot that today was a holiday.",
+    "jp": "今日が祝日だったことを忘れていた。"
+  },
+  {
+    "id": "extra-523",
+    "pattern": "O10",
+    "genre": "work",
+    "en": "I heard that the delivery was postponed.",
+    "jp": "配送が延期されたと聞いた。"
+  },
+  {
+    "id": "extra-524",
+    "pattern": "O10",
+    "genre": "feelings",
+    "en": "I believe that things will get better.",
+    "jp": "状況は良くなると信じている。"
+  },
+  {
+    "id": "extra-525",
+    "pattern": "O10",
+    "genre": "it",
+    "en": "I noticed that the screen was frozen.",
+    "jp": "画面が固まっていることに気づいた。"
+  },
+  {
+    "id": "extra-526",
+    "pattern": "C01",
+    "genre": "daily",
+    "en": "The bread smells wonderful.",
+    "jp": "パンがとてもいい匂いをしている。"
+  },
+  {
+    "id": "extra-527",
+    "pattern": "C01",
+    "genre": "work",
+    "en": "The road looks dangerous.",
+    "jp": "道路が危険そうに見える。"
+  },
+  {
+    "id": "extra-528",
+    "pattern": "C01",
+    "genre": "family",
+    "en": "My son seems happy.",
+    "jp": "息子は嬉しそうだ。"
+  },
+  {
+    "id": "extra-529",
+    "pattern": "C01",
+    "genre": "it",
+    "en": "The screen went black.",
+    "jp": "画面が真っ暗になった。"
+  },
+  {
+    "id": "extra-530",
+    "pattern": "C01",
+    "genre": "feelings",
+    "en": "I feel nervous.",
+    "jp": "緊張している。"
+  },
+  {
+    "id": "extra-531",
+    "pattern": "C02",
+    "genre": "daily",
+    "en": "The water is quite cold.",
+    "jp": "水はかなり冷たい。"
+  },
+  {
+    "id": "extra-532",
+    "pattern": "C02",
+    "genre": "work",
+    "en": "I'm a little sleepy.",
+    "jp": "少し眠い。"
+  },
+  {
+    "id": "extra-533",
+    "pattern": "C02",
+    "genre": "family",
+    "en": "She's really excited.",
+    "jp": "彼女は本当に楽しみにしている。"
+  },
+  {
+    "id": "extra-534",
+    "pattern": "C02",
+    "genre": "it",
+    "en": "The connection is extremely slow.",
+    "jp": "接続がものすごく遅い。"
+  },
+  {
+    "id": "extra-535",
+    "pattern": "C02",
+    "genre": "travel",
+    "en": "The room is not warm enough.",
+    "jp": "部屋は十分に暖かくない。"
+  },
+  {
+    "id": "extra-536",
+    "pattern": "C03",
+    "genre": "daily",
+    "en": "That's my umbrella.",
+    "jp": "それは私の傘です。"
+  },
+  {
+    "id": "extra-537",
+    "pattern": "C03",
+    "genre": "work",
+    "en": "He became a manager.",
+    "jp": "彼は責任者になった。"
+  },
+  {
+    "id": "extra-538",
+    "pattern": "C03",
+    "genre": "family",
+    "en": "She's my cousin.",
+    "jp": "彼女はいとこです。"
+  },
+  {
+    "id": "extra-539",
+    "pattern": "C03",
+    "genre": "it",
+    "en": "This is a backup file.",
+    "jp": "これはバックアップファイルです。"
+  },
+  {
+    "id": "extra-540",
+    "pattern": "C03",
+    "genre": "travel",
+    "en": "That's our hotel.",
+    "jp": "あれが私たちのホテルだ。"
+  },
+  {
+    "id": "extra-541",
+    "pattern": "C04",
+    "genre": "daily",
+    "en": "This is a useful kitchen tool.",
+    "jp": "これは便利な調理器具だ。"
+  },
+  {
+    "id": "extra-542",
+    "pattern": "C04",
+    "genre": "work",
+    "en": "He's a reliable delivery driver.",
+    "jp": "彼は信頼できる配送ドライバーだ。"
+  },
+  {
+    "id": "extra-543",
+    "pattern": "C04",
+    "genre": "family",
+    "en": "She's a very caring mother.",
+    "jp": "彼女はとても思いやりのある母親だ。"
+  },
+  {
+    "id": "extra-544",
+    "pattern": "C04",
+    "genre": "it",
+    "en": "It's a simple password manager.",
+    "jp": "これはシンプルなパスワード管理ソフトだ。"
+  },
+  {
+    "id": "extra-545",
+    "pattern": "C04",
+    "genre": "travel",
+    "en": "It's a popular tourist destination.",
+    "jp": "ここは人気の観光地だ。"
+  },
+  {
+    "id": "extra-546",
+    "pattern": "C05",
+    "genre": "daily",
+    "en": "The soup is hot and spicy.",
+    "jp": "スープは熱くて辛い。"
+  },
+  {
+    "id": "extra-547",
+    "pattern": "C05",
+    "genre": "work",
+    "en": "The warehouse is large and well organized.",
+    "jp": "倉庫は広く整理されている。"
+  },
+  {
+    "id": "extra-548",
+    "pattern": "C05",
+    "genre": "family",
+    "en": "My daughter is cheerful and curious.",
+    "jp": "娘は明るく好奇心旺盛だ。"
+  },
+  {
+    "id": "extra-549",
+    "pattern": "C05",
+    "genre": "it",
+    "en": "The app is fast and easy to use.",
+    "jp": "アプリは速くて使いやすい。"
+  },
+  {
+    "id": "extra-550",
+    "pattern": "C05",
+    "genre": "travel",
+    "en": "The beach is quiet and beautiful.",
+    "jp": "海岸は静かで美しい。"
+  },
+  {
+    "id": "extra-551",
+    "pattern": "C06",
+    "genre": "daily",
+    "en": "I'm satisfied with my purchase.",
+    "jp": "買ったものに満足している。"
+  },
+  {
+    "id": "extra-552",
+    "pattern": "C06",
+    "genre": "work",
+    "en": "I'm responsible for the delivery.",
+    "jp": "私はその配送を担当している。"
+  },
+  {
+    "id": "extra-553",
+    "pattern": "C06",
+    "genre": "family",
+    "en": "She's worried about her son.",
+    "jp": "彼女は息子を心配している。"
+  },
+  {
+    "id": "extra-554",
+    "pattern": "C06",
+    "genre": "it",
+    "en": "I'm familiar with this software.",
+    "jp": "このソフトには慣れている。"
+  },
+  {
+    "id": "extra-555",
+    "pattern": "C06",
+    "genre": "feelings",
+    "en": "I'm grateful for your support.",
+    "jp": "あなたの支えに感謝している。"
+  },
+  {
+    "id": "extra-556",
+    "pattern": "C07",
+    "genre": "daily",
+    "en": "My favorite pastime is gardening.",
+    "jp": "一番好きな趣味は園芸だ。"
+  },
+  {
+    "id": "extra-557",
+    "pattern": "C07",
+    "genre": "work",
+    "en": "The first step is checking the address.",
+    "jp": "最初にすることは住所の確認だ。"
+  },
+  {
+    "id": "extra-558",
+    "pattern": "C07",
+    "genre": "family",
+    "en": "His favorite activity is playing with his dog.",
+    "jp": "彼が一番好きなのは犬と遊ぶことだ。"
+  },
+  {
+    "id": "extra-559",
+    "pattern": "C07",
+    "genre": "it",
+    "en": "The main task is testing the software.",
+    "jp": "主な作業はソフトのテストだ。"
+  },
+  {
+    "id": "extra-560",
+    "pattern": "C07",
+    "genre": "feelings",
+    "en": "The best part is meeting new people.",
+    "jp": "一番楽しいのは新しい人に会うことだ。"
+  },
+  {
+    "id": "extra-561",
+    "pattern": "C08",
+    "genre": "daily",
+    "en": "My plan is to save more money.",
+    "jp": "もっと貯金するつもりだ。"
+  },
+  {
+    "id": "extra-562",
+    "pattern": "C08",
+    "genre": "work",
+    "en": "The next step is to check the goods.",
+    "jp": "次の手順は商品の確認だ。"
+  },
+  {
+    "id": "extra-563",
+    "pattern": "C08",
+    "genre": "family",
+    "en": "Our hope is to spend more time together.",
+    "jp": "もっと一緒に過ごしたいと思っている。"
+  },
+  {
+    "id": "extra-564",
+    "pattern": "C08",
+    "genre": "it",
+    "en": "The easiest way is to restart the app.",
+    "jp": "一番簡単な方法はアプリの再起動だ。"
+  },
+  {
+    "id": "extra-565",
+    "pattern": "C08",
+    "genre": "travel",
+    "en": "Our plan is to visit three cities.",
+    "jp": "3つの都市を訪れる予定だ。"
+  },
+  {
+    "id": "extra-566",
+    "pattern": "C09",
+    "genre": "daily",
+    "en": "This is where I usually shop.",
+    "jp": "普段はここで買い物をする。"
+  },
+  {
+    "id": "extra-567",
+    "pattern": "C09",
+    "genre": "work",
+    "en": "That's what the customer ordered.",
+    "jp": "それが顧客の注文したものだ。"
+  },
+  {
+    "id": "extra-568",
+    "pattern": "C09",
+    "genre": "family",
+    "en": "That's how my mother makes soup.",
+    "jp": "母はそうやってスープを作る。"
+  },
+  {
+    "id": "extra-569",
+    "pattern": "C09",
+    "genre": "it",
+    "en": "This is how the system works.",
+    "jp": "これがシステムの動く仕組みだ。"
+  },
+  {
+    "id": "extra-570",
+    "pattern": "C09",
+    "genre": "feelings",
+    "en": "That's why I didn't call.",
+    "jp": "だから電話しなかったんだ。"
+  },
+  {
+    "id": "extra-571",
+    "pattern": "C10",
+    "genre": "daily",
+    "en": "The trouble is that I lost my keys.",
+    "jp": "困ったことに鍵をなくした。"
+  },
+  {
+    "id": "extra-572",
+    "pattern": "C10",
+    "genre": "work",
+    "en": "The good news is that we're ahead of schedule.",
+    "jp": "幸い予定より早く進んでいる。"
+  },
+  {
+    "id": "extra-573",
+    "pattern": "C10",
+    "genre": "family",
+    "en": "My concern is that he's not getting enough sleep.",
+    "jp": "心配なのは彼が十分に寝ていないことだ。"
+  },
+  {
+    "id": "extra-574",
+    "pattern": "C10",
+    "genre": "it",
+    "en": "The problem is that we can't connect to the server.",
+    "jp": "問題はサーバーに接続できないことだ。"
+  },
+  {
+    "id": "extra-575",
+    "pattern": "C10",
+    "genre": "feelings",
+    "en": "The truth is that I'm scared.",
+    "jp": "実は怖いんだ。"
+  },
+  {
+    "id": "extra-576",
+    "pattern": "M01",
+    "genre": "daily",
+    "en": "I bought this last week.",
+    "jp": "先週これを買った。"
+  },
+  {
+    "id": "extra-577",
+    "pattern": "M01",
+    "genre": "work",
+    "en": "The truck arrived at midnight.",
+    "jp": "トラックは真夜中に着いた。"
+  },
+  {
+    "id": "extra-578",
+    "pattern": "M01",
+    "genre": "family",
+    "en": "We'll meet on Sunday.",
+    "jp": "日曜日に会う予定だ。"
+  },
+  {
+    "id": "extra-579",
+    "pattern": "M01",
+    "genre": "it",
+    "en": "The system crashed this afternoon.",
+    "jp": "今日の午後システムが落ちた。"
+  },
+  {
+    "id": "extra-580",
+    "pattern": "M01",
+    "genre": "travel",
+    "en": "Our flight leaves at eight.",
+    "jp": "飛行機は8時に出発する。"
+  },
+  {
+    "id": "extra-581",
+    "pattern": "M02",
+    "genre": "daily",
+    "en": "I left my phone on the table.",
+    "jp": "テーブルの上にスマホを置いてきた。"
+  },
+  {
+    "id": "extra-582",
+    "pattern": "M02",
+    "genre": "work",
+    "en": "Please wait outside the gate.",
+    "jp": "門の外で待ってください。"
+  },
+  {
+    "id": "extra-583",
+    "pattern": "M02",
+    "genre": "family",
+    "en": "My parents live in Fukuoka.",
+    "jp": "両親は福岡に住んでいる。"
+  },
+  {
+    "id": "extra-584",
+    "pattern": "M02",
+    "genre": "it",
+    "en": "The files are stored on this computer.",
+    "jp": "ファイルはこのパソコンに保存されている。"
+  },
+  {
+    "id": "extra-585",
+    "pattern": "M02",
+    "genre": "travel",
+    "en": "We met in front of the museum.",
+    "jp": "博物館の前で会った。"
+  },
+  {
+    "id": "extra-586",
+    "pattern": "M03",
+    "genre": "daily",
+    "en": "I usually cook dinner at home.",
+    "jp": "普段は家で夕食を作る。"
+  },
+  {
+    "id": "extra-587",
+    "pattern": "M03",
+    "genre": "work",
+    "en": "I check the oil every week.",
+    "jp": "毎週オイルを確認する。"
+  },
+  {
+    "id": "extra-588",
+    "pattern": "M03",
+    "genre": "family",
+    "en": "We visit our grandparents once a month.",
+    "jp": "月に1回祖父母を訪ねる。"
+  },
+  {
+    "id": "extra-589",
+    "pattern": "M03",
+    "genre": "it",
+    "en": "The app checks for updates daily.",
+    "jp": "アプリは毎日更新を確認する。"
+  },
+  {
+    "id": "extra-590",
+    "pattern": "M03",
+    "genre": "travel",
+    "en": "I hardly ever travel by plane.",
+    "jp": "飛行機で旅行することはほとんどない。"
+  },
+  {
+    "id": "extra-591",
+    "pattern": "M04",
+    "genre": "daily",
+    "en": "I cut the paper with scissors.",
+    "jp": "はさみで紙を切った。"
+  },
+  {
+    "id": "extra-592",
+    "pattern": "M04",
+    "genre": "work",
+    "en": "We moved the goods using a forklift.",
+    "jp": "フォークリフトを使って商品を運んだ。"
+  },
+  {
+    "id": "extra-593",
+    "pattern": "M04",
+    "genre": "family",
+    "en": "We kept in touch by phone.",
+    "jp": "電話で連絡を取り合った。"
+  },
+  {
+    "id": "extra-594",
+    "pattern": "M04",
+    "genre": "it",
+    "en": "I transferred the files using a USB cable.",
+    "jp": "USBケーブルでファイルを転送した。"
+  },
+  {
+    "id": "extra-595",
+    "pattern": "M04",
+    "genre": "travel",
+    "en": "We explored the town on foot.",
+    "jp": "歩いて町を見て回った。"
+  },
+  {
+    "id": "extra-596",
+    "pattern": "M05",
+    "genre": "daily",
+    "en": "Please turn the volume down a little.",
+    "jp": "音量を少し下げてください。"
+  },
+  {
+    "id": "extra-597",
+    "pattern": "M05",
+    "genre": "work",
+    "en": "Drive very carefully on this road.",
+    "jp": "この道路では十分注意して運転してください。"
+  },
+  {
+    "id": "extra-598",
+    "pattern": "M05",
+    "genre": "family",
+    "en": "I miss you so much.",
+    "jp": "あなたにすごく会いたい。"
+  },
+  {
+    "id": "extra-599",
+    "pattern": "M05",
+    "genre": "it",
+    "en": "The update finished surprisingly quickly.",
+    "jp": "更新は驚くほど早く終わった。"
+  },
+  {
+    "id": "extra-600",
+    "pattern": "M05",
+    "genre": "feelings",
+    "en": "I completely agree with you.",
+    "jp": "あなたに全面的に賛成だ。"
+  },
+  {
+    "id": "extra-601",
+    "pattern": "M06",
+    "genre": "daily",
+    "en": "I slept for eight hours.",
+    "jp": "8時間寝た。"
+  },
+  {
+    "id": "extra-602",
+    "pattern": "M06",
+    "genre": "work",
+    "en": "We waited there for thirty minutes.",
+    "jp": "そこで30分待った。"
+  },
+  {
+    "id": "extra-603",
+    "pattern": "M06",
+    "genre": "family",
+    "en": "They've been married for twenty years.",
+    "jp": "結婚して20年になる。"
+  },
+  {
+    "id": "extra-604",
+    "pattern": "M06",
+    "genre": "it",
+    "en": "The test ran for five minutes.",
+    "jp": "テストは5分間実行された。"
+  },
+  {
+    "id": "extra-605",
+    "pattern": "M06",
+    "genre": "travel",
+    "en": "We stayed there for a week.",
+    "jp": "そこに1週間滞在した。"
+  },
+  {
+    "id": "extra-606",
+    "pattern": "M07",
+    "genre": "daily",
+    "en": "I went to the store to buy milk.",
+    "jp": "牛乳を買いに店へ行った。"
+  },
+  {
+    "id": "extra-607",
+    "pattern": "M07",
+    "genre": "work",
+    "en": "I called the office to confirm the schedule.",
+    "jp": "予定を確認するため事務所に電話した。"
+  },
+  {
+    "id": "extra-608",
+    "pattern": "M07",
+    "genre": "family",
+    "en": "I saved money to buy my son a gift.",
+    "jp": "息子にプレゼントを買うため貯金した。"
+  },
+  {
+    "id": "extra-609",
+    "pattern": "M07",
+    "genre": "it",
+    "en": "I wrote a script to automate the task.",
+    "jp": "作業を自動化するためスクリプトを書いた。"
+  },
+  {
+    "id": "extra-610",
+    "pattern": "M07",
+    "genre": "travel",
+    "en": "We arrived early to avoid the crowds.",
+    "jp": "混雑を避けるため早く着いた。"
+  },
+  {
+    "id": "extra-611",
+    "pattern": "M08",
+    "genre": "daily",
+    "en": "I opened the window because it was hot.",
+    "jp": "暑かったので窓を開けた。"
+  },
+  {
+    "id": "extra-612",
+    "pattern": "M08",
+    "genre": "work",
+    "en": "We stopped because the engine overheated.",
+    "jp": "エンジンが過熱したので停車した。"
+  },
+  {
+    "id": "extra-613",
+    "pattern": "M08",
+    "genre": "family",
+    "en": "She cried because she missed her mother.",
+    "jp": "母親に会いたくて彼女は泣いた。"
+  },
+  {
+    "id": "extra-614",
+    "pattern": "M08",
+    "genre": "it",
+    "en": "I changed the cable because it was damaged.",
+    "jp": "ケーブルが壊れていたので交換した。"
+  },
+  {
+    "id": "extra-615",
+    "pattern": "M08",
+    "genre": "travel",
+    "en": "We took a taxi because it was raining.",
+    "jp": "雨だったのでタクシーに乗った。"
+  },
+  {
+    "id": "extra-616",
+    "pattern": "M09",
+    "genre": "daily",
+    "en": "I'll cook dinner if you're hungry.",
+    "jp": "お腹が空いているなら夕食を作るよ。"
+  },
+  {
+    "id": "extra-617",
+    "pattern": "M09",
+    "genre": "work",
+    "en": "Let me know if the schedule changes.",
+    "jp": "予定が変わったら知らせて。"
+  },
+  {
+    "id": "extra-618",
+    "pattern": "M09",
+    "genre": "family",
+    "en": "You can stay here if you want.",
+    "jp": "よければここに泊まっていいよ。"
+  },
+  {
+    "id": "extra-619",
+    "pattern": "M09",
+    "genre": "it",
+    "en": "Try another port if this one doesn't work.",
+    "jp": "ここが使えなければ別のポートを試して。"
+  },
+  {
+    "id": "extra-620",
+    "pattern": "M09",
+    "genre": "travel",
+    "en": "We'll go tomorrow if the weather is good.",
+    "jp": "天気が良ければ明日行く。"
+  },
+  {
+    "id": "extra-621",
+    "pattern": "M10",
+    "genre": "daily",
+    "en": "I drink coffee when I wake up.",
+    "jp": "起きたらコーヒーを飲む。"
+  },
+  {
+    "id": "extra-622",
+    "pattern": "M10",
+    "genre": "work",
+    "en": "The alarm went off when I opened the door.",
+    "jp": "ドアを開けたとき警報が鳴った。"
+  },
+  {
+    "id": "extra-623",
+    "pattern": "M10",
+    "genre": "family",
+    "en": "She smiled when she saw me.",
+    "jp": "私を見たとき彼女は笑顔になった。"
+  },
+  {
+    "id": "extra-624",
+    "pattern": "M10",
+    "genre": "it",
+    "en": "The error appears when I start the app.",
+    "jp": "アプリを起動するとエラーが出る。"
+  },
+  {
+    "id": "extra-625",
+    "pattern": "M10",
+    "genre": "travel",
+    "en": "We'll eat when we arrive.",
+    "jp": "着いたら食事をしよう。"
+  },
+  {
+    "id": "extra-626",
+    "pattern": "M11",
+    "genre": "daily",
+    "en": "I wash my face before going to bed.",
+    "jp": "寝る前に顔を洗う。"
+  },
+  {
+    "id": "extra-627",
+    "pattern": "M11",
+    "genre": "work",
+    "en": "I took a break after unloading the truck.",
+    "jp": "荷降ろしの後に休憩した。"
+  },
+  {
+    "id": "extra-628",
+    "pattern": "M11",
+    "genre": "family",
+    "en": "We talked after the children went to bed.",
+    "jp": "子どもたちが寝た後に話した。"
+  },
+  {
+    "id": "extra-629",
+    "pattern": "M11",
+    "genre": "it",
+    "en": "Back up your data before updating the system.",
+    "jp": "システム更新前にデータをバックアップして。"
+  },
+  {
+    "id": "extra-630",
+    "pattern": "M11",
+    "genre": "travel",
+    "en": "We bought tickets before boarding the train.",
+    "jp": "電車に乗る前に切符を買った。"
+  },
+  {
+    "id": "extra-631",
+    "pattern": "M12",
+    "genre": "daily",
+    "en": "I listened to the radio while I cleaned.",
+    "jp": "掃除をしながらラジオを聞いた。"
+  },
+  {
+    "id": "extra-632",
+    "pattern": "M12",
+    "genre": "work",
+    "en": "I checked the paperwork while I waited.",
+    "jp": "待っている間に書類を確認した。"
+  },
+  {
+    "id": "extra-633",
+    "pattern": "M12",
+    "genre": "family",
+    "en": "He watched the children while she went shopping.",
+    "jp": "彼女が買い物に行っている間、彼が子どもたちを見ていた。"
+  },
+  {
+    "id": "extra-634",
+    "pattern": "M12",
+    "genre": "it",
+    "en": "Don't turn off the computer while it's updating.",
+    "jp": "更新中はパソコンの電源を切らないで。"
+  },
+  {
+    "id": "extra-635",
+    "pattern": "M12",
+    "genre": "travel",
+    "en": "We took photos while we walked around the town.",
+    "jp": "町を歩きながら写真を撮った。"
   }
 ];
