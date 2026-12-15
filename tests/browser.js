@@ -85,6 +85,26 @@ async function randomPractice(page) {
   assert.match(await root.innerText(),/現在の候補：0問/);
   assert.deepEqual((await readState(page)).records['stage2-012'],retry);
 
+  // Old versions graded the same prompt independently under two IDs.
+  // Until the learner answers again we cannot tell which result came last.
+  for (const [first,second] of [[ok,retry],[retry,ok]]) {
+    const records = {'extra-222':first,'stage2-012':second};
+    await seed(page,{records,settings:{scope:'V02',review:'retry',mode:'oral'}});
+    assert.match(await root.innerText(),/累計：4回答 .*75% .*要復習 1件/);
+    assert.match(await root.innerText(),/現在の候補：1問/);
+    assert.deepEqual((await readState(page)).records,records);
+    await click(root,'学習開始');
+    await click(root,'答えを見る');
+    assert.match(await root.innerText(),/We missed the last train/);
+    await click(root,'できた');
+    await page.reload();
+    assert.match(await root.innerText(),/累計：5回答 .*80% .*要復習 0件/);
+    assert.match(await root.innerText(),/現在の候補：0問/);
+    const after = (await readState(page)).records;
+    assert.deepEqual(after['stage2-012'],second);
+    assert.equal(after['extra-222'].attempts,first.attempts+1);
+  }
+
   await seed(page,{settings:{count:'10',mode:'mixed'}});
   await click(root,'学習開始');
   const active = await readState(page);
