@@ -1,5 +1,5 @@
-const CACHE='english-builder-v18';
-const ASSETS=['./','./index.html','./chunk-lab.html','./structure-lab.html','./structure-questions.js','./structure-questions-stage2.js','./structure-questions-stage3.js','./structure-bank.js','./structure-random.js','./structure-alternatives.js','./structure-expansion.js','./structure-transform.js','./structure-combined.js','./structure-rules.js','./structure-audio.js','./data.js','./app.js','./manifest.webmanifest','./icon.png','./icon512.png'];
+const CACHE='english-builder-v19';
+const ASSETS=['./','./index.html','./chunk-lab.html','./structure-lab.html','./structure-questions.js','./structure-questions-stage2.js','./structure-questions-stage3.js','./structure-questions-expansion.js','./structure-bank.js','./structure-random.js','./structure-alternatives.js','./structure-expansion.js','./structure-transform.js','./structure-combined.js','./structure-rules.js','./structure-audio.js','./data.js','./app.js','./manifest.webmanifest','./icon.png','./icon512.png'];
 const assetUrls=ASSETS.map(path=>new URL(path,self.registration.scope).href);
 
 self.addEventListener('install',e=>e.waitUntil(

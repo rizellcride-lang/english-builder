@@ -19,8 +19,8 @@ for (const file of scripts) {
     assert.equal(run('typeof STRUCTURE_BANK'), 'object', 'Bank must load before '+file);
   }
 }
-const {data, extras, stage2, stage3, bank, byId, alternatives} = run(
-  '({data, extras:STRUCTURE_EXTRA, stage2:STRUCTURE_STAGE2, stage3:STAGE3, bank:STRUCTURE_BANK, byId:STRUCTURE_BY_ID, alternatives:STRUCTURE_ALTERNATIVES})'
+const {data, extras, stage2, stage3, expansion, bank, byId, alternatives} = run(
+  '({data, extras:STRUCTURE_EXTRA, stage2:STRUCTURE_STAGE2, stage3:STAGE3, expansion:STRUCTURE_EXPANSION, bank:STRUCTURE_BANK, byId:STRUCTURE_BY_ID, alternatives:STRUCTURE_ALTERNATIVES})'
 );
 const patterns = new Set(data.map(q => q.id));
 assert.equal(data.length, 64);
@@ -28,7 +28,7 @@ assert.equal(patterns.size, 64);
 const additions = stage3.filter(q=>q.id.endsWith('-practice'));
 assert.equal(additions.length, patterns.size);
 assert.deepEqual(new Set(additions.map(q=>q.pattern)),patterns);
-const total = data.length + extras.length + stage2.length + stage3.length;
+const total = data.length + extras.length + stage2.length + stage3.length + expansion.length;
 assert.equal(byId.size, total, 'Duplicate or lost question ID');
 assert.equal(bank.flatMap(q => q.ids).length, total, 'Missing question links');
 for (const id of Object.keys(alternatives)) assert.ok(byId.has(id), 'Unknown alternative for '+id);
@@ -61,9 +61,28 @@ for (const q of bank) {
   } else unique.set(key,q.id);
   counts.set(q.pattern, (counts.get(q.pattern)||0)+1);
 }
-for (const p of patterns) assert.ok(counts.has(p), 'Missing pattern '+p);
+for (const p of patterns) assert.ok(counts.get(p)>=30, 'Fewer than 30 questions in '+p);
 const alternativeTexts = new Set(Object.values(alternatives).flat().map(a=>normalize(a.en)));
-for (const q of additions) assert.ok(!alternativeTexts.has(normalize(q.en)), 'Repeats an alternative: '+q.id);
+for (const q of [...additions, ...expansion]) {
+  assert.ok(!alternativeTexts.has(normalize(q.en)), 'Repeats an alternative: '+q.id);
+}
+const expansionIds = new Set(expansion.map(q=>q.id));
+const originalAnswers = new Set(Object.entries(alternatives)
+  .filter(([id])=>!expansionIds.has(id)).flatMap(([,items])=>items.map(a=>normalize(a.en))));
+const japanesePrompts = new Set(Array.from(byId.values()).filter(q=>!expansionIds.has(q.id))
+  .map(q=>q.pattern+'|'+q.jp.trim()));
+for (const q of expansion) {
+  assert.match(q.jp, /[\u3040-\u30ff]/, q.id);
+  const prompt = q.pattern+'|'+q.jp.trim();
+  assert.ok(!japanesePrompts.has(prompt), 'Repeated Japanese prompt: '+q.id);
+  japanesePrompts.add(prompt);
+  for (const a of alternatives[q.id]||[]) {
+    const answer = normalize(a.en);
+    assert.ok(!unique.has(answer) && !originalAnswers.has(answer), 'Repeated alternative: '+q.id);
+    assert.ok(a.note.trim(), 'Missing note: '+q.id);
+    originalAnswers.add(answer);
+  }
+}
 const rules = run(read('structure-rules.js').split('(()=>')[0]+'\nSTRUCTURE_RULES', 'structure-rules.js');
 assert.equal(new Set(rules.map(r=>r.id)).size, rules.length, 'Duplicate rule ID');
 const assets = vm.runInNewContext(read('sw.js')+'\nASSETS', {
@@ -73,6 +92,7 @@ for (const file of [...scripts,'index.html','structure-lab.html','chunk-lab.html
   assert.ok(assets.includes('./'+file),'Offline asset missing: '+file);
 }
 for (const file of assets) assert.ok(fs.existsSync(path.join(__dirname,'..',file)), 'Unknown asset '+file);
-console.log({basic:data.length,extras:extras.length,stage2:stage2.length,stage3:stage3.length,
+console.log({basic:data.length,extras:extras.length,stage2:stage2.length,stage3:stage3.length,expansion:expansion.length,
   total, distinctByPattern:bank.length, uniqueEnglish:unique.size, patterns:counts.size,
-  minPerPattern:Math.min(...counts.values()), rules:rules.length, offlineAssets:assets.length});
+  minPerPattern:Math.min(...counts.values()), minForVerbConnections:Math.min(...data.filter(p=>p.g==='VC').map(p=>counts.get(p.id))),
+  alternativeQuestions:Object.keys(alternatives).length, rules:rules.length, offlineAssets:assets.length});

@@ -156,6 +156,8 @@ async function offline(page,base) {
   }
   assert.deepEqual(await readState(page),saved);
   assert.equal(await page.evaluate(()=>STRUCTURE_BANK.filter(q=>q.id.endsWith('-practice')).length),64);
+  assert.ok(await page.evaluate(()=>STRUCTURE_BANK.filter(q=>q.id.startsWith('exp-')).length>=419));
+  assert.match(await page.evaluate(()=>STRUCTURE_ALTERNATIVES['exp-a-S08-01'][0].en),/take courage/);
   const root = page.locator('#random-practice');
   await click(root,'前回の練習を再開');
   await click(root,'答えを見る');

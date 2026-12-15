@@ -545,5 +545,29 @@ const STRUCTURE_ALTERNATIVES = {
       "en": "I look forward to seeing you.",
       "note": "進行形と現在形の両方が使える。"
     }
-  ]
+  ],
+  "exp-a-S01-01": [{"en":"Nora draws with charcoal.","note":"sketch はスケッチを描くこと、draw は絵を描くこと全般に使えます。"}],
+  "exp-a-S04-02": [{"en":"The woman next to the elevator dropped her umbrella.","note":"next to はすぐ隣にいることを表し、by は近くにいる場合にも使えます。"}],
+  "exp-a-S05-03": [{"en":"The drums and the bass both sounded muffled.","note":"both は名詞句の前にも、主語の後ろにも置けます。"}],
+  "exp-a-S06-06": [{"en":"People who paid ahead of time can skip the line.","note":"ahead of time は予定より前に済ませることを表します。"}],
+  "exp-a-S07-03": [{"en":"I can focus better when I work in silence.","note":"when を使うと、集中しやすい条件を示す言い方になります。"}],
+  "exp-a-S08-01": [{"en":"It would take courage to admit defeat.","note":"It で文を始め、何をするのかを後ろの to 不定詞で言えます。"}],
+  "exp-a-S10-02": [{"en":"It was a relief that nobody was hurt.","note":"It を主語にすれば、ほっとした理由を that 節で後から伝えられます。"}],
+  "exp-a-V02-04": [{"en":"We sheltered in a bookshop.","note":"take shelter の代わりに shelter を動詞として使えます。"}],
+  "exp-a-V05-04": [{"en":"Fixing the puncture won't take long.","note":"何に時間がかかるかを主語に置いた言い方です。"}],
+  "exp-a-V06-04": [{"en":"There's a trolley we can borrow at the entrance.","note":"there is で、入り口に利用できる台車があることを先に伝えます。"}],
+  "exp-a-V08-02": [{"en":"I suggest rehearsing the opening first.","note":"I suggest で、助言を話し手からの提案として伝えます。"}],
+  "exp-a-VC03-01": [{"en":"The baby began crawling just before her first birthday.","note":"begin は、同じ動作の始まりを to 不定詞でも ing 形でも表せます。"}],
+  "exp-a-VC04-05": [{"en":"See if soaking the pan overnight helps.","note":"see if は、試した結果が役に立つか確かめる言い方です。"}],
+  "exp-a-VC05-04": [{"en":"Can you help me to lift this crate?","note":"help の後は、人の後に to を入れる形も使えます。"}],
+  "exp-a-VC08-04": [{"en":"We arranged for someone to sweep the chimney in October.","note":"arranged for someone to は、人を手配したことをはっきり伝えます。"}],
+  "exp-a-O05-02": [{"en":"We didn't hear thunder or sirens.","note":"否定文で or を使って、どちらも聞こえなかったことを表せます。"}],
+  "exp-a-O06-03": [{"en":"She returned the book I lent her in June.","note":"that が lent の目的語に当たるので、that を省けます。"}],
+  "exp-a-O10-02": [{"en":"I suspect someone moved the sign.","note":"suspect の後の that は、意味が明確なら省けます。"}],
+  "exp-a-C02-03": [{"en":"Today's soup tastes a lot better.","note":"a lot better は much better と同じく、違いが大きいことを表します。"}],
+  "exp-a-C08-02": [{"en":"I'm planning to cycle along the coast.","note":"My plan is を使わず、I を主語にして予定を伝えます。"}],
+  "exp-a-M03-01": [{"en":"The gardener waters the seedlings on alternate days.","note":"on alternate days も一日おきの意味で、every other day よりやや硬い表現です。"}],
+  "exp-a-M07-06": [{"en":"Leave a gap to allow air to circulate.","note":"to allow で、すき間を空ける目的を簡潔に表せます。"}],
+  "exp-a-M09-02": [{"en":"You may have to stand if you don't reserve a seat.","note":"unless を if ... not で言い換えて、立つ可能性を先に伝えます。"}],
+  "exp-a-M10-02": [{"en":"Give me a call the minute you reach the trailhead.","note":"the minute は、ある出来事の直後を表す会話表現です。"}]
 };
