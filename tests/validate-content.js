@@ -62,9 +62,10 @@ for (const q of bank) {
   counts.set(q.pattern, (counts.get(q.pattern)||0)+1);
 }
 for (const p of patterns) {
-  const minimum = p.startsWith('VC') ? 40 : 50;
+  const minimum = p.startsWith('VC') ? 100 : 50;
   assert.ok(counts.get(p)>=minimum, 'Fewer than '+minimum+' questions in '+p);
 }
+assert.ok(bank.length>=3700, 'Fewer than 3,700 distinct questions by pattern');
 const alternativeTexts = new Set(Object.values(alternatives).flat().map(a=>normalize(a.en)));
 for (const q of [...additions, ...expansion]) {
   assert.ok(!alternativeTexts.has(normalize(q.en)), 'Repeats an alternative: '+q.id);

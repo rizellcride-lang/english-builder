@@ -70,6 +70,24 @@ async function randomPractice(page) {
   assert.match(await root.innerText(),/現在の候補：0問/);
   assert.ok(await root.getByText('学習開始').isDisabled());
 
+  const remaining = await page.evaluate(()=>{
+    const questions = STRUCTURE_BANK.filter(q=>q.pattern==='VC03');
+    if(questions.length<100)throw new Error('VC03 has fewer than 100 questions');
+    return Object.fromEntries(questions.filter(q=>q.id!=='exp-d-VC03-01')
+      .map(q=>[q.id,{attempts:1,correct:1,last:'ok'}]));
+  });
+  await seed(page,{records:remaining,settings:{scope:'VC03',review:'new',mode:'type'}});
+  assert.match(await root.innerText(),/現在の候補：1問/);
+  await click(root,'学習開始');
+  assert.match(await root.innerText(),/アイロンがシューッと音を立て始めた/);
+  await root.getByRole('textbox').fill('The iron began hissing.');
+  await click(root,'答えを見る');
+  assert.match(await root.innerText(),/登録した別の表現と一致しました/);
+  await click(root,'できた');
+  await page.reload();
+  assert.equal((await readState(page)).records['exp-d-VC03-01'].correct,1);
+  assert.ok(await root.getByText('学習開始').isDisabled());
+
   // One V02 prompt has several original IDs and two genre labels.
   await seed(page,{records:{'stage2-012':retry},settings:{scope:'V02',genre:'travel',review:'retry',mode:'order'}});
   await click(root,'学習開始');
@@ -156,7 +174,7 @@ async function offline(page,base) {
   }
   assert.deepEqual(await readState(page),saved);
   assert.equal(await page.evaluate(()=>STRUCTURE_BANK.filter(q=>q.id.endsWith('-practice')).length),64);
-  assert.ok(await page.evaluate(()=>STRUCTURE_BANK.filter(q=>q.id.startsWith('exp-')).length>=1585));
+  assert.ok(await page.evaluate(()=>STRUCTURE_BANK.length>=3700));
   assert.match(await page.evaluate(()=>STRUCTURE_ALTERNATIVES['exp-a-S08-01'][0].en),/take courage/);
   const root = page.locator('#random-practice');
   await click(root,'前回の練習を再開');
