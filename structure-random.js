@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const host=document.getElementById('random-practice');
-const bank=[...data.map(x=>({id:'base-'+x.id,pattern:x.id,en:x.parts.join(' ')+'.',jp:x.jp})),...STRUCTURE_EXTRA,...STRUCTURE_STAGE2].map(q=>({...q,meta:data.find(x=>x.id===q.pattern)}));
+const bank=[...data.map(x=>({id:'base-'+x.id,pattern:x.id,en:x.parts.join(' ')+'.',jp:x.jp})),...STRUCTURE_EXTRA,...STRUCTURE_STAGE2,...STAGE3].map(q=>({...q,meta:data.find(x=>x.id===q.pattern)}));
 const genres={all:'全ジャンル',daily:'日常生活',work:'仕事・物流',family:'家族・人間関係',feelings:'気持ち・意見',travel:'旅行・外出',it:'IT・プログラミング',security:'セキュリティ',news:'経済・ニュース',other:'その他（未分類）'};
 function inferGenre(q){if(q.genre)return q.genre;const t=q.en.toLowerCase();if(/\b(password|suspicious|security|logs)\b/.test(t))return 'security';if(/\b(computer|software|app|file|files|screen|code|error|ai|internet)\b/.test(t))return 'it';if(/\b(truck|cargo|warehouse|delivery|brakes|tires|driver|engine|loading|unloading)\b/.test(t))return 'work';if(/\b(airport|hotel|flight|train|abroad|passport|travel|station)\b/.test(t))return 'travel';if(/\b(family|son|daughter|children|parents|wife|husband|brother|sister)\b/.test(t))return 'family';if(/\b(worried|upset|miss|regret|proud|afraid|believe)\b/.test(t))return 'feelings';return 'other'}
 function difficulty(q){const n=q.en.trim().split(/\s+/).length;return n<=5?'1':n<=9?'2':'3'}
