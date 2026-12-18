@@ -11,19 +11,21 @@ const key = 'english-builder-random-v1';
 const cases = [
   ['42f364b','v18','base-S01','I work.'],
   ['ad4f95d','v21','exp-c-S01-01','I knit on the train.'],
-  ['5295e82','v22','exp-d-VC03-01','The iron began to hiss.']
+  ['5295e82','v22','exp-d-VC03-01','The iron began to hiss.'],
+  ['b0d9059','v23','base-S01','I work.']
 ];
 
 async function upgrade(browser,[revision,version,id,answer]) {
   const files=new Map();
-  const types={js:'application/javascript',html:'text/html',webmanifest:'application/manifest+json',png:'image/png'};
+  const types={js:'application/javascript',html:'text/html',webmanifest:'application/manifest+json',png:'image/png',
+    css:'text/css',json:'application/json'};
   for(const file of execFileSync('git',['ls-tree','--name-only',revision],{cwd:root,encoding:'utf8'}).trim().split(/\r?\n/)){
     if(types[file.split('.').pop()])files.set(file,execFileSync('git',['show',revision+':'+file],{cwd:root}));
   }
   let updated=false;
   const server=http.createServer((req,res)=>{
     const file=new URL(req.url,'http://localhost').pathname.replace(/^\/english-builder\//,'')||'index.html';
-    if(!/^[\w.-]+\.(js|webmanifest|html|png)$/.test(file))return res.writeHead(404).end();
+    if(file!=='dist-data/curriculum.json'&&!/^[\w.-]+\.(js|webmanifest|html|png|css)$/.test(file))return res.writeHead(404).end();
     const content=updated?fs.readFileSync(path.join(root,file)):files.get(file);
     if(!content)return res.writeHead(404).end();
     res.writeHead(200,{'Content-Type':types[file.split('.').pop()]+';charset=utf-8','Cache-Control':'no-store'}).end(content);
@@ -54,7 +56,7 @@ async function upgrade(browser,[revision,version,id,answer]) {
     });
     await page.waitForFunction(()=>navigator.serviceWorker.controller!==window.originalWorker &&
       navigator.serviceWorker.controller?.state==='activated');
-    assert.deepEqual(await page.evaluate(()=>caches.keys()),['english-builder-v23']);
+    assert.deepEqual(await page.evaluate(()=>caches.keys()),['english-builder-v24']);
     await context.setOffline(true);
     const response=await page.goto(base+'structure-lab.html?upgrade=1');
     assert.ok(response.fromServiceWorker());
@@ -78,7 +80,11 @@ async function upgrade(browser,[revision,version,id,answer]) {
     assert.equal(await page.evaluate(()=>STRUCTURE_BANK.length),3700);
     assert.equal((await read()).attempts,2);
     assert.deepEqual(errors,[]);
-    console.log(version+' -> v23 PASS: offline draft, history, grading and reconnect');
+    const pilot=await page.goto(base+'curriculum-pilot.html');
+    if(!pilot.ok())throw Error('Pilot page unavailable');
+    await page.getByRole('heading',{name:'文の骨格を読む'}).waitFor();
+    assert.deepEqual(errors,[]);
+    console.log(version+' -> v24 PASS: offline draft, history, grading, reconnect and pilot');
   } finally {
     await context.close();
     server.close();

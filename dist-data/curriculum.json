@@ -164890,5 +164890,3325 @@
         ]
       }
     }
+  ],
+  "pilotLessons": [
+    {
+      "id": "pilot-sv",
+      "sentencePattern": "SV",
+      "label": "誰が・どうする",
+      "base": {
+        "id": "pilot-sv-base",
+        "pattern": null,
+        "sentencePattern": "SV",
+        "en": "Birds sing.",
+        "jp": "鳥はさえずります。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 2,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                5
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                6,
+                10
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                5
+              ]
+            ],
+            "chunkJp": "鳥は"
+          },
+          {
+            "spans": [
+              [
+                6,
+                10
+              ]
+            ],
+            "chunkJp": "さえずる"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-sv",
+          "locator": [
+            "base"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "color"
+        ]
+      },
+      "expansions": [
+        {
+          "focus": "S",
+          "agreement": [
+            "V"
+          ],
+          "sentence": {
+            "id": "pilot-sv-S",
+            "pattern": null,
+            "sentencePattern": "SV",
+            "en": "The little bird sings.",
+            "jp": "その小さな鳥がさえずります。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 4,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    15
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    16,
+                    21
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    15
+                  ]
+                ],
+                "chunkJp": "その小さな鳥が"
+              },
+              {
+                "spans": [
+                  [
+                    16,
+                    21
+                  ]
+                ],
+                "chunkJp": "さえずる"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-sv",
+              "locator": [
+                "expansions",
+                0
+              ]
+            },
+            "learningStages": [
+              "STEP-02"
+            ],
+            "courseModes": [
+              "S"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "主語の中心が複数の birds から単数の bird に変わります。現在形の sing に -s を付けます。"
+          }
+        },
+        {
+          "focus": "V",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-sv-V",
+            "pattern": null,
+            "sentencePattern": "SV",
+            "en": "Birds can sing.",
+            "jp": "鳥はさえずることができます。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 3,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    5
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    6,
+                    14
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                "chunkJp": "鳥は"
+              },
+              {
+                "spans": [
+                  [
+                    6,
+                    14
+                  ]
+                ],
+                "chunkJp": "さえずることができる"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-sv",
+              "locator": [
+                "expansions",
+                1
+              ]
+            },
+            "learningStages": [
+              "STEP-03"
+            ],
+            "courseModes": [
+              "V",
+              "VC"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "助動詞 can の後には動詞の原形 sing が来ます。主語が単数でも can sings にはなりません。"
+          }
+        },
+        {
+          "focus": "M",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-sv-M",
+            "pattern": null,
+            "sentencePattern": "SV",
+            "en": "Birds sing at dawn.",
+            "jp": "鳥は夜明けにさえずります。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 4,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    5
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    6,
+                    10
+                  ]
+                ]
+              },
+              {
+                "role": "M",
+                "spans": [
+                  [
+                    11,
+                    18
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                "chunkJp": "鳥は"
+              },
+              {
+                "spans": [
+                  [
+                    6,
+                    10
+                  ]
+                ],
+                "chunkJp": "さえずる"
+              },
+              {
+                "spans": [
+                  [
+                    11,
+                    18
+                  ]
+                ],
+                "chunkJp": "夜明けに"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-sv",
+              "locator": [
+                "expansions",
+                2
+              ]
+            },
+            "learningStages": [
+              "STEP-06"
+            ],
+            "courseModes": [
+              "M"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "at dawn は時を添える追加情報。外しても SV の文が成り立ちます。"
+          }
+        }
+      ],
+      "replacement": {
+        "id": "pilot-sv-replacement",
+        "pattern": null,
+        "sentencePattern": "SV",
+        "en": "Dogs bark.",
+        "jp": "犬はほえます。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 2,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                5,
+                9
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                4
+              ]
+            ],
+            "chunkJp": "犬は"
+          },
+          {
+            "spans": [
+              [
+                5,
+                9
+              ]
+            ],
+            "chunkJp": "ほえる"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-sv",
+          "locator": [
+            "replacement"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "substitute",
+          "composeFull"
+        ],
+        "note": "主語と動詞を入れ替えても「誰が + どうする」の骨格は同じです。"
+      },
+      "combination": {
+        "id": "pilot-sv-combination",
+        "pattern": null,
+        "sentencePattern": "SV",
+        "en": "The little bird can sing at dawn.",
+        "jp": "その小さな鳥は夜明けにさえずることができます。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 7,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                15
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                16,
+                24
+              ]
+            ]
+          },
+          {
+            "role": "M",
+            "spans": [
+              [
+                25,
+                32
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                15
+              ]
+            ],
+            "chunkJp": "その小さな鳥は"
+          },
+          {
+            "spans": [
+              [
+                16,
+                24
+              ]
+            ],
+            "chunkJp": "さえずることができる"
+          },
+          {
+            "spans": [
+              [
+                25,
+                32
+              ]
+            ],
+            "chunkJp": "夜明けに"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-sv",
+          "locator": [
+            "combination"
+          ]
+        },
+        "learningStages": [
+          "STEP-07",
+          "STEP-08"
+        ],
+        "courseModes": [
+          "combination",
+          "composition"
+        ],
+        "practiceTypes": [
+          "color",
+          "orderParts",
+          "composeFull"
+        ],
+        "note": "単数の bird が主語でも、can の後は原形 sing を使います。"
+      }
+    },
+    {
+      "id": "pilot-svc",
+      "sentencePattern": "SVC",
+      "label": "誰が・どんな様子か",
+      "base": {
+        "id": "pilot-svc-base",
+        "pattern": null,
+        "sentencePattern": "SVC",
+        "en": "Sam looks tired.",
+        "jp": "サムは疲れているようです。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 3,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                4,
+                9
+              ]
+            ]
+          },
+          {
+            "role": "C",
+            "spans": [
+              [
+                10,
+                15
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ],
+            "chunkJp": "サムは"
+          },
+          {
+            "spans": [
+              [
+                4,
+                15
+              ]
+            ],
+            "chunkJp": "疲れているようだ"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svc",
+          "locator": [
+            "base"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "color"
+        ]
+      },
+      "expansions": [
+        {
+          "focus": "S",
+          "agreement": [
+            "V"
+          ],
+          "sentence": {
+            "id": "pilot-svc-S",
+            "pattern": null,
+            "sentencePattern": "SVC",
+            "en": "Sam and Mia look tired.",
+            "jp": "サムとミアは疲れているようです。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    11
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    12,
+                    16
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    17,
+                    22
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    11
+                  ]
+                ],
+                "chunkJp": "サムとミアは"
+              },
+              {
+                "spans": [
+                  [
+                    12,
+                    22
+                  ]
+                ],
+                "chunkJp": "疲れているようだ"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svc",
+              "locator": [
+                "expansions",
+                0
+              ]
+            },
+            "learningStages": [
+              "STEP-02"
+            ],
+            "courseModes": [
+              "S"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "and でつないだ二人が主語なので、現在形では looks から look になります。"
+          }
+        },
+        {
+          "focus": "V",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svc-V",
+            "pattern": null,
+            "sentencePattern": "SVC",
+            "en": "Sam is looking tired.",
+            "jp": "サムは今、疲れているようです。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 4,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    14
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    15,
+                    20
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "サムは"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    20
+                  ]
+                ],
+                "chunkJp": "今、疲れているようだ"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svc",
+              "locator": [
+                "expansions",
+                1
+              ]
+            },
+            "learningStages": [
+              "STEP-03"
+            ],
+            "courseModes": [
+              "V",
+              "VC"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "be + -ing で、一時的にそう見えている様子を表します。単数の Sam には is を使います。"
+          }
+        },
+        {
+          "focus": "C",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svc-C",
+            "pattern": null,
+            "sentencePattern": "SVC",
+            "en": "Sam looks very tired.",
+            "jp": "サムはとても疲れているようです。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 4,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    10,
+                    20
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "サムは"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    20
+                  ]
+                ],
+                "chunkJp": "とても疲れているようだ"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svc",
+              "locator": [
+                "expansions",
+                2
+              ]
+            },
+            "learningStages": [
+              "STEP-05"
+            ],
+            "courseModes": [
+              "C"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "very は tired の程度を表します。very tired 全体が Sam を説明する補語です。"
+          }
+        },
+        {
+          "focus": "M",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svc-M",
+            "pattern": null,
+            "sentencePattern": "SVC",
+            "en": "Sam looks tired after work.",
+            "jp": "仕事の後は、サムは疲れているようです。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    10,
+                    15
+                  ]
+                ]
+              },
+              {
+                "role": "M",
+                "spans": [
+                  [
+                    16,
+                    26
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "サムは"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    15
+                  ]
+                ],
+                "chunkJp": "疲れているようだ"
+              },
+              {
+                "spans": [
+                  [
+                    16,
+                    26
+                  ]
+                ],
+                "chunkJp": "仕事の後に"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svc",
+              "locator": [
+                "expansions",
+                3
+              ]
+            },
+            "learningStages": [
+              "STEP-06"
+            ],
+            "courseModes": [
+              "M"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "after work は疲れているように見える時を示します。"
+          }
+        }
+      ],
+      "replacement": {
+        "id": "pilot-svc-replacement",
+        "pattern": null,
+        "sentencePattern": "SVC",
+        "en": "Mia looks happy.",
+        "jp": "ミアはうれしそうです。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 3,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                4,
+                9
+              ]
+            ]
+          },
+          {
+            "role": "C",
+            "spans": [
+              [
+                10,
+                15
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ],
+            "chunkJp": "ミアは"
+          },
+          {
+            "spans": [
+              [
+                4,
+                15
+              ]
+            ],
+            "chunkJp": "うれしそうだ"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svc",
+          "locator": [
+            "replacement"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "substitute",
+          "composeFull"
+        ],
+        "note": "happy は主語 Mia の様子を説明します。"
+      },
+      "combination": {
+        "id": "pilot-svc-combination",
+        "pattern": null,
+        "sentencePattern": "SVC",
+        "en": "Sam and Mia look very tired after work.",
+        "jp": "仕事の後は、サムとミアはとても疲れているようです。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 8,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                12,
+                16
+              ]
+            ]
+          },
+          {
+            "role": "C",
+            "spans": [
+              [
+                17,
+                27
+              ]
+            ]
+          },
+          {
+            "role": "M",
+            "spans": [
+              [
+                28,
+                38
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                11
+              ]
+            ],
+            "chunkJp": "サムとミアは"
+          },
+          {
+            "spans": [
+              [
+                12,
+                27
+              ]
+            ],
+            "chunkJp": "とても疲れているようだ"
+          },
+          {
+            "spans": [
+              [
+                28,
+                38
+              ]
+            ],
+            "chunkJp": "仕事の後に"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svc",
+          "locator": [
+            "combination"
+          ]
+        },
+        "learningStages": [
+          "STEP-07",
+          "STEP-08"
+        ],
+        "courseModes": [
+          "combination",
+          "composition"
+        ],
+        "practiceTypes": [
+          "color",
+          "orderParts",
+          "composeFull"
+        ],
+        "note": "二人が主語なので look。very tired は二人の様子を説明する補語です。"
+      }
+    },
+    {
+      "id": "pilot-svo",
+      "sentencePattern": "SVO",
+      "label": "誰が・何をする",
+      "base": {
+        "id": "pilot-svo-base",
+        "pattern": null,
+        "sentencePattern": "SVO",
+        "en": "Mia checks emails.",
+        "jp": "ミアはメールを確認します。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 3,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                4,
+                10
+              ]
+            ]
+          },
+          {
+            "role": "O",
+            "spans": [
+              [
+                11,
+                17
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ],
+            "chunkJp": "ミアは"
+          },
+          {
+            "spans": [
+              [
+                4,
+                17
+              ]
+            ],
+            "chunkJp": "メールを確認する"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svo",
+          "locator": [
+            "base"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "color"
+        ]
+      },
+      "expansions": [
+        {
+          "focus": "S",
+          "agreement": [
+            "V"
+          ],
+          "sentence": {
+            "id": "pilot-svo-S",
+            "pattern": null,
+            "sentencePattern": "SVO",
+            "en": "Mia and Leo check emails.",
+            "jp": "ミアとレオはメールを確認します。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    11
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    12,
+                    17
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    18,
+                    24
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    11
+                  ]
+                ],
+                "chunkJp": "ミアとレオは"
+              },
+              {
+                "spans": [
+                  [
+                    12,
+                    24
+                  ]
+                ],
+                "chunkJp": "メールを確認する"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svo",
+              "locator": [
+                "expansions",
+                0
+              ]
+            },
+            "learningStages": [
+              "STEP-02"
+            ],
+            "courseModes": [
+              "S"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "主語が二人になるので、現在形では checks から check に変えます。"
+          }
+        },
+        {
+          "focus": "V",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svo-V",
+            "pattern": null,
+            "sentencePattern": "SVO",
+            "en": "Mia is checking emails.",
+            "jp": "ミアは今メールを確認しています。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 4,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    15
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    16,
+                    22
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "ミアは"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    22
+                  ]
+                ],
+                "chunkJp": "今メールを確認している"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svo",
+              "locator": [
+                "expansions",
+                1
+              ]
+            },
+            "learningStages": [
+              "STEP-03"
+            ],
+            "courseModes": [
+              "V",
+              "VC"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "is checking は現在進行形。今進んでいる動作を表します。"
+          }
+        },
+        {
+          "focus": "O",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svo-O",
+            "pattern": null,
+            "sentencePattern": "SVO",
+            "en": "Mia checks her work emails.",
+            "jp": "ミアは仕事のメールを確認します。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    10
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    11,
+                    26
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "ミアは"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    26
+                  ]
+                ],
+                "chunkJp": "自分の仕事のメールを確認する"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svo",
+              "locator": [
+                "expansions",
+                2
+              ]
+            },
+            "learningStages": [
+              "STEP-04"
+            ],
+            "courseModes": [
+              "O"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "her work emails 全体が、確認する対象です。"
+          }
+        },
+        {
+          "focus": "M",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svo-M",
+            "pattern": null,
+            "sentencePattern": "SVO",
+            "en": "Mia checks emails at the office.",
+            "jp": "ミアは職場でメールを確認します。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 6,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    10
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    11,
+                    17
+                  ]
+                ]
+              },
+              {
+                "role": "M",
+                "spans": [
+                  [
+                    18,
+                    31
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "ミアは"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    17
+                  ]
+                ],
+                "chunkJp": "メールを確認する"
+              },
+              {
+                "spans": [
+                  [
+                    18,
+                    31
+                  ]
+                ],
+                "chunkJp": "職場で"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svo",
+              "locator": [
+                "expansions",
+                3
+              ]
+            },
+            "learningStages": [
+              "STEP-06"
+            ],
+            "courseModes": [
+              "M"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "at the office は確認する場所を表します。"
+          }
+        }
+      ],
+      "replacement": {
+        "id": "pilot-svo-replacement",
+        "pattern": null,
+        "sentencePattern": "SVO",
+        "en": "Leo answers calls.",
+        "jp": "レオは電話に出ます。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 3,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                4,
+                11
+              ]
+            ]
+          },
+          {
+            "role": "O",
+            "spans": [
+              [
+                12,
+                17
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ],
+            "chunkJp": "レオは"
+          },
+          {
+            "spans": [
+              [
+                4,
+                17
+              ]
+            ],
+            "chunkJp": "電話に出る"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svo",
+          "locator": [
+            "replacement"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "substitute",
+          "composeFull"
+        ],
+        "note": "calls は answer の対象。SVO の骨格を保っています。"
+      },
+      "combination": {
+        "id": "pilot-svo-combination",
+        "pattern": null,
+        "sentencePattern": "SVO",
+        "en": "Mia and Leo are checking their work emails at the office.",
+        "jp": "ミアとレオは職場で仕事のメールを確認しています。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 11,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                12,
+                24
+              ]
+            ]
+          },
+          {
+            "role": "O",
+            "spans": [
+              [
+                25,
+                42
+              ]
+            ]
+          },
+          {
+            "role": "M",
+            "spans": [
+              [
+                43,
+                56
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                11
+              ]
+            ],
+            "chunkJp": "ミアとレオは"
+          },
+          {
+            "spans": [
+              [
+                12,
+                42
+              ]
+            ],
+            "chunkJp": "自分たちの仕事のメールを確認している"
+          },
+          {
+            "spans": [
+              [
+                43,
+                56
+              ]
+            ],
+            "chunkJp": "職場で"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svo",
+          "locator": [
+            "combination"
+          ]
+        },
+        "learningStages": [
+          "STEP-07",
+          "STEP-08"
+        ],
+        "courseModes": [
+          "combination",
+          "composition"
+        ],
+        "practiceTypes": [
+          "color",
+          "orderParts",
+          "composeFull"
+        ],
+        "note": "現在進行形で主語が二人なので are checking。対象の their は二人を指します。"
+      }
+    },
+    {
+      "id": "pilot-svoo",
+      "sentencePattern": "SVOO",
+      "label": "誰に・何を渡すか",
+      "base": {
+        "id": "pilot-svoo-base",
+        "pattern": null,
+        "sentencePattern": "SVOO",
+        "en": "She gave him flowers.",
+        "jp": "彼女は彼に花を贈りました。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 4,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          {
+            "role": "O1",
+            "spans": [
+              [
+                9,
+                12
+              ]
+            ]
+          },
+          {
+            "role": "O2",
+            "spans": [
+              [
+                13,
+                20
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ],
+            "chunkJp": "彼女は"
+          },
+          {
+            "spans": [
+              [
+                4,
+                20
+              ]
+            ],
+            "chunkJp": "彼に花を贈った"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svoo",
+          "locator": [
+            "base"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "color"
+        ]
+      },
+      "expansions": [
+        {
+          "focus": "S",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoo-S",
+            "pattern": null,
+            "sentencePattern": "SVOO",
+            "en": "My neighbor gave him flowers.",
+            "jp": "近所の人は彼に花を贈りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    11
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    12,
+                    16
+                  ]
+                ]
+              },
+              {
+                "role": "O1",
+                "spans": [
+                  [
+                    17,
+                    20
+                  ]
+                ]
+              },
+              {
+                "role": "O2",
+                "spans": [
+                  [
+                    21,
+                    28
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    11
+                  ]
+                ],
+                "chunkJp": "近所の人は"
+              },
+              {
+                "spans": [
+                  [
+                    12,
+                    28
+                  ]
+                ],
+                "chunkJp": "彼に花を贈った"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoo",
+              "locator": [
+                "expansions",
+                0
+              ]
+            },
+            "learningStages": [
+              "STEP-02"
+            ],
+            "courseModes": [
+              "S"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "my neighbor が主語。gave は過去形で、主語の人称によって形を変えません。"
+          }
+        },
+        {
+          "focus": "V",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoo-V",
+            "pattern": null,
+            "sentencePattern": "SVOO",
+            "en": "She will give him flowers.",
+            "jp": "彼女は彼に花を贈るつもりです。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    13
+                  ]
+                ]
+              },
+              {
+                "role": "O1",
+                "spans": [
+                  [
+                    14,
+                    17
+                  ]
+                ]
+              },
+              {
+                "role": "O2",
+                "spans": [
+                  [
+                    18,
+                    25
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "彼女は"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    25
+                  ]
+                ],
+                "chunkJp": "彼に花を贈るつもりだ"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoo",
+              "locator": [
+                "expansions",
+                1
+              ]
+            },
+            "learningStages": [
+              "STEP-03"
+            ],
+            "courseModes": [
+              "V",
+              "VC"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "これからの予定を表す will の後は 原形 give を使います。"
+          }
+        },
+        {
+          "focus": "O1",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoo-O1",
+            "pattern": null,
+            "sentencePattern": "SVOO",
+            "en": "She gave her younger brother flowers.",
+            "jp": "彼女は弟に花を贈りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 6,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    8
+                  ]
+                ]
+              },
+              {
+                "role": "O1",
+                "spans": [
+                  [
+                    9,
+                    28
+                  ]
+                ]
+              },
+              {
+                "role": "O2",
+                "spans": [
+                  [
+                    29,
+                    36
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "彼女は"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    36
+                  ]
+                ],
+                "chunkJp": "自分の弟に花を贈った"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoo",
+              "locator": [
+                "expansions",
+                2
+              ]
+            },
+            "learningStages": [
+              "STEP-04"
+            ],
+            "courseModes": [
+              "O"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "her younger brother は受け手の O1。贈るものの O2 は flowers です。"
+          }
+        },
+        {
+          "focus": "O2",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoo-O2",
+            "pattern": null,
+            "sentencePattern": "SVOO",
+            "en": "She gave him fresh flowers.",
+            "jp": "彼女は彼に新鮮な花を贈りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    8
+                  ]
+                ]
+              },
+              {
+                "role": "O1",
+                "spans": [
+                  [
+                    9,
+                    12
+                  ]
+                ]
+              },
+              {
+                "role": "O2",
+                "spans": [
+                  [
+                    13,
+                    26
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "彼女は"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    26
+                  ]
+                ],
+                "chunkJp": "彼に新鮮な花を贈った"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoo",
+              "locator": [
+                "expansions",
+                3
+              ]
+            },
+            "learningStages": [
+              "STEP-04"
+            ],
+            "courseModes": [
+              "O"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "fresh flowers は贈るものの O2。受け手の O1 は him のままです。"
+          }
+        },
+        {
+          "focus": "M",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoo-M",
+            "pattern": null,
+            "sentencePattern": "SVOO",
+            "en": "She gave him flowers on his birthday.",
+            "jp": "彼女は彼の誕生日に花を贈りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 7,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    4,
+                    8
+                  ]
+                ]
+              },
+              {
+                "role": "O1",
+                "spans": [
+                  [
+                    9,
+                    12
+                  ]
+                ]
+              },
+              {
+                "role": "O2",
+                "spans": [
+                  [
+                    13,
+                    20
+                  ]
+                ]
+              },
+              {
+                "role": "M",
+                "spans": [
+                  [
+                    21,
+                    36
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "chunkJp": "彼女は"
+              },
+              {
+                "spans": [
+                  [
+                    4,
+                    20
+                  ]
+                ],
+                "chunkJp": "彼に花を贈った"
+              },
+              {
+                "spans": [
+                  [
+                    21,
+                    36
+                  ]
+                ],
+                "chunkJp": "彼の誕生日に"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoo",
+              "locator": [
+                "expansions",
+                4
+              ]
+            },
+            "learningStages": [
+              "STEP-06"
+            ],
+            "courseModes": [
+              "M"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "on his birthday は贈った時を表し、受け手とは別のパーツです。"
+          }
+        }
+      ],
+      "replacement": {
+        "id": "pilot-svoo-replacement",
+        "pattern": null,
+        "sentencePattern": "SVOO",
+        "en": "She sent him photos.",
+        "jp": "彼女は彼に写真を送りました。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 4,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          {
+            "role": "O1",
+            "spans": [
+              [
+                9,
+                12
+              ]
+            ]
+          },
+          {
+            "role": "O2",
+            "spans": [
+              [
+                13,
+                19
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                3
+              ]
+            ],
+            "chunkJp": "彼女は"
+          },
+          {
+            "spans": [
+              [
+                4,
+                19
+              ]
+            ],
+            "chunkJp": "彼に写真を送った"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svoo",
+          "locator": [
+            "replacement"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "substitute",
+          "composeFull"
+        ],
+        "note": "send にも「受け手 → 送るもの」の語順が使えます。"
+      },
+      "combination": {
+        "id": "pilot-svoo-combination",
+        "pattern": null,
+        "sentencePattern": "SVOO",
+        "en": "My neighbor will give her younger brother fresh flowers on his birthday.",
+        "jp": "近所の人は弟の誕生日に新鮮な花を贈るつもりです。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 12,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                12,
+                21
+              ]
+            ]
+          },
+          {
+            "role": "O1",
+            "spans": [
+              [
+                22,
+                41
+              ]
+            ]
+          },
+          {
+            "role": "O2",
+            "spans": [
+              [
+                42,
+                55
+              ]
+            ]
+          },
+          {
+            "role": "M",
+            "spans": [
+              [
+                56,
+                71
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                11
+              ]
+            ],
+            "chunkJp": "近所の人は"
+          },
+          {
+            "spans": [
+              [
+                12,
+                55
+              ]
+            ],
+            "chunkJp": "自分の弟に新鮮な花を贈るつもりだ"
+          },
+          {
+            "spans": [
+              [
+                56,
+                71
+              ]
+            ],
+            "chunkJp": "弟の誕生日に"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svoo",
+          "locator": [
+            "combination"
+          ]
+        },
+        "learningStages": [
+          "STEP-07",
+          "STEP-08"
+        ],
+        "courseModes": [
+          "combination",
+          "composition"
+        ],
+        "practiceTypes": [
+          "color",
+          "orderParts",
+          "composeFull"
+        ],
+        "note": "will の後は give。受け手の her younger brother が先で、贈る fresh flowers が後です。"
+      }
+    },
+    {
+      "id": "pilot-svoc",
+      "sentencePattern": "SVOC",
+      "label": "何を・どんな状態にするか",
+      "base": {
+        "id": "pilot-svoc-base",
+        "pattern": null,
+        "sentencePattern": "SVOC",
+        "en": "They painted it blue.",
+        "jp": "彼らはそれを青く塗りました。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 4,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                5,
+                12
+              ]
+            ]
+          },
+          {
+            "role": "O",
+            "spans": [
+              [
+                13,
+                15
+              ]
+            ]
+          },
+          {
+            "role": "C",
+            "spans": [
+              [
+                16,
+                20
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                4
+              ]
+            ],
+            "chunkJp": "彼らは"
+          },
+          {
+            "spans": [
+              [
+                5,
+                20
+              ]
+            ],
+            "chunkJp": "それを青く塗った"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svoc",
+          "locator": [
+            "base"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "color"
+        ]
+      },
+      "expansions": [
+        {
+          "focus": "S",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoc-S",
+            "pattern": null,
+            "sentencePattern": "SVOC",
+            "en": "The neighbors painted it blue.",
+            "jp": "近所の人たちはそれを青く塗りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    13
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    14,
+                    21
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    22,
+                    24
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    25,
+                    29
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    13
+                  ]
+                ],
+                "chunkJp": "近所の人たちは"
+              },
+              {
+                "spans": [
+                  [
+                    14,
+                    29
+                  ]
+                ],
+                "chunkJp": "それを青く塗った"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoc",
+              "locator": [
+                "expansions",
+                0
+              ]
+            },
+            "learningStages": [
+              "STEP-02"
+            ],
+            "courseModes": [
+              "S"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "The neighbors 全体が主語。過去形 painted をそのまま使います。"
+          }
+        },
+        {
+          "focus": "V",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoc-V",
+            "pattern": null,
+            "sentencePattern": "SVOC",
+            "en": "They have painted it blue.",
+            "jp": "彼らはそれを青く塗り終えています。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    5,
+                    17
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    18,
+                    20
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    21,
+                    25
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                "chunkJp": "彼らは"
+              },
+              {
+                "spans": [
+                  [
+                    5,
+                    25
+                  ]
+                ],
+                "chunkJp": "それをすでに青く塗った"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoc",
+              "locator": [
+                "expansions",
+                1
+              ]
+            },
+            "learningStages": [
+              "STEP-03"
+            ],
+            "courseModes": [
+              "V",
+              "VC"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "have + 過去分詞で、塗り終えた結果が今に関係することを表します。"
+          }
+        },
+        {
+          "focus": "O",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoc-O",
+            "pattern": null,
+            "sentencePattern": "SVOC",
+            "en": "They painted the old gate blue.",
+            "jp": "彼らは古い門を青く塗りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 6,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    5,
+                    12
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    13,
+                    25
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    26,
+                    30
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                "chunkJp": "彼らは"
+              },
+              {
+                "spans": [
+                  [
+                    5,
+                    30
+                  ]
+                ],
+                "chunkJp": "古い門を青く塗った"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoc",
+              "locator": [
+                "expansions",
+                2
+              ]
+            },
+            "learningStages": [
+              "STEP-04"
+            ],
+            "courseModes": [
+              "O"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "the old gate が塗った対象。blue は塗った後の門の色です。"
+          }
+        },
+        {
+          "focus": "C",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoc-C",
+            "pattern": null,
+            "sentencePattern": "SVOC",
+            "en": "They painted it bright blue.",
+            "jp": "彼らはそれを鮮やかな青に塗りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 5,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    5,
+                    12
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    13,
+                    15
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    16,
+                    27
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                "chunkJp": "彼らは"
+              },
+              {
+                "spans": [
+                  [
+                    5,
+                    27
+                  ]
+                ],
+                "chunkJp": "それを鮮やかな青に塗った"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoc",
+              "locator": [
+                "expansions",
+                3
+              ]
+            },
+            "learningStages": [
+              "STEP-05"
+            ],
+            "courseModes": [
+              "C"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "bright blue は目的語 it がどんな色になったかを示します。"
+          }
+        },
+        {
+          "focus": "M",
+          "agreement": [],
+          "sentence": {
+            "id": "pilot-svoc-M",
+            "pattern": null,
+            "sentencePattern": "SVOC",
+            "en": "They painted it blue for the parade.",
+            "jp": "彼らはパレードのためにそれを青く塗りました。",
+            "genre": null,
+            "structureLevel": null,
+            "wordCount": 7,
+            "grammarParts": [
+              {
+                "role": "S",
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ]
+              },
+              {
+                "role": "V",
+                "spans": [
+                  [
+                    5,
+                    12
+                  ]
+                ]
+              },
+              {
+                "role": "O",
+                "spans": [
+                  [
+                    13,
+                    15
+                  ]
+                ]
+              },
+              {
+                "role": "C",
+                "spans": [
+                  [
+                    16,
+                    20
+                  ]
+                ]
+              },
+              {
+                "role": "M",
+                "spans": [
+                  [
+                    21,
+                    35
+                  ]
+                ]
+              }
+            ],
+            "meaningChunks": [
+              {
+                "spans": [
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                "chunkJp": "彼らは"
+              },
+              {
+                "spans": [
+                  [
+                    5,
+                    20
+                  ]
+                ],
+                "chunkJp": "それを青く塗った"
+              },
+              {
+                "spans": [
+                  [
+                    21,
+                    35
+                  ]
+                ],
+                "chunkJp": "パレードのために"
+              }
+            ],
+            "alternatives": [],
+            "source": {
+              "file": "curriculum/pilot.js",
+              "id": "pilot-svoc",
+              "locator": [
+                "expansions",
+                4
+              ]
+            },
+            "learningStages": [
+              "STEP-06"
+            ],
+            "courseModes": [
+              "M"
+            ],
+            "practiceTypes": [
+              "color",
+              "compare",
+              "spotChange",
+              "expand",
+              "fill",
+              "composePart"
+            ],
+            "note": "for the parade は目的を添えています。目的語や補語は変わりません。"
+          }
+        }
+      ],
+      "replacement": {
+        "id": "pilot-svoc-replacement",
+        "pattern": null,
+        "sentencePattern": "SVOC",
+        "en": "They painted them green.",
+        "jp": "彼らはそれらを緑に塗りました。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 4,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                5,
+                12
+              ]
+            ]
+          },
+          {
+            "role": "O",
+            "spans": [
+              [
+                13,
+                17
+              ]
+            ]
+          },
+          {
+            "role": "C",
+            "spans": [
+              [
+                18,
+                23
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                4
+              ]
+            ],
+            "chunkJp": "彼らは"
+          },
+          {
+            "spans": [
+              [
+                5,
+                23
+              ]
+            ],
+            "chunkJp": "それらを緑に塗った"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svoc",
+          "locator": [
+            "replacement"
+          ]
+        },
+        "learningStages": [
+          "STEP-01"
+        ],
+        "courseModes": [
+          "minimal"
+        ],
+        "practiceTypes": [
+          "substitute",
+          "composeFull"
+        ],
+        "note": "them が対象の O、green がその結果を示す C です。"
+      },
+      "combination": {
+        "id": "pilot-svoc-combination",
+        "pattern": null,
+        "sentencePattern": "SVOC",
+        "en": "The neighbors have painted the old gate bright blue for the parade.",
+        "jp": "パレードに向けて、近所の人たちは古い門を鮮やかな青に塗り終えています。",
+        "genre": null,
+        "structureLevel": null,
+        "wordCount": 12,
+        "grammarParts": [
+          {
+            "role": "S",
+            "spans": [
+              [
+                0,
+                13
+              ]
+            ]
+          },
+          {
+            "role": "V",
+            "spans": [
+              [
+                14,
+                26
+              ]
+            ]
+          },
+          {
+            "role": "O",
+            "spans": [
+              [
+                27,
+                39
+              ]
+            ]
+          },
+          {
+            "role": "C",
+            "spans": [
+              [
+                40,
+                51
+              ]
+            ]
+          },
+          {
+            "role": "M",
+            "spans": [
+              [
+                52,
+                66
+              ]
+            ]
+          }
+        ],
+        "meaningChunks": [
+          {
+            "spans": [
+              [
+                0,
+                13
+              ]
+            ],
+            "chunkJp": "近所の人たちは"
+          },
+          {
+            "spans": [
+              [
+                14,
+                51
+              ]
+            ],
+            "chunkJp": "古い門を鮮やかな青に塗った"
+          },
+          {
+            "spans": [
+              [
+                52,
+                66
+              ]
+            ],
+            "chunkJp": "パレードのために"
+          }
+        ],
+        "alternatives": [],
+        "source": {
+          "file": "curriculum/pilot.js",
+          "id": "pilot-svoc",
+          "locator": [
+            "combination"
+          ]
+        },
+        "learningStages": [
+          "STEP-07",
+          "STEP-08"
+        ],
+        "courseModes": [
+          "combination",
+          "composition"
+        ],
+        "practiceTypes": [
+          "color",
+          "orderParts",
+          "composeFull"
+        ],
+        "note": "paint はここで O + 色の C を取ります。have painted は塗った結果が今にも残ることを表します。"
+      }
+    }
   ]
 }

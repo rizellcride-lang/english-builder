@@ -7,6 +7,7 @@ const path = require('node:path');
 const {chromium} = require('playwright');
 const regression = require('./browser-regression');
 const quality = require('./quality');
+const curriculum = require('./curriculum-browser');
 
 const key = 'english-builder-random-v1';
 const click = (root,name) => root.getByRole('button',{name,exact:true}).click();
@@ -208,18 +209,20 @@ async function check(browser,base,mobile) {
     await audioError(page);
     await offline(page,base);
     await quality(page,base);
+    await curriculum(page,base,mobile);
     assert.deepEqual(errors,[]);
     console.log(page.viewportSize(),'PASS: existing courses, random practice, history, audio error, offline, 88 draws, colors, drafts, 0 browser errors');
   } finally { await context.close(); }
 }
 
 async function main() {
-  const types = {html:'text/html',js:'text/javascript',png:'image/png',webmanifest:'application/manifest+json'};
+  const types = {html:'text/html',js:'text/javascript',png:'image/png',webmanifest:'application/manifest+json',
+    css:'text/css',json:'application/json'};
   const server = http.createServer((req,res)=>{
     const url = new URL(req.url,'http://127.0.0.1');
     const file = url.pathname.replace(/^\/english-builder\//,'') || 'index.html';
     const type = types[file.split('.').pop()];
-    if(!/^[\w.-]+$/.test(file)||!type)return res.writeHead(404).end();
+    if((file!=='dist-data/curriculum.json'&&!/^[\w.-]+$/.test(file))||!type)return res.writeHead(404).end();
     fs.readFile(path.join(__dirname,'..',file),(err,content)=>{
       if(err)return res.writeHead(404).end();
       res.writeHead(200,{'Content-Type':type,'Cache-Control':'no-store'}).end(content);

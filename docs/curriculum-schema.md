@@ -17,6 +17,7 @@
 | `themes` | 総合テーマ。既存のIDを保持 | 並び順付きの既存3段階 `steps` と説明。各段階の `/` 表記も保持 |
 | `basicExamples` | 基本例。出力内だけの `basic-教材順-例文順` | 元の色分け用 `parts`、内部表示 `inner`、訳、教材名 |
 | `chunkQuestions` | チャンク研究室。既存のIDを保持 | 元の問い、選択肢、解答、パーツ、訳、レベルと練習の種類 |
+| `pilotLessons` | 少数教材の試作。 `pilot-sv` など | 最小例 `base`、単独拡張 `expansions`、語彙入替 `replacement`、組み合わせ `combination` |
 
 IDの名前空間は配列の型ごとに持つ。同じ `S01` をパターンと拡張組の双方が使える。 `source` は `{file,id,locator?}`。元データにIDが無い基本例の `source.id` は `null` で、`locator` に配列内の位置を記録する。出力専用のIDや別解の順番を学習履歴のキーに使わない。
 
@@ -61,3 +62,13 @@ IDの名前空間は配列の型ごとに持つ。同じ `S01` をパターン�
 | `pause / cancel / error` | 沈黙、言い直し、複数回に分けた発話を許容。エラー時は手入力へ戻れるようにし、古い要求の結果を破棄 |
 
 生音声、常時マイク、ブラウザー制限の変更は今回の接続対象外。2モデル照合を要件にせず、共通基盤の比較試験で精度、待ち時間、CPU/RAM/VRAMを確認して選ぶ。
+
+## 少数教材の試作
+
+`curriculum/pilot.js` に例文を登録し、`node tools/export-curriculum.js` で共通JSONを更新する。ブラウザーは同じJSONの `pilotLessons` を読み込む。既存の通常問題や別解とはIDを共有しない。第1段階の出力の各配列と件数は同じ内容を保つ。
+
+単独拡張に `focus` と `agreement` を記録する。たとえば `Sam looks tired.` → `Sam and Mia look tired.` では広げた役割が `S`、一致で変わった役割が `V`。二つ以上の役割を変える `combination` も各文型で確認した英文を登録する。実行時にパーツを任意に連結する処理は使わない。
+
+試作の各文に独立した `grammarParts` と `meaningChunks` を付ける。 `looks tired` は文法表示ではVとC、意味表示では一つのまとまり。SVOOの `O1 / O2`、SVOCの `O / C` は別の役割として扱う。分類IDや構造難易度を評価していない試作例では `pattern` と `structureLevel` を `null` にする。
+
+試作の履歴キーは `english-builder-curriculum-pilot-v1`。既存の保存処理を再利用し、文型ごとの現在位置、途中入力、回答確認、完了を保存する。将来の音声学習でも、同じ例文ID、課題の日本語、文法範囲と意味のまとまりを取得できる。音声の受け口は上記のVoiceInputに従う。

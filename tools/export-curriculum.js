@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const exportPilot = require('./export-pilot');
 
 const root = path.resolve(__dirname, '..');
 const destination = path.join(root, 'dist-data', 'curriculum.json');
@@ -173,7 +174,8 @@ function buildCurriculum() {
     connections: 105, themes: 30, themeSteps: 90, basicExamples: 38, chunkQuestions: 181
   }, 'Source counts differ from the reviewed snapshot');
   return {schemaVersion: 1, counts, learningStages, practiceTypes, courseModes, patterns, questions,
-    alternatives, expansionPairs, transformations, connections, themes, basicExamples, chunkQuestions};
+    alternatives, expansionPairs, transformations, connections, themes, basicExamples, chunkQuestions,
+    pilotLessons: exportPilot(wordCount)};
 }
 
 const args = process.argv.slice(2);
@@ -182,7 +184,8 @@ assert.ok(args.length === 0 || (args.length === 1 && args[0] === '--check'),
 const curriculum = buildCurriculum();
 const json = JSON.stringify(curriculum, null, 2) + '\n';
 if (args.includes('--check')) {
-  assert.ok(fs.readFileSync(destination, 'utf8') === json, 'Export differs from existing curriculum.json');
+  assert.ok(fs.readFileSync(destination, 'utf8').replace(/\r\n/g, '\n') === json,
+    'Export differs from existing curriculum.json');
 } else {
   fs.mkdirSync(path.dirname(destination), {recursive: true});
   const temporary = destination + '.' + process.pid + '.tmp';

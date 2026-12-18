@@ -1,5 +1,6 @@
-const CACHE='english-builder-v23';
+const CACHE='english-builder-v24';
 const ASSETS=['./','./index.html','./chunk-lab.html','./structure-lab.html','./structure-questions.js','./structure-questions-stage2.js','./structure-questions-stage3.js','./structure-questions-expansion.js','./structure-bank.js','./structure-random.js','./structure-alternatives.js','./structure-expansion.js','./structure-transform.js','./structure-combined.js','./structure-rules.js','./structure-audio.js','./data.js','./study-storage.js','./app.js','./manifest.webmanifest','./icon.png','./icon512.png'];
+ASSETS.push('./curriculum-pilot.html','./curriculum-pilot.css','./curriculum-pilot.js','./dist-data/curriculum.json');
 const assetUrls=ASSETS.map(path=>new URL(path,self.registration.scope).href);
 
 self.addEventListener('install',e=>e.waitUntil(
